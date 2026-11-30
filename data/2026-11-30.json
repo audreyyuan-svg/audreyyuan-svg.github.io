@@ -1,0 +1,1042 @@
+{
+  "date": "2026-11-30",
+  "title": "AI Tracker日报｜2026-11-30",
+  "intro": "周末增量集中在三条线：ERNIE 5.5 Flash Preview出现首个可量化独立结果，但真实任务与失败案例仍缺；中国资本市场政策强化稳定机制，需等待额度和实际投放；AI与半导体在感恩节后半日交易中强劲反弹，但量能与基金流向尚未确认趋势。调研纪要补齐周末22篇AceCamp收藏，精读聚焦云资本开支、算力交付、GPU供给和存储周期。",
+  "coverage": "优先覆盖2026-11-29 08:30至11月30 08:43（Asia/Shanghai），并补查前7天漏项；市场采用11月27日各地最近完整交易日。AceCamp按周一规则覆盖11月27日00:00至29日23:59:59.999。",
+  "takeaways": [
+    "ERNIE 5.5 Flash Preview在Artificial Analysis得分31，但高推理任务约13分钟、约1.14美元且输出冗长；能力与真实生产效率不能画等号。",
+    "国务院提出强化国家队稳市与中央汇金类平准功能，但尚无新增额度或实际买入，政策重要性高于短期资金解读。",
+    "OPEC+维持2027Q1产量目标，却推迟产能评估与后续配额；美债2Y/10Y升至4.69%/4.94%，TMT折现率压力未消。",
+    "11月27日SOX涨4.69%、纳指涨2.31%，但属半日薄量反弹；截至25日当周美国股票基金仍净流出305.7亿美元。",
+    "AceCamp周末22篇中精读5篇：云端资本开支总量仍强，但2028容量交付、液冷、HBM和国产GPU迁移是共同约束。"
+  ],
+  "sectionOverviews": {
+    "technology": {
+      "summary": "科技主线从“是否有新模型”转向“开放后是否经得起独立成本与真实任务检验”。ERNIE补上统一基准，GLM-5.4仍停留在缺标准结果、按量价格与权重的状态；监管执行则开始影响东南亚服务器交付。",
+      "points": [
+        "重点变化：ERNIE 5.5 Flash Preview获得AA独立量化结果，官方API与开放权重路径明确。",
+        "分歧/反证：AA分数不代表生产任务；高延迟、输出token和部署资源可能抵消能力优势。",
+        "后续观察：Epoch/METR、可复现实测、失败案例、GLM-5.4标准API/权重，以及东南亚暂停范围与期限。"
+      ]
+    },
+    "markets": {
+      "summary": "政策稳定预期与AI链超跌反弹同步出现，但利率抬升、油流中断与基金净流出说明资金成本和风险偏好仍相互拉扯。中国政策是制度部署，OPEC+只解决了Q1目标，均不能提前写成已兑现。",
+      "points": [
+        "重点变化：SOX领涨，美国与中港韩AI链反弹；国务院强化稳市机制。",
+        "分歧/反证：美股半日成交不可与20日均量硬比，周度基金仍净流出；政策未披露新增额度。",
+        "后续观察：完整交易日量价、ETF申赎、2Y/10Y、OPEC+后续配额、汇金工具细则与实际投放。"
+      ]
+    },
+    "research": {
+      "summary": "周末AceCamp收藏从单点芯片转向全栈约束：GPU可得性、CPU沙箱、HBM/DRAM、液冷与电力共同决定云资本开支兑现。匿名渠道普遍给出大额预算和出货数字，但缺合同、库存台账和公开基准。",
+      "points": [
+        "重点变化：云厂商仍保持高资本开支，资源结构向自研芯片、CPU与液冷数据中心倾斜。",
+        "分歧/反证：外租收紧不等于库存耗尽；名义GW不等于可调用容量；消费存储下行可能抵消服务器需求。",
+        "后续观察：Maia/真武集群量产、2027Q1资本开支复核、2028容量折扣、HBM长协执行与B卡迁移成功率。"
+      ]
+    }
+  },
+  "items": [
+    {
+      "id": "ernie-5-5-flash-aa-eval-20261126",
+      "category": "独立测评",
+      "title": "ERNIE 5.5 Flash Preview｜AA得分31，但尚缺真实任务复现",
+      "summary": "Artificial Analysis于11月26日加入ERNIE 5.5 Flash Preview：Intelligence Index v5.0.2得分31；高推理档下约12.6—12.9分钟/任务、首个回答约10—11秒、约178—183 tokens/s，任务成本约1.14美元。官方模型为280B总参数、14B激活、1M上下文，千帆API可用，Preview权重已以Apache 2.0开放。AA属于独立统一基准，不是开发者真实任务复现；其极高输出token消耗与长任务时延是当前主要局限。",
+      "why": "这是权重开放后首个可量化独立结果，说明模型能力高于同类中位数，但成本、冗长输出和实际部署资源仍需单独验证。",
+      "source": "Artificial Analysis；Baidu ERNIE官方页与Hugging Face模型卡",
+      "url": "https://artificialanalysis.ai/models/ernie-5-5-flash/",
+      "publishedAt": "2026-11-26",
+      "evidence": "AA公开模型页与11月26日changelog；官方页确认API，HF确认Apache 2.0 Preview权重。未找到Epoch、METR或带统一任务设置的第三方真实工作负载复测。",
+      "tags": [
+        "独立测评",
+        "ERNIE 5.5 Flash Preview",
+        "百度",
+        "72小时跟踪",
+        "中国模型"
+      ],
+      "relatedSources": [
+        {
+          "title": "Baidu官方发布",
+          "url": "https://ernie.baidu.com/release/ernie-5-5-flash-preview",
+          "evidence": "官方能力演示与API开放；属于官方自测。"
+        },
+        {
+          "title": "Hugging Face模型卡",
+          "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
+          "evidence": "架构、许可证、推理与部署说明。"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-sea-server-pause-reuters-20261126",
+      "category": "产业链新闻",
+      "title": "英伟达东南亚服务器出货暂停｜监管执行与供给节奏待公司确认",
+      "summary": "Reuters转述《金融时报》称，英伟达合作伙伴被告知暂停向马来西亚、新加坡、泰国和印尼交付部分AI服务器；三名匿名知情人士称暂停性质与时长尚不清楚。该线索与11月19日生效、针对海外数据中心远程算力的美国许可规则方向一致，但英伟达、戴尔和Supermicro未回应。当前只能确认媒体报道及规则背景，不能写成公司正式全面停供。",
+      "why": "东南亚是中国模型厂商获取海外算力的重要路径；若暂停持续，将同时影响云收入、GPU租赁、训练排期与国产替代需求。",
+      "source": "Reuters；美国商务部规则背景",
+      "url": "https://www.reuters.com/world/asia-pacific/nvidia-halts-chip-shipments-southeast-asia-ft-reports-2026-11-26/",
+      "publishedAt": "2026-11-26",
+      "evidence": "报道基于FT及匿名信源，公司未确认范围和期限；与已于11月19日生效的规则分开表述。",
+      "tags": [
+        "产业链新闻",
+        "NVIDIA",
+        "出口管制",
+        "东南亚",
+        "AI算力"
+      ]
+    },
+    {
+      "id": "apollo-europe-fiscal-reversal-20261129",
+      "category": "投资人观点",
+      "title": "Apollo｜欧洲财政南北格局反转，利率风险不再只看南欧",
+      "summary": "Apollo/Torsten Slok 11月29日依据IMF WEO与Haver数据指出，2021—2026年南欧去杠杆较快，而北欧部分经济体债务/GDP上升更多，传统“北稳南险”叙事正在反转。这是机构对跨国财政轨迹的图表判断，并非主权评级或债券定价结论；缺少利差、期限结构和未来财政承诺的完整拆分。",
+      "why": "欧洲财政分化可能通过欧元利率、主权利差和企业融资成本影响全球TMT估值，需结合ECB路径和实际发债验证。",
+      "source": "Apollo Daily Spark",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark",
+      "publishedAt": "2026-11-29",
+      "evidence": "公开标题、摘要、图表来源可读；将机构观点与实证数据分开，未外推为交易结论。",
+      "tags": [
+        "投资人观点",
+        "Apollo",
+        "Torsten Slok",
+        "欧洲",
+        "财政"
+      ]
+    },
+    {
+      "id": "china-capital-market-reform-20261127",
+      "category": "宏观点评",
+      "title": "中国政策短评｜强化国家队稳市与汇金类平准功能，仍是制度安排",
+      "summary": "国务院11月27日研究深化资本市场投融资综合改革，提出强化国家队稳市作用、优化中央汇金类平准基金功能并给予充足流动性支持，同时推动保险、年金和社保等长期资金入市、提高分红回购。文件是政策部署，未披露新增额度、实施日期或实际买入，不应写成当日直接增量资金。",
+      "why": "若后续形成可量化工具与长期资金流入，可降低股权风险溢价；现阶段更应观察配套规则、额度和实际投放。",
+      "source": "国务院常务会议公开稿（生态环境部转载新华社）",
+      "url": "https://www.mee.gov.cn/ywdt/szyw/202611/t20261127_1187530.shtml",
+      "publishedAt": "2026-11-27",
+      "evidence": "官方转载原文；区分宣布、实施、额度和实际投放。",
+      "tags": [
+        "宏观点评",
+        "中国政策",
+        "资本市场",
+        "中央汇金",
+        "长期资金"
+      ]
+    },
+    {
+      "id": "global-macro-opec-rates-oil-20261129",
+      "category": "宏观点评",
+      "title": "海外宏观短评｜利率抬升，OPEC+维持一季度目标但推迟2027框架",
+      "summary": "11月27日美债2Y/10Y为4.69%/4.94%，较25日升8/9bp；美元指数约104.04。1月Brent收95.44美元、跌1.2%，1月WTI收83.08美元、跌0.7%（WTI周比跨换月不比较）。29日OPEC+维持2027Q1目标，但产能评估与后续配额未决。",
+      "why": "利率上行提高TMT折现率；油价供应风险与OPEC+内部争议则抬高数据中心电力、物流和通胀尾部风险。",
+      "source": "美国财政部；Reuters",
+      "url": "https://www.reuters.com/business/energy/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist-2026-11-29/",
+      "publishedAt": "2026-11-29",
+      "evidence": "国债为财政部11月27日日终；油价为1月近月合约11月27日结算；OPEC+为11月29日会后报道。",
+      "tags": [
+        "宏观点评",
+        "美债",
+        "美元",
+        "Brent",
+        "WTI",
+        "OPEC+"
+      ]
+    },
+    {
+      "id": "war-politics-taiwan-ukraine-iran-20261129",
+      "category": "宏观点评",
+      "title": "战争与政治｜台选后两岸表态升温，俄乌仍停留在谈判责任争执",
+      "summary": "台湾11月28日地方选举后，大陆方面重申“统一不可阻挡”，台湾当局回应应尊重民主选择；这属于政治表态，不是政策或军事行动。俄乌方面，克里姆林宫11月29日指责欧洲阻碍谈判，仍未形成停火协议。美伊战争继续影响霍尔木兹油流，OPEC+称约400万桶/日油品仍未恢复正常流通。",
+      "why": "两岸表态影响半导体供应链风险溢价；俄乌与美伊的不确定性继续通过能源价格、航运和全球风险偏好传导。",
+      "source": "Reuters公开报道",
+      "url": "https://www.reuters.com/world/china/china-says-reunification-cannot-be-stopped-after-taiwan-election-2026-11-29/",
+      "publishedAt": "2026-11-29",
+      "evidence": "区分选举结果、当事方表态、谈判与已落实政策；未将停火谈判写成停火。",
+      "tags": [
+        "宏观点评",
+        "战争与政治",
+        "台湾",
+        "俄乌",
+        "美伊"
+      ]
+    },
+    {
+      "id": "us-market-funds-20261127",
+      "category": "市场资金面",
+      "title": "美国资金面｜半日反弹由AI与半导体领涨，但不是放量确认",
+      "summary": "11月27日半日交易：标普500涨1.60%、纳指涨2.31%、道指涨1.18%、SOX涨4.69%；纳指周涨6.68%，但11月仍偏弱。全市场约109.7亿股，因13:00 ET提前收市，不能与完整交易日20日均量直接比较；NYSE和Nasdaq涨跌家数比均约3.2。Lipper统计截至25日当周美国股票基金净流出305.7亿美元，反弹与资金申赎仍有分歧。",
+      "why": "半导体强于大盘显示增量风险偏好回到AI链，但薄量与周度基金流出意味着更像超跌修复，需等完整交易日成交和ETF申赎确认。",
+      "source": "Reuters；AP；公开指数数据",
+      "url": "https://www.reuters.com/business/wall-st-futures-surge-investors-return-holiday-2026-11-27/",
+      "publishedAt": "2026-11-27",
+      "evidence": "指数采用11月27日完整半日收盘；成交量不计算20日量比，基金流量统计期截至11月25日。",
+      "tags": [
+        "市场资金面",
+        "美股",
+        "SOX",
+        "半导体",
+        "基金流量"
+      ]
+    },
+    {
+      "id": "asia-market-funds-20261127",
+      "category": "市场资金面",
+      "title": "亚洲资金面｜中港韩弹性最大，台湾涨幅较克制",
+      "summary": "11月27日：上证涨3.73%、沪深300涨4.17%、创业板涨11.61%；恒指涨2.11%、恒生科技涨6.45%，港股成交约2571亿港元。日经225涨2.11%、TOPIX涨1.72%；KOSPI涨4.34%；台湾加权涨0.40%。跨市场均为当地最近完整交易日；未取得一致可核验的外资净买卖或南向净流入，不用供应商“主力净流入”替代。",
+      "why": "政策支持与AI链反弹共同抬升中港韩风险偏好，但台湾相对温和；后续观察成交持续性、交易所外资数据和半导体订单。",
+      "source": "交易所／指数管理方公开数据汇总；香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1879507-20261127.htm",
+      "publishedAt": "2026-11-27",
+      "evidence": "各市场11月27日收盘；数据冲突时采用可交叉验证值，未编造北向日频净流入。",
+      "tags": [
+        "市场资金面",
+        "A股",
+        "港股",
+        "日本",
+        "韩国",
+        "台湾"
+      ]
+    },
+    {
+      "id": "acecamp-collection-overview-20261127-29",
+      "category": "调研纪要",
+      "title": "AceCamp周末收藏总览｜22篇聚焦算力、存储、云资本开支与供电",
+      "summary": "周一窗口覆盖11月27日00:00至29日23:59:59.999（北京时间）：普通收藏22篇、归档0篇。主题集中在HBM/DRAM/NAND、HDD、国产算力、云GPU租赁、Azure资本开支、北美数据中心容量、服务器电源、碳化硅、云安全与社交电商。全部原URL精确属于acecamptech.com；仅读取其中5篇全文并精读，其余17篇仅列题名与链接，不用标题推断正文。 本期选择精读与AI算力、内存和云资本开支最相关的五篇；其余内容留待后续出现正文更新或公开材料交叉验证后再处理。",
+      "why": "把完整元数据总览与全文精读分开，既保留周末采集覆盖，也避免把匿名渠道、平台AI摘要或未读材料写成公司披露。",
+      "source": "AceCamp用户授权收藏元数据",
+      "url": "https://www.acecamptech.com/",
+      "publishedAt": "2026-11-29",
+      "evidence": "站内持久化只读连接实时验证成功；普通/归档按三个自然日分页至nextCursor=null，按ID与URL去重。关键词定向检索受Cubox索引覆盖限制，不宣称穷尽全库。",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "收藏总览",
+        "AI基础设施"
+      ],
+      "relatedSources": [
+        {
+          "date": "2026-11-27",
+          "title": "人形机器人龙头2026年回顾—出货量、大模型进展",
+          "url": "https://www.acecamptech.com/article/detail/70569690",
+          "evidence": "仅核验题名、来源与收藏日期；未据此扩写正文。"
+        },
+        {
+          "date": "2026-11-27",
+          "title": "国产算力芯片需求跟踪要点",
+          "url": "https://www.acecamptech.com/article/detail/70569685",
+          "evidence": "仅核验题名、来源与收藏日期；未据此扩写正文。"
+        },
+        {
+          "date": "2026-11-27",
+          "title": "HDD调研:磁电存储技术发展及对传统HDD市场的潜在影响,AI数据中心冷热数据存储需求及硬盘市场发展趋势,HAMR硬盘容量升级/成本优化及盈利能力展望-聚焦谷歌/亚马逊/EMC/HOYA/索尼/Coherent等",
+          "url": "https://www.acecamptech.com/article/detail/70569688",
+          "evidence": "仅核验题名、来源与收藏日期；未据此扩写正文。"
+        },
+        {
+          "date": "2026-11-28",
+          "title": "存储调研:HBM供需格局变化及客户配货/长协定价展望,存储原厂资本开支调整及国产HBM技术进展,DRAM与NAND市场需求分化及价格走势-聚焦英伟达/三星/美光/AMD/苹果等",
+          "url": "https://www.acecamptech.com/article/detail/70569707",
+          "evidence": "已读全文并精读。"
+        },
+        {
+          "date": "2026-11-28",
+          "title": "头部CSP-AI算力采购调研：总预算保持稳定，CPU配比翻倍及自研AI芯片将大规模放量，短期DRAM、NAND采购价将持续提升 – 英特尔/AMD/英伟达/长鑫/三星/海力士",
+          "url": "https://www.acecamptech.com/article/detail/70569702",
+          "evidence": "已读全文并精读。"
+        },
+        {
+          "date": "2026-11-28",
+          "title": "存储行业调研：价格进入下行期、原厂销售策略松动、模组厂持高价库存面临亏损压力",
+          "url": "https://www.acecamptech.com/article/detail/70569699",
+          "evidence": "仅核验题名、来源与收藏日期；未据此扩写正文。"
+        },
+        {
+          "date": "2026-11-28",
+          "title": "存储行业调研: 4Q26中国手机NAND现货价回落, 服务器DRAM/eSSD涨幅收窄, 27年HBM4需求与价格趋势, DRAM扩产规划及2H28后供给与定价机制展望 - 聚焦海力士/美光/闪迪/铠侠/英伟达/苹果",
+          "url": "https://www.acecamptech.com/article/detail/70569706",
+          "evidence": "仅核验题名、来源与收藏日期；未据此扩写正文。"
+        },
+        {
+          "date": "2026-11-28",
+          "title": "Azure调研（三）：27年CAPEX预期、自研芯片进度、数据中心扩容、365 Copilot收入预期等",
+          "url": "https://www.acecamptech.com/article/detail/70569696",
+          "evidence": "已读全文并精读。"
+        },
+        {
+          "date": "2026-11-28",
+          "title": "碳化硅调研:6/8英寸碳化硅衬底产能扩张/良率提升及盈利展望,AI数据中心电源及先进封装散热应用进展,市场竞争格局及价格走势-聚焦晶盛机电/天科/瀚天天成/英飞凌/Wolfspeed等",
+          "url": "https://www.acecamptech.com/article/detail/70569710",
+          "evidence": "仅核验题名、来源与收藏日期；未据此扩写正文。"
+        },
+        {
+          "date": "2026-11-28",
+          "title": "北美云厂商调研: AI数据中心容量规划及capex变化, 27年审批及建设进展顺利, 28年新增容量交付存在不确定性, 大客户需求及资源分配变化 - 聚焦OpenAI/Anthropic/IREN/Nebius",
+          "url": "https://www.acecamptech.com/article/detail/70569722",
+          "evidence": "已读全文并精读。"
+        },
+        {
+          "date": "2026-11-28",
+          "title": "国产算力调研:国产AI芯片出货预期及产能交付瓶颈,互联网大厂采购规划及供应商竞争格局,国产迭代/价格走势及HBM供需展望-聚焦字节/腾讯/阿里/沐曦/天数智芯等",
+          "url": "https://www.acecamptech.com/article/detail/70569711",
+          "evidence": "仅核验题名、来源与收藏日期；未据此扩写正文。"
+        },
+        {
+          "date": "2026-11-28",
+          "title": "云安全调研:传统CDN/基础安全业务成熟化及零信任市场增长展望,AI Gateway/Agent安全产品需求及商业化发展趋势,AI Agent流量增长对边缘计算的影响-聚焦Akamai/AWS/Okta/OpenAI/Anthropic/Fastly等",
+          "url": "https://www.acecamptech.com/article/detail/70569724",
+          "evidence": "仅核验题名、来源与收藏日期；未据此扩写正文。"
+        },
+        {
+          "date": "2026-11-28",
+          "title": "国产设备调研：长存长鑫扩产支撑CMP高增，抛光头代差待解，减薄与离子注入加速起量",
+          "url": "https://www.acecamptech.com/article/detail/70569729",
+          "evidence": "仅核验题名、来源与收藏日期；未据此扩写正文。"
+        },
+        {
+          "date": "2026-11-28",
+          "title": "AI云GPU供应链调研: B卡外租收紧并非库存耗尽; 新客租赁与扩容关闭后的替代/退款; 国产PPU迁移后的产能兑现; H200通关变量",
+          "url": "https://www.acecamptech.com/article/detail/70569708",
+          "evidence": "已读全文并精读。"
+        },
+        {
+          "date": "2026-11-28",
+          "title": "算力租赁行业调研：黄教主回归影响，CSP及大模型厂商需求及满足方式变化，国产AI芯片发展展望 – 寒武纪/海光/DeepSeek/智谱",
+          "url": "https://www.acecamptech.com/article/detail/70569625",
+          "evidence": "仅核验题名、来源与收藏日期；未据此扩写正文。"
+        },
+        {
+          "date": "2026-11-28",
+          "title": "互联网基础设施调研:CDN与边缘SaaS在多云架构中的核心价值,云安全/边缘计算市场竞争格局及客户需求分化,零信任安全/AI Agent服务布局及一站式平台生态优势-聚焦Akamai/Fastly/Zscaler/Netskope/AWS/腾讯等",
+          "url": "https://www.acecamptech.com/article/detail/70569723",
+          "evidence": "仅核验题名、来源与收藏日期；未据此扩写正文。"
+        },
+        {
+          "date": "2026-11-28",
+          "title": "HDD产业调研: 华为MED当前销售影响与2027年导入验证, MED降本后的冷数据与归档存储HDD替代边界, 大容量盘与消费级盘的直销与代理分工, 银行与中国移动采购的原厂与集成商选择",
+          "url": "https://www.acecamptech.com/article/detail/70569714",
+          "evidence": "仅核验题名、来源与收藏日期；未据此扩写正文。"
+        },
+        {
+          "date": "2026-11-28",
+          "title": "社交团购电商调研（一）：新拼姆自营转型对标Costco，预计2027年Q1-Q2在国内及海外全面上线；temu战略重心向拉美和东南亚倾斜",
+          "url": "https://www.acecamptech.com/article/detail/70569697",
+          "evidence": "仅核验题名、来源与收藏日期；未据此扩写正文。"
+        },
+        {
+          "date": "2026-11-28",
+          "title": "台系服务器电源调研: Rubin订单调整与2027年GPU/ASIC排产, 高功率PSU供需及价格走势, 国产电源厂商竞争格局与800V HVDC进展-聚焦台达/麦格米特/欧陆通/中国长城/NVIDIA/Google",
+          "url": "https://www.acecamptech.com/article/detail/70569719",
+          "evidence": "仅核验题名、来源与收藏日期；未据此扩写正文。"
+        },
+        {
+          "date": "2026-11-28",
+          "title": "Neocloud龙头或受益订单转移，推理服务潜在获客进展。算力拍卖和预付款规模更新，北美欧洲算力爬坡节奏，TPU和AMD部署预期，各地能源方案等。Lambda/Nscale/Bloom Energy/CoreWeave/谷歌",
+          "url": "https://www.acecamptech.com/article/detail/70569694",
+          "evidence": "仅核验题名、来源与收藏日期；未据此扩写正文。"
+        },
+        {
+          "date": "2026-11-28",
+          "title": "AI供电架构升级调研: 800V HVDC及SST量产节奏, 垂直供电与二次侧电源发展, 电容供需及高功率电源竞争壁垒-聚焦台达/Vicor/伊顿/松下/江海股份",
+          "url": "https://www.acecamptech.com/article/detail/70569720",
+          "evidence": "仅核验题名、来源与收藏日期；未据此扩写正文。"
+        },
+        {
+          "date": "2026-11-28",
+          "title": "Azure调研（二）：AI对SaaS影响、短期AI对SaaS的收入增长驱动、海外云策略、IaaS与标准化MaaS进入红海竞争，PaaS/SaaS层具备定价权",
+          "url": "https://www.acecamptech.com/article/detail/70569695",
+          "evidence": "仅核验题名、来源与收藏日期；未据此扩写正文。"
+        }
+      ]
+    },
+    {
+      "id": "acecamp-hbm-memory-cycle-20261127",
+      "category": "调研纪要",
+      "title": "AceCamp精读｜HBM仍紧，但消费存储先进入价格下行窗口",
+      "summary": "匿名存储专家认为，NVIDIA约占原厂HBM配货55%—60%，若2027年新增供给向其他客户转移，原厂收入未必受损；同代HBM历史年降价约20%，整体ASP则靠新品升级支撑。服务器DRAM预计较消费DRAM更晚见顶，消费端可能自2027Q2—Q3转弱；企业级SSD约630EB、占全球NAND供给约45%的估算提示消费NAND仍决定下行幅度。上述均为渠道判断，缺订单、库存与原厂指引交叉验证。 后续应以原厂季度ASP、HBM位元出货和服务器DRAM库存天数验证拐点。",
+      "why": "精读原因：同时给出HBM配货、长协定价、DRAM/NAND分化和国产HBM瓶颈，可检验“AI需求能否覆盖消费下行”。",
+      "source": "AceCamp匿名存储产业专家纪要",
+      "url": "https://www.acecamptech.com/article/detail/70569707",
+      "publishedAt": "2026-11-27",
+      "evidence": "全文来自授权收藏；原文为专家观点，不是NVIDIA、三星、美光或长鑫披露。",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "HBM",
+        "DRAM",
+        "NAND"
+      ],
+      "research": {
+        "meetingDate": "2026-11-27",
+        "savedAt": "2026-11-28T15:50:29+08:00",
+        "updatedAt": "2026-11-28T19:28:52+08:00",
+        "sample": "匿名存储产业专家；样本数、订单底稿与公司身份未披露",
+        "topics": [
+          {
+            "heading": "核心结论",
+            "bullets": [
+              "HBM供给仍紧，客户配货重分配",
+              "消费DRAM/NAND先于服务器端转弱"
+            ]
+          },
+          {
+            "heading": "关键口径",
+            "bullets": [
+              "NVIDIA占HBM配货55%—60%为专家估算",
+              "企业级SSD 630EB/全球NAND 1400EB为2027预测"
+            ]
+          },
+          {
+            "heading": "分歧/反证",
+            "bullets": [
+              "中国CSP需求已有松动",
+              "若美国需求不及预期，转移产能会转为库存压力"
+            ]
+          },
+          {
+            "heading": "观察",
+            "bullets": [
+              "2027Q1原厂资本开支调整",
+              "服务器DRAM LTA执行率、消费库存与价格"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "acecamp-csp-ai-procurement-20261127",
+      "category": "调研纪要",
+      "title": "AceCamp精读｜Agent复杂任务推高CPU配比，自研AI芯片受HBM与代工约束",
+      "summary": "匿名头部CSP专家称，FY27 CPU与GPU采购配比约1:4，下一财年拟升至1:2，理由是复杂Agent任务占比上升、沙箱占用时间延长；2027年高低核心CPU合计约120万颗，自研GPU规划80万颗。材料同时称M890综合性能约H100的65%、V900约H200的78%，但没有公开测试设置；HBM3E、先进封装和代工配额仍是主要瓶颈。采购量、性能与价格均未获公司或供应商确认。 后续关注招标量、交付节奏、实际利用率和第三方同设置性能复测。",
+      "why": "精读原因：把Agent工作负载变化直接映射到CPU/GPU采购、国产芯片份额与存储需求，适合跟踪资本开支结构而非只看总额。",
+      "source": "AceCamp匿名头部CSP专家纪要",
+      "url": "https://www.acecamptech.com/article/detail/70569702",
+      "publishedAt": "2026-11-27",
+      "evidence": "全文来自授权收藏；所有采购与性能数字为渠道口径，不是阿里、Intel、AMD或芯片厂商正式披露。",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "CSP",
+        "Agent",
+        "国产算力"
+      ],
+      "research": {
+        "meetingDate": "2026-11-27",
+        "savedAt": "2026-11-28T15:50:25+08:00",
+        "updatedAt": "2026-11-28T15:50:30+08:00",
+        "sample": "匿名头部CSP产业专家；未披露企业身份与采购底稿",
+        "topics": [
+          {
+            "heading": "核心结论",
+            "bullets": [
+              "复杂Agent推动CPU沙箱资源增加",
+              "自研GPU是采购增量主线"
+            ]
+          },
+          {
+            "heading": "瓶颈",
+            "bullets": [
+              "HBM3E与先进封装",
+              "代工配额内CPU/GPU相互挤占"
+            ]
+          },
+          {
+            "heading": "分歧/反证",
+            "bullets": [
+              "国产单核效率与中间件适配仍弱",
+              "性能比例无统一公开基准"
+            ]
+          },
+          {
+            "heading": "观察",
+            "bullets": [
+              "M890/V900量产与真实集群效率",
+              "CPU交期、采购价与核小时成本"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "acecamp-azure-capex-20261127",
+      "category": "调研纪要",
+      "title": "AceCamp精读｜Azure仍以增长优先，FY28才可能进入更严ROI约束",
+      "summary": "匿名Azure专家称，FY27资本开支仍执行约2200亿—2300亿美元方案，其中AI加速卡约占35%—37%；若收入目标、Maia 300万卡集群和自研基础模型三项达标，2027年1月可能讨论再增约100亿美元。材料估计NVIDIA占AI卡采购额约87%，Maia 300年出货目标30万—60万颗，并把365 Copilot FY28收入底线设为220亿—230亿美元。以上数字未见微软公开指引，且Maia仍处Alpha阶段，不能视为确定计划。",
+      "why": "精读原因：材料给出资本开支触发条件、供应商权重和ROI时间点，可用于判断总量上调是否真正由商业化兑现支持。",
+      "source": "AceCamp匿名Azure专家纪要",
+      "url": "https://www.acecamptech.com/article/detail/70569696",
+      "publishedAt": "2026-11-27",
+      "evidence": "全文来自授权收藏；预算、供应商份额、Copilot收入与Maia出货均为匿名渠道估算，需以微软财报和产品发布核验。",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "Azure",
+        "资本开支",
+        "Maia"
+      ],
+      "research": {
+        "meetingDate": "2026-11-27",
+        "savedAt": "2026-11-28T15:51:12+08:00",
+        "updatedAt": "2026-11-28T15:52:12+08:00",
+        "sample": "匿名Azure产业专家；无公司文件或样本分母",
+        "topics": [
+          {
+            "heading": "核心结论",
+            "bullets": [
+              "FY27增长优先，FY28更关注ROI",
+              "AI卡与自研芯片是资本开支变量"
+            ]
+          },
+          {
+            "heading": "触发条件",
+            "bullets": [
+              "产品收入达标",
+              "Maia 300集群、自研模型按期"
+            ]
+          },
+          {
+            "heading": "分歧/反证",
+            "bullets": [
+              "New Cloud交付延迟可造成季度错位",
+              "Maia目标仍受测试与客户转化约束"
+            ]
+          },
+          {
+            "heading": "观察",
+            "bullets": [
+              "2027年1月预算窗口",
+              "365 Copilot收入、Maia万卡部署与自由现金流"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "acecamp-na-cloud-capacity-20261127",
+      "category": "调研纪要",
+      "title": "AceCamp精读｜2027容量交付相对可见，2028审批与液冷成为折扣项",
+      "summary": "匿名北美云厂商专家称，Partner Cloud当前约0.5GW、占比较小，延期更多表现为租金和收入确认顺延；2027—2028年AI相关新增算力不足4GW，约一半项目已开工，2027交付可见度较高，2028则可能受新验收标准、电力与液冷建设影响。Vera Rubin尚可用Sidecar，后续Rubin Ultra需要液冷；到2029年新增推理容量约80%可能转向自建。数字及客户分配是渠道估算，未获云厂商或客户确认。",
+      "why": "精读原因：把容量签约、建设、上电、可调用和收入确认拆开，有助于避免把名义GW直接等同短期云收入。",
+      "source": "AceCamp匿名北美云厂商专家纪要",
+      "url": "https://www.acecamptech.com/article/detail/70569722",
+      "publishedAt": "2026-11-27",
+      "evidence": "全文来自授权收藏；0.5GW、4GW、客户分配和2029自建比例均为匿名专家口径。",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "数据中心",
+        "液冷",
+        "云计算"
+      ],
+      "research": {
+        "meetingDate": "2026-11-27",
+        "savedAt": "2026-11-28T15:43:14+08:00",
+        "updatedAt": "2026-11-28T15:43:18+08:00",
+        "sample": "匿名北美云基础设施专家；无项目清单与合同底稿",
+        "topics": [
+          {
+            "heading": "核心结论",
+            "bullets": [
+              "2027项目已开工，交付可见度更高",
+              "2028容量需对审批与液冷风险打折"
+            ]
+          },
+          {
+            "heading": "口径",
+            "bullets": [
+              "机房与电力就绪后约6个月才能供客户调用",
+              "Partner Cloud、租赁和自建会计确认不同"
+            ]
+          },
+          {
+            "heading": "分歧/反证",
+            "bullets": [
+              "客户长协金额不等于逐年具体需求",
+              "2029增量偏低也可能只是合同尚未谈妥"
+            ]
+          },
+          {
+            "heading": "观察",
+            "bullets": [
+              "2027年2—3月容量复核",
+              "Rubin Ultra液冷交付、电力与验收"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "acecamp-ai-cloud-gpu-supply-20261127",
+      "category": "调研纪要",
+      "title": "AceCamp精读｜B卡外租收紧是资源再分配，不等于库存耗尽",
+      "summary": "匿名阿里云产业专家称，自持GPU约127万张，约35%内部使用、65%对外；B系列自持约6.8万张、含租赁约12万张，另有约2.8万张H200租赁资源。近期新客B卡租赁及老客扩容收紧，材料解释为优先保障未来半年内部训练，并提供国产PPU替代或退款，而非库存归零。约60万张H200滞港、2027国产GPU预算与阿里云收入拆分均未获官方确认，必须作为待验证渠道说法。 后续以云控制台可售规格、交付周期、价格和国产卡实际迁移率验证供给变化。",
+      "why": "精读原因：区分现货库存、可租额度、内部保留和政策通关，可避免把“停止外租”误读成“算力耗尽”。",
+      "source": "AceCamp匿名AI云GPU供应链专家纪要",
+      "url": "https://www.acecamptech.com/article/detail/70569708",
+      "publishedAt": "2026-11-27",
+      "evidence": "全文来自授权收藏；库存、租赁、资本开支与收入数字未获阿里、供应商或海关公开材料确认。",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "阿里云",
+        "GPU租赁",
+        "平头哥"
+      ],
+      "research": {
+        "meetingDate": "2026-11-27",
+        "savedAt": "2026-11-28T15:45:16+08:00",
+        "updatedAt": "2026-11-28T15:46:06+08:00",
+        "sample": "匿名AI云产业专家；无库存台账、合同或海关文件",
+        "topics": [
+          {
+            "heading": "核心结论",
+            "bullets": [
+              "外租收紧优先保障自用",
+              "国产PPU替代与退款并行"
+            ]
+          },
+          {
+            "heading": "关键口径",
+            "bullets": [
+              "自持、租赁和H200等效算力不可混用",
+              "收入影响需区分GPU租赁与MaaS"
+            ]
+          },
+          {
+            "heading": "分歧/反证",
+            "bullets": [
+              "H200滞港数量与通关状态未证实",
+              "国产芯片性能、产能与客户接受度仍不确定"
+            ]
+          },
+          {
+            "heading": "观察",
+            "bullets": [
+              "未来两周资源政策与合同调整",
+              "PPU迁移成功率、B卡租价和云收入"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sourceChecks": [
+    {
+      "name": "OpenAI与核心团队",
+      "status": "已检查／无可核实新增",
+      "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+      "note": "官网、模型Release Notes及近7日公开线索已查；最新可核实模型说明仍为11月24日Healthcare配置，近24小时无新模型或价格变化。"
+    },
+    {
+      "name": "Tibo @thsottiaux",
+      "status": "已检查／原帖读取受限",
+      "url": "https://x.com/thsottiaux/with_replies",
+      "note": "独立搜索近24小时并回查7天；X未稳定展开原帖，官方Release Notes未出现可交叉确认的新额度、重置或套餐事实，未用索引摘要冒充原帖。"
+    },
+    {
+      "name": "Anthropic与核心团队",
+      "status": "已检查／无可核实新增",
+      "url": "https://www.anthropic.com/news",
+      "note": "新闻、研究、Claude Duet产品页与公开视频线索均查；新闻页日期展示存在异常，未据页面排序认定11月29日新发布。"
+    },
+    {
+      "name": "DeepSeek",
+      "status": "已检查／无可核实新增",
+      "url": "https://api-docs.deepseek.com/updates/",
+      "note": "官网、API更新、GitHub/HF、价格与开放方式均查；近24小时无新模型或小版本。"
+    },
+    {
+      "name": "MiniMax",
+      "status": "已检查／无可核实新增",
+      "url": "https://www.minimax.io/news",
+      "note": "官网、GitHub/HF与API均查；近24小时无新模型、小版本或价格变化。"
+    },
+    {
+      "name": "Qwen",
+      "status": "已检查／无可核实新增",
+      "url": "https://docs.qwencloud.com/changelog/models",
+      "note": "官方changelog、GitHub/HF和API均查；11月25日qwen4-max-preview退役已在历史日报收录，本期不重复。"
+    },
+    {
+      "name": "Kimi／Moonshot AI",
+      "status": "已检查／无可核实新增",
+      "url": "https://huggingface.co/moonshotai",
+      "note": "官网、GitHub/HF、API价格和开放方式均查；近24小时无可核实更新。"
+    },
+    {
+      "name": "GLM／Z.ai",
+      "status": "已检查／72小时验证缺口",
+      "url": "https://z.ai/blog/glm-5.4",
+      "note": "GLM-5.4仍未见AA、Epoch、METR公开条目，标准按量API价格、开放权重与可复现实测不完整；官方页本次可读性有限。"
+    },
+    {
+      "name": "StepFun",
+      "status": "已检查／无可核实新增",
+      "url": "https://platform.stepfun.com/",
+      "note": "官网、GitHub/HF与价格页均查；近24小时无新模型或小版本。"
+    },
+    {
+      "name": "百度ERNIE",
+      "status": "已检查／有独立基准",
+      "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
+      "note": "官方页、模型卡、千帆开放线索与AA独立评测均核验；官方自测、独立基准和真实任务缺口分开标注。"
+    },
+    {
+      "name": "Artificial Analysis／Epoch／METR",
+      "status": "已检查／仅AA有新增结果",
+      "url": "https://artificialanalysis.ai/changelog",
+      "note": "AA 11月26日加入ERNIE 5.5 Flash Preview；Epoch与METR未找到对应新评测。GLM-5.4仍缺三方结果。"
+    },
+    {
+      "name": "last30days",
+      "status": "已执行／社区证据不足",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "note": "v3.28.1，固定提交832d095；Python 3.13。安装免费yt-dlp 2026.11.23后，以--days 1、--as-of 2026-11-30、--plan和无Cookie设置执行Reddit/YouTube/HN/GitHub。返回Reddit 12、HN 2、GitHub 1、YouTube 0，但无证据簇通过相关性门槛；Reddit初始403后由免费keyless补充，GitHub为低限额未认证REST。"
+    },
+    {
+      "name": "Gavin Baker",
+      "status": "已检查／Boston原始讲话仍缺",
+      "url": "https://bostoninvestmentconference.com/agenda",
+      "note": "本人、主办方、Ted Seides与YouTube近24小时及7日回查；10月29日Boston场仍未找到原始音视频、字幕或文字稿，未用旧访谈替代。"
+    },
+    {
+      "name": "Brad Gerstner／Altimeter",
+      "status": "已检查／无可核实新增",
+      "url": "https://www.altimeter.com/",
+      "note": "本人、机构、BG2及公开视频近24小时和7日回查，未找到新的原始长访谈或长帖。"
+    },
+    {
+      "name": "Sarah Guo",
+      "status": "已检查／无可核实新增",
+      "url": "https://www.nopriors.com/",
+      "note": "本人、No Priors与公开视频回查；未发现近24小时新原始长访谈，旧节目不重复。"
+    },
+    {
+      "name": "Elad Gil",
+      "status": "已检查／无可核实新增",
+      "url": "https://blog.eladgil.com/",
+      "note": "本人博客、No Priors、YouTube回查；11月26日Sourcery已在11月27日报收录，本期不重复。"
+    },
+    {
+      "name": "Sundar Pichai",
+      "status": "已检查／无新本人长访谈",
+      "url": "https://www.youtube.com/@Google",
+      "note": "本人/Google、主持人、播客与YouTube近24小时并回查7天；仅见10月旧访谈重发线索。"
+    },
+    {
+      "name": "Andy Jassy",
+      "status": "已检查／无新本人长访谈",
+      "url": "https://www.youtube.com/@amazon",
+      "note": "本人/Amazon、主持人、播客与YouTube回查；未把第三方转述或10月旧节目冒充新访谈。"
+    },
+    {
+      "name": "Coatue",
+      "status": "已检查／公开页面无新增",
+      "url": "https://www.coatue.com/c/takes",
+      "note": "Takes、Public Markets Update及公开社媒线索查至11月29日；无可阅读全文的新观点。"
+    },
+    {
+      "name": "Apollo",
+      "status": "已检查／11月29日有更新",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark",
+      "note": "公开标题、摘要、图表来源可读；欧洲财政南北反转按机构观点收录，不当作评级或交易事实。"
+    },
+    {
+      "name": "The Information",
+      "status": "已检查／付费墙仅作线索",
+      "url": "https://www.theinformation.com/features/ai-infrastructure",
+      "note": "11月29日可读标题与导语涉及NVIDIA芯片分配、Mercor亚洲扩张；正文受订阅限制，未绕过、未把未读内容当确认事实。"
+    },
+    {
+      "name": "FUNDA AI",
+      "status": "已检查／公开归档日期不完整",
+      "url": "https://fundaai.substack.com/sitemap/2026",
+      "note": "检查Substack年度sitemap与公开文章线索；可见最新题目但列表日期/全文权限不完整，未据标题扩写。X原帖访问不稳定。"
+    },
+    {
+      "name": "Elon Musk本人X",
+      "status": "已检查／原帖读取受限",
+      "url": "https://x.com/elonmusk",
+      "note": "只检查科技/宏观相关近24小时与7日线索；未稳定读取原帖全文，索引摘要未采纳为事实。"
+    },
+    {
+      "name": "SpaceX官方X／官网",
+      "status": "已检查／无可核实新增",
+      "url": "https://x.com/SpaceX",
+      "note": "与Elon本人分开检查；X原帖读取受限，官网与公开公告未见近24小时可核实重大披露。"
+    },
+    {
+      "name": "Ara Kharazian",
+      "status": "已检查／无近24小时新增",
+      "url": "https://econlab.substack.com/",
+      "note": "本人Substack、X/LinkedIn与公开视频线索回查；最新可核实Ramp AI Index为11月11日，未外推为全市场。"
+    },
+    {
+      "name": "Ramp AI Index",
+      "status": "已检查／无近24小时新增",
+      "url": "https://ramp.com/data/ai-index",
+      "note": "官方研究页与公司公开社媒查至11月29日；未见新月度数据。Ramp客户样本不外推美国全体企业。"
+    },
+    {
+      "name": "Apple IR/SEC",
+      "status": "已检查／非财报日",
+      "url": "https://investor.apple.com/",
+      "note": "未见11月29—30新财报或重大IR公告。"
+    },
+    {
+      "name": "Microsoft IR/SEC",
+      "status": "已检查／非财报日",
+      "url": "https://www.microsoft.com/en-us/Investor",
+      "note": "未见11月29—30新财报；AceCamp匿名Azure纪要与公司披露分开。"
+    },
+    {
+      "name": "Alphabet／Google IR",
+      "status": "已检查／非财报日",
+      "url": "https://abc.xyz/investor/",
+      "note": "未见11月29—30新财报或重大IR公告。"
+    },
+    {
+      "name": "Amazon／AWS IR",
+      "status": "已检查／非财报日",
+      "url": "https://ir.aboutamazon.com/",
+      "note": "未见11月29—30新财报；未把第三方算力转述当Jassy本人新访谈。"
+    },
+    {
+      "name": "Meta IR",
+      "status": "已检查／非财报日",
+      "url": "https://investor.atmeta.com/",
+      "note": "未见11月29—30新财报或重大IR公告。"
+    },
+    {
+      "name": "NVIDIA IR／活动",
+      "status": "已检查／无新财报",
+      "url": "https://investor.nvidia.com/",
+      "note": "11月17日财报已属历史；本期新增为Reuters转述的东南亚暂停线索，公司未确认范围。重大活动分项未见新官方技术文档。"
+    },
+    {
+      "name": "Tesla IR",
+      "status": "已检查／非财报日",
+      "url": "https://ir.tesla.com/",
+      "note": "未见11月29—30新财报或重大IR公告。"
+    },
+    {
+      "name": "IBM IR",
+      "status": "已检查／非财报日",
+      "url": "https://www.ibm.com/investor",
+      "note": "未见11月29—30新财报。"
+    },
+    {
+      "name": "Oracle IR",
+      "status": "已检查／非财报日",
+      "url": "https://investor.oracle.com/",
+      "note": "未见11月29—30新财报。"
+    },
+    {
+      "name": "Netflix IR",
+      "status": "已检查／非财报日",
+      "url": "https://ir.netflix.net/",
+      "note": "未见11月29—30新财报。"
+    },
+    {
+      "name": "TI／Lam／AMD／Intel／Broadcom／Micron",
+      "status": "已检查／非当日财报",
+      "url": "https://investor.amd.com/",
+      "note": "逐家公司核对财报日历与IR；本期无已发布新财报。Broadcom下一次公开日历指向12月9日，Micron指向12月17日，未提前当作业绩。"
+    },
+    {
+      "name": "Sandisk／SNDK",
+      "status": "已检查／无新财报",
+      "url": "https://investor.sandisk.com/",
+      "note": "FY2027Q1已在10月30日报收录；11月27日股价异动纳入行情，不当作新财报。"
+    },
+    {
+      "name": "AXT／AXTI",
+      "status": "已检查／无新财报",
+      "url": "https://investors.axt.com/",
+      "note": "2026Q3已在10月30日报收录；未见11月29—30新IR公告。"
+    },
+    {
+      "name": "中国政策",
+      "status": "已检查／有资本市场政策",
+      "url": "https://www.mee.gov.cn/ywdt/szyw/202611/t20261127_1187530.shtml",
+      "note": "国务院11月27日政策部署补录；无新增额度或实际投放，未写成直接增量资金。"
+    },
+    {
+      "name": "美伊／俄乌／中美与选举",
+      "status": "已检查／有周末变化",
+      "url": "https://www.reuters.com/world/china/china-says-reunification-cannot-be-stopped-after-taiwan-election-2026-11-29/",
+      "note": "检查近24小时重大变化；区分台湾地方选举结果与两岸表态、俄方谈判指责与停火事实、OPEC+对美伊油流的判断。"
+    },
+    {
+      "name": "美国市场／SOX",
+      "status": "已检查／11月27日半日收盘",
+      "url": "https://www.reuters.com/business/wall-st-futures-surge-investors-return-holiday-2026-11-27/",
+      "note": "纳指、标普、道指、SOX、市场宽度和周度基金流量已核；半日成交不计算20日均量比。"
+    },
+    {
+      "name": "亚洲市场资金面",
+      "status": "已检查／11月27日收盘",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1879507-20261127.htm",
+      "note": "A股、港股、日本、韩国、台湾逐市场核对；外资/南向日频数据缺统一原始口径，未编造。"
+    },
+    {
+      "name": "Wind／市场图表",
+      "status": "当前会话未暴露可调用工具／历史趋势省略",
+      "url": "https://www.wind.com.cn/",
+      "note": "用户已安装Wind，但本会话无可调用Wind工具；未取得SOX、四大CSP等权、IGV、10Y完整对齐历史序列，因此省略整个trend字段，只保留核验快照、当日涨跌与异动。"
+    },
+    {
+      "name": "Cubox AceCamp",
+      "status": "已完成／22篇元数据、5篇全文",
+      "url": "https://www.acecamptech.com/",
+      "note": "实时只读连接成功；11月27—29普通22篇、归档0篇，分页至nextCursor=null并去重。仅对刚列出的5个ID读全文，不读批注/平台AI摘要，不改变收藏状态。"
+    }
+  ],
+  "updatedAt": "2026-11-30T08:43:42+08:00",
+  "marketDashboard": {
+    "tradeDate": "2026-11-27",
+    "snapshot": [
+      {
+        "label": "纳斯达克综合指数",
+        "displayValue": "24,129.50",
+        "change": 2.31,
+        "displayChange": "+2.31%",
+        "note": "11月27日13:00 ET半日收盘"
+      },
+      {
+        "label": "标普500",
+        "displayValue": "7,297.49",
+        "change": 1.6,
+        "displayChange": "+1.60%",
+        "note": "11月27日13:00 ET半日收盘"
+      },
+      {
+        "label": "道琼斯工业指数",
+        "displayValue": "50,774.94",
+        "change": 1.18,
+        "displayChange": "+1.18%",
+        "note": "11月27日13:00 ET半日收盘"
+      },
+      {
+        "label": "SOX",
+        "displayValue": "9,186.706",
+        "change": 4.693,
+        "displayChange": "+4.69%",
+        "note": "11月27日指数日终"
+      },
+      {
+        "label": "美国10年期国债收益率",
+        "displayValue": "4.94%",
+        "change": 9,
+        "displayChange": "+9 bp",
+        "note": "11月27日财政部日终，较11月25日"
+      }
+    ],
+    "snapshotNote": "11月27日美国感恩节后提前于13:00 ET收市；股票成交量为半日，不与完整交易日20日均量直接比较。国债变动以11月25日至27日同一财政部日终口径计算。",
+    "performance": [
+      {
+        "name": "纳斯达克（11/27）",
+        "changePct": 2.31
+      },
+      {
+        "name": "标普500（11/27）",
+        "changePct": 1.6
+      },
+      {
+        "name": "道指（11/27）",
+        "changePct": 1.18
+      },
+      {
+        "name": "SOX（11/27）",
+        "changePct": 4.69
+      },
+      {
+        "name": "上证综指（11/27）",
+        "changePct": 3.73
+      },
+      {
+        "name": "沪深300（11/27）",
+        "changePct": 4.17
+      },
+      {
+        "name": "创业板（11/27）",
+        "changePct": 11.61
+      },
+      {
+        "name": "恒生指数（11/27）",
+        "changePct": 2.11
+      },
+      {
+        "name": "恒生科技（11/27）",
+        "changePct": 6.45
+      },
+      {
+        "name": "日经225（11/27）",
+        "changePct": 2.11
+      },
+      {
+        "name": "TOPIX（11/27）",
+        "changePct": 1.72
+      },
+      {
+        "name": "KOSPI（11/27）",
+        "changePct": 4.34
+      },
+      {
+        "name": "台湾加权（11/27）",
+        "changePct": 0.4
+      }
+    ],
+    "movers": [
+      {
+        "symbol": "SNDK",
+        "name": "Sandisk",
+        "session": "常规半日交易",
+        "asOf": "2026-11-27 13:00 ET",
+        "changePct": 15.98,
+        "relativeVolume20d": null,
+        "volumeNote": "成交9793万股；半日交易且未取得统一20日均量口径，不写放量",
+        "catalyst": "存储与AI基础设施链超跌反弹；未发现当日新财报，避免把行情当公司披露。",
+        "url": "https://investor.sandisk.com/"
+      },
+      {
+        "symbol": "MU",
+        "name": "Micron",
+        "session": "常规半日交易",
+        "asOf": "2026-11-27 13:00 ET",
+        "changePct": 8.68,
+        "relativeVolume20d": null,
+        "volumeNote": "成交2690万股；半日交易且未取得统一20日均量口径",
+        "catalyst": "存储价格与AI需求预期推动板块反弹，无单一公司新公告可完全解释。",
+        "url": "https://investors.micron.com/"
+      },
+      {
+        "symbol": "MRVL",
+        "name": "Marvell",
+        "session": "常规半日交易",
+        "asOf": "2026-11-27 13:00 ET",
+        "changePct": 7.71,
+        "relativeVolume20d": null,
+        "volumeNote": "成交1835万股；半日交易且未取得统一20日均量口径",
+        "catalyst": "AI定制芯片与数据中心网络板块反弹，下一周财报前预期修复。",
+        "url": "https://investor.marvell.com/"
+      }
+    ],
+    "selectionNote": "三家公司分别覆盖NAND/企业级存储、DRAM/HBM与AI定制芯片/网络。未凑足云互联网或软件公司，因为当日可核验、满足阈值且有基本面催化的候选不足。20日量比均为null；成交量不等于净流入。当前会话无可调用Wind工具，且四组完整对齐历史序列不足，按规则省略trend字段及重点趋势栏目。",
+    "sources": [
+      {
+        "name": "美国11月27日收盘",
+        "url": "https://www.reuters.com/business/wall-st-futures-surge-investors-return-holiday-2026-11-27/"
+      },
+      {
+        "name": "SOX日终数据",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/bc-select-stock-indices-223014993.html"
+      },
+      {
+        "name": "美国财政部收益率曲线",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026"
+      },
+      {
+        "name": "亚洲市场收盘",
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1879507-20261127.htm"
+      }
+    ]
+  }
+}
