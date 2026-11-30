@@ -1,0 +1,2397 @@
+{
+  "date": "2026-11-30",
+  "title": "AI Tracker月报",
+  "reportType": "monthly",
+  "periodStart": "2026-10-31T18:00:00+08:00",
+  "periodEnd": "2026-11-30T18:00:00+08:00",
+  "archiveSummary": "AI能力与订单继续增长，但长任务成本、算力许可和融资约束重塑利润；SOX急跌后修复，基金赎回与政策实际投放仍待验证。",
+  "intro": "11月研究主线：从“AI增长是否真实”转向“谁能以可接受的资本与验证成本兑现增长”。本期按科技资讯、市场行情、调研纪要综合判断变化、反证与12月指标；仅使用已入库资料，少量免费官方原文复核，不把缺档当无更新。",
+  "coverage": "Asia/Shanghai统计区间[2026-10-31 18:00,2026-11-30 18:00)，左闭右开，接续上期月报。读取21期日报327条、5期周报135条及最近月报；数量含重复与前期背景，非独立事件数。最新日报实际资料至11月30日08:43，18:00前未入库新闻/收藏仍属缺口，18:00后内容顺延下期。市场最近归档完整日为11月27日，非30日月末最终行情。AceCamp只综合归档详记，不直接访问Cubox/飞书；久谦全文未入库，不据此称无纪要。",
+  "takeaways": [
+    "BIS远程算力规则把竞争约束延伸至云端许可与最终用户；中国模型和服务器排期影响仍须逐单核验，匿名延期不当公司指引。",
+    "Claude/GPT/Gemini及中国模型能力继续推进，但时延、总token、harness、人工复核和可部署性决定成功任务成本，最高分不是生产ROI。",
+    "NVIDIA、AMD、Arista与Dell验证需求，CoreWeave利息、阿里集团FCF与软件积压质量显示收入和股东现金回报分离。",
+    "SOX在月中急跌后修复，截至11月25日基金仍赎回；中国稳市框架强化但实际投放待核，不以半日量或政策承诺推净流入。",
+    "跨57份已归档纪要的六主题判断：有效产能、客户验收、同合同价格、集群效率和任务毛利比名义订单更重要；久谦与未归档材料明确缺失。"
+  ],
+  "sectionOverviews": {
+    "technology": {
+      "summary": "11月的证据并不支持“AI需求统一转弱”，更接近能力、收入和股东回报开始分层。月初Kimi开放权重及AMD、Arista、应用广告业绩验证进步，月中Claude/GPT/Gemini再升级、Anthropic完成融资，月底Dell积压和云增长仍强；但长任务延迟、人工验证、利息和资本开支压住可兑现利润。中国模型从预览走到Qwen正式API、ERNIE权重与独立测评，GLM‑5.4则仍缺同版本独立结果。BIS把约束延伸至云端许可，NVIDIA先交接后复职又说明治理状态必须更新到最新，而非停留在冲击标题。12月研究重点不再只是榜单和订单，而是可交付算力、每成功任务成本、现金转换及企业续费；官方自测、独立结果、开发者体验和投资人情景始终分开。",
+      "points": [
+        "最重要变化：技术和正式收入仍增长，许可、系统交付、验证与融资成为增长兑现的共同约束。",
+        "分歧/反证：最高模型总分可能伴随高成本和长等待；强积压不等于利润/现金；渠道Qwen规格已被官方反证，不能用匿名数字覆盖公司事实。",
+        "12月观察：GLM独立结果、Kimi/ERNIE部署经济性、Qwen权重与账单；ChatGPT/Codex共享额度实际生效；CSP资本开支/FCF、许可个案、客户验收与AI续费。"
+      ]
+    },
+    "markets": {
+      "summary": "归档行情呈现的是高波动去风险后修复，而非确认资金全面回流：SOX在11月首个完整周跌12.15%、16—20日再跌约17.1%，23—27日反弹约9.25%，同期股票和科技基金仍净赎回。无风险利率月中上台阶、月底10Y回到4.94%，原油同合约下行也未消除能源与信用溢价。中国稳市政策由流动性后盾、发债注资推进至国家队与长期资金框架，但宣布、额度、实际投放不能跳步。亚洲科技链月中同步承压，月底中港韩反弹弹性大，外资与南向确认不足。最近入库完整交易日为11月27日，30日亚洲收盘未入库、美股尚未开盘，本期不冒称完整月末行情、不计算全月收益或资金净额；日本周频、韩台二级转引和半日成交均保留口径。",
+      "points": [
+        "最重要变化：风险定价由AI需求转向资本成本、信用和交付回报；中国政策改善尾部预期，不等于盈利已经见底。",
+        "分歧/反证：价格反弹与截至11月25日基金赎回并存；利率下行可来自避险；半日量不可和完整日均量硬比，成交量不是净流入。",
+        "12月观察：正常交易日SOX相对强弱/宽度、ETF与基金实际申赎；南向、韩台外资、日本有统计期周频；国常会后续额度/回购/ETF份额、正式关税与能源实物流。"
+      ]
+    },
+    "research": {
+      "summary": "本月从日报可恢复83份有精确文章链接、收藏落在本期的归档详记；六张跨纪要综合选用其中57份唯一原链接，并以周报去重对照，不把同向渠道视为独立样本。共同框架从“需求多大”细化为“谁能稳定交付、以什么成本确认利润”：云要穿过融资/并网/验收，存储要区分HBM、服务器与消费合同/现货，光互联要看DSP和可靠性，国产卡要看完整集群效率，企业Agent要算FDE与人工验证，电力液冷要看许可和现场联调。Qwen渠道被官方反证、HBM份额和GPU租价口径不一，是保留分歧而不平均数字的具体例子。本次仅阅读仓库已有自有摘要与详记，未访问私人平台或重读原文；五期周报均记载久谦实时访问未完成，非精选全文、缺失精确链接及未入库收藏不能据标题补全。",
+      "points": [
+        "最重要变化：六条产业链都应由名义订单/卡数/GW/Token，转向有效产能、客户验收、成功任务和现金回报。",
+        "分歧/反证：同型号不同期限租价不可合成指数；HBM份额分母不齐；消费现货转弱不代表服务器一起转弱；国产迁移和模型路由不自动提高全成本毛利。",
+        "12月观察：同合同GPU租金/DSCR、存储ASP/库存、DSP与InP认证、国产集群MFU/故障恢复、企业部署与续费、冷板/CDU和上电验收。",
+        "覆盖缺口：83份是可恢复的归档详记，不是私有平台全库或本月原文总数；久谦没有已入库全文，月末30日上午至18:00未归档资料顺延后续核验。"
+      ]
+    }
+  },
+  "items": [
+    {
+      "id": "monthly-compute-control-20261130",
+      "category": "产业链新闻",
+      "title": "算力监管｜从芯片物流延伸至云端使用，月底开始影响交付节奏",
+      "summary": "11月16日BIS公布、19日生效的远程算力规则，把第三国数据中心、最终受益人和显著规模算力使用纳入约束；商业推荐系统排除不代表全部云服务豁免。26日Reuters转述FT称东南亚部分服务器暂停交付，另有中国模型排期延后预测；范围、期限与排期均未获公司确认。中国26日通信网方案提出6G、万兆光网、卫星和算网协同，但规划不是现成订单。",
+      "why": "月初主要讨论GPU、电力和融资，月末还要把许可、KYC和合同适用加入交付模型。国内替代不自动一比一承接海外预算；下月看逐单许可、上电验收与回款。",
+      "source": "AI Tracker归档综合｜证据级别分列",
+      "url": "https://public-inspection.federalregister.gov/2026-23529.pdf",
+      "publishedAt": "2026-11-16",
+      "evidence": "月度综合；原始日期、版本及证据级别见相关来源，不将汇总日改为发布日期。",
+      "tags": [
+        "产业链新闻",
+        "月度综合",
+        "科技监管",
+        "中国模型"
+      ],
+      "relatedSources": [
+        {
+          "title": "美国BIS将先进计算管制延伸至第三国远程算力访问",
+          "url": "https://public-inspection.federalregister.gov/2026-23529.pdf",
+          "date": "2026-11-16",
+          "evidence": "归档2026-11-17；官方检查稿明确生效日为正式刊登日，当前排期为11月19日；未把11月16日公告写成规则已经生效。显著规模阈值与ECCN适用仍需逐项看监管文本。"
+        },
+        {
+          "title": "英伟达东南亚服务器出货暂停｜监管执行与供给节奏待公司确认",
+          "url": "https://www.reuters.com/world/asia-pacific/nvidia-halts-chip-shipments-southeast-asia-ft-reports-2026-11-26/",
+          "date": "2026-11-26",
+          "evidence": "归档2026-11-30；报道基于FT及匿名信源，公司未确认范围和期限；与已于11月19日生效的规则分开表述。"
+        },
+        {
+          "title": "远程算力管制开始传导至中国模型迭代节奏",
+          "url": "https://www.reuters.com/world/china/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-2026-11-26/",
+          "date": "2026-11-26",
+          "evidence": "归档2026-11-27；BIS官方确认规则及11月19日生效；模型延期、训练资源和反蒸馏影响来自Reuters匿名信源，Z.ai未评论。"
+        },
+        {
+          "title": "中国发布新一代通信网建设实施方案",
+          "url": "https://www.cac.gov.cn/2026-11/26/c_1797453575920530.htm",
+          "date": "2026-11-26",
+          "evidence": "归档2026-11-27；目标和任务来自工信部联通信〔2026〕267号；方案为规划与实施要求，不等于项目已招标、额度已落实或收入已确认。"
+        }
+      ]
+    },
+    {
+      "id": "monthly-frontier-evals-20261130",
+      "category": "独立测评",
+      "title": "前沿模型｜能力继续上升，成功任务成本与验证成为比较单位",
+      "summary": "11月9日Claude Fable/Mythos 5.2、17日GPT‑6.2、18日Gemini 4 Neon相继发布。归档AA快照中Fable Max约65分、26.54美元/任务、44.5分钟；11月22日v5.0.1的Astra Max62分、约4美元/任务、15.1分钟，Neon xhigh61分、6.44美元/任务、22.3分钟。日期、档位、滚动端点不同，不能按小分差宣布全面胜负。Epoch真实工作量表Astra/Codex均值65%、Fable/Claude Code82%，这是评分而非成功率。",
+      "why": "真实工作、长任务无输出和harness敏感性是月内关键反证。METR约40小时覆盖旧版本且区间极宽，不能套GPT‑6.2；下月固定模型、框架、时限，比较总token、重试、人工验证和尾部失败。",
+      "source": "AI Tracker归档综合｜证据级别分列",
+      "url": "https://artificialanalysis.ai/models/claude-fable-5-2",
+      "publishedAt": "2026-11-09",
+      "evidence": "月度综合；原始日期、版本及证据级别见相关来源，不将汇总日改为发布日期。",
+      "tags": [
+        "独立测评",
+        "月度综合",
+        "OpenAI",
+        "Anthropic",
+        "Google",
+        "任务成本"
+      ],
+      "relatedSources": [
+        {
+          "title": "Claude Fable 5.2｜能力领先，但推理档位与运行框架改变可用性",
+          "url": "https://artificialanalysis.ai/models/claude-fable-5-2",
+          "date": "2026-11-09",
+          "evidence": "归档2026-11-15；AA为11月15日读取的动态快照；非本轮复现实验。不同Harness不可拼成同一排名。"
+        },
+        {
+          "title": "GPT‑6.2周评｜综合能力提升，真实工作与最高档效率仍分化",
+          "url": "https://artificialanalysis.ai/models/gpt-6-2-astra",
+          "date": "2026-11-17",
+          "evidence": "归档2026-11-22；本轮读取AA模型页和Epoch原始量表；修正日报把65%误读为通过率的风险。没有新运行付费API或私人测试。"
+        },
+        {
+          "title": "Gemini 4 Neon专题｜AA 61分，但xhigh并非低成本短任务",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+          "date": "2026-11-18",
+          "evidence": "归档2026-11-22；本轮读取官方发布及AA模型页。官方引用榜单名次与11月22日动态名次不同，不照搬发布时排名；默认high与xhigh分开。"
+        },
+        {
+          "title": "METR新研究｜长任务能力上升，不等于自主替代一周研究工作",
+          "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+          "date": "2026-11-20",
+          "evidence": "归档2026-11-22；本轮读取概览、方法覆盖、时间跨度表及失败讨论；未逐条审计全部运行日志。时间跨度是50%阈值统计估计，不是连续运行承诺。"
+        }
+      ]
+    },
+    {
+      "id": "monthly-kimi-20261130",
+      "category": "独立测评",
+      "title": "Kimi K3.1 Pro｜开放权重扩大选择，长时延与多卡门槛限制替代范围",
+      "summary": "11月4日开放权重后，2.8T总参数、104B激活和1M上下文扩展可部署能力；11月5日AA v5归档46分、开放榜1/25，但首token约146秒、37.1分钟/任务、3.68美元/任务。NIM给出8张B300方案，配置或解析器错误可出现HTTP 200却输出错误。官方Terminal-Bench版本应为4.0，不能沿用早日报误记的2.0。月底仓库更新不等于新旗舰。",
+      "why": "判断由权重开放转到等待、硬件和运维总成本；下月看量化、长上下文、工具解析与同框架复测，不与不同AA版本/推理档裸比。",
+      "source": "AI Tracker归档综合｜证据级别分列",
+      "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+      "publishedAt": "2026-11-04",
+      "evidence": "月度综合；原始日期、版本及证据级别见相关来源，不将汇总日改为发布日期。",
+      "tags": [
+        "独立测评",
+        "月度综合",
+        "Kimi",
+        "开放权重"
+      ],
+      "relatedSources": [
+        {
+          "title": "Kimi K3.1 Pro：开放权重能力跃升，但长时延与多卡门槛限制替代范围",
+          "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+          "date": "2026-11-04",
+          "evidence": "归档2026-11-08；官方成绩与独立AA/真实任务分开；Kimi用max、temperature1、top_p0.95，官方横向表并非同一harness统一重跑。本次Plotly链接复抓受限，不冒称重新读取全文。"
+        },
+        {
+          "title": "Kimi K3.1 Pro部署跟踪：NIM给出8张B300方案，HTTP 200仍可能不代表正确输出",
+          "url": "https://docs.nvidia.com/nim/large-language-models/latest/get-started/advanced/model-specific-deployment-considerations.html",
+          "date": "2026-11-06",
+          "evidence": "归档2026-11-06；页面精确首发日未标，记为11/6核查，不改写为新模型发布日期。实验镜像2.1.6-variant-kimi-k3.1-pro；未执行付费推理或自行跑分。"
+        }
+      ]
+    },
+    {
+      "id": "monthly-qwen4-20261130",
+      "category": "模型发布",
+      "title": "Qwen4-Max｜预览、正式版与计费生命周期先后落地",
+      "summary": "11月11日预览、16日正式发布，官方2.4T总参数、71B激活、1M上下文，Token Plan/API可用，小型开放权重仍是计划。Work360少35%token、低约60%任务成本是对前代的官方自测。11月22日AA v5.0.1仍43分、3.27美元/任务、26.9分钟；滚动延迟改善不证明权重升级。25日10:00预览ID退役并路由正式版、结束折扣，早期预告时点不再沿用。",
+      "why": "正式规格与发布日期反证渠道4T/100B及12月发布说法。下月固定模型ID、账单和回归任务，验证开放权重兑现与跨应用失败。",
+      "source": "AI Tracker归档综合｜证据级别分列",
+      "url": "https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max",
+      "publishedAt": "2026-11-16",
+      "evidence": "月度综合；原始日期、版本及证据级别见相关来源，不将汇总日改为发布日期。",
+      "tags": [
+        "模型发布",
+        "月度综合",
+        "Qwen",
+        "官方自测",
+        "API价格"
+      ],
+      "relatedSources": [
+        {
+          "title": "Qwen4-Max正式发布｜2.4T总参数、71B激活与1M上下文",
+          "url": "https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max",
+          "date": "2026-11-16",
+          "evidence": "归档2026-11-17；官方规格与官方自测；较旧模型的35% token和60%成本降幅来自专有Work360，未与独立结果混写。较小开放权重版本仅称“即将发布”，尚未开放。"
+        },
+        {
+          "title": "Qwen4‑Max专题｜正式开放API，官方效率改善不等于跨模型领先",
+          "url": "https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max",
+          "date": "2026-11-16",
+          "evidence": "归档2026-11-22；官方自测、独立滚动测量和匿名渠道分开。API完整区域价与默认档位沿用日报文档，AA页面标默认xhigh，不能与官方high自测直接比较。"
+        },
+        {
+          "title": "Qwen4-Max Preview退役并自动路由至正式版",
+          "url": "https://docs.qwencloud.com/changelog/models",
+          "date": "2026-11-25",
+          "evidence": "归档2026-11-27；发布日期、退役时间、自动路由和计费变化均来自官方日志；未找到相应独立效果评测。"
+        }
+      ]
+    },
+    {
+      "id": "monthly-ernie-20261130",
+      "category": "独立测评",
+      "title": "ERNIE 5.5 Flash Preview｜从权重承诺走到独立结果，冗长输出仍是反证",
+      "summary": "11月11日预览时主要是官方规格和拟开放承诺；月底已归档确认Preview权重Apache 2.0，280B总参数、14B激活、1M上下文，不能混用Base许可证。AA 11月26日v5.0.2、high得31分，1.14美元/任务、12.6分钟，首答案约11秒、183 token/s，整套输出141M token。AA采用的价格不是本次独立核对的官方账单。",
+      "why": "证据链补到独立基准，仍缺Epoch/METR和统一生产任务复现。低首token不等于低完成时延；下月看量化、内存、长上下文和失败样本。",
+      "source": "AI Tracker归档综合｜证据级别分列",
+      "url": "https://artificialanalysis.ai/models/ernie-5-5-flash",
+      "publishedAt": "2026-11-26",
+      "evidence": "月度综合；原始日期、版本及证据级别见相关来源，不将汇总日改为发布日期。",
+      "tags": [
+        "独立测评",
+        "月度综合",
+        "ERNIE",
+        "开放权重"
+      ],
+      "relatedSources": [
+        {
+          "title": "ERNIE 5.5 Flash Preview专题｜开放权重可核验，AA测得31分但输出冗长",
+          "url": "https://artificialanalysis.ai/models/ernie-5-5-flash",
+          "date": "2026-11-26",
+          "evidence": "归档2026-11-29；AA新增评测日来自changelog；原始首发/权重上传的准确日未从当前官方页完整核实，不以二手文章日期替代。官方API可用、权重许可与AA能力/费用分开。"
+        },
+        {
+          "title": "ERNIE 5.5 Flash Preview｜AA得分31，但尚缺真实任务复现",
+          "url": "https://artificialanalysis.ai/models/ernie-5-5-flash/",
+          "date": "2026-11-26",
+          "evidence": "归档2026-11-30；AA公开模型页与11月26日changelog；官方页确认API，HF确认Apache 2.0 Preview权重。未找到Epoch、METR或带统一任务设置的第三方真实工作负载复测。"
+        }
+      ]
+    },
+    {
+      "id": "monthly-china-model-engineering-20261130",
+      "category": "模型发布",
+      "title": "中国模型证据分层｜GLM上线待测，DeepSeek与MiniMax推进工具和部署",
+      "summary": "GLM‑5.4于23日进入Coding Plan、ZCode与Chat，Low/High/Max默认Max；截至已归档检查，标准API价、权重和AA/Epoch/METR不齐。DeepSeek应用API与搜索/抓取计费改变工作流成本，deepseek-flash仍对应1017。MiniMax H3-Image开放4K权重，速度取决于硬件、采样器和分辨率；StepX-OPD是论文，非StepFun旗舰。腾讯Hy4 flash低价与内部盲测不是独立结果。",
+      "why": "逐家保留关注，模板PR、元数据合并或HF updated不当新权重。下月补GLM同档任务效率、H3盲测和DeepSeek端到端账单；MiMo渠道型号不升格官方发布。",
+      "source": "AI Tracker归档综合｜证据级别分列",
+      "url": "https://z.ai/blog/glm-5.4",
+      "publishedAt": "2026-11-23",
+      "evidence": "月度综合；原始日期、版本及证据级别见相关来源，不将汇总日改为发布日期。",
+      "tags": [
+        "模型发布",
+        "月度综合",
+        "GLM",
+        "DeepSeek",
+        "MiniMax",
+        "StepFun",
+        "腾讯",
+        "MiMo"
+      ],
+      "relatedSources": [
+        {
+          "title": "中国模型周观察｜GLM-5.4已进产品，独立验证仍未跟上",
+          "url": "https://z.ai/blog/glm-5.4",
+          "date": "2026-11-23",
+          "evidence": "归档2026-11-29；官方自测、独立评测与开发者体验分别标注。本次Z.ai不可读；不把AA新出现的GLM-5.3衍生模型当GLM-5.4测评。"
+        },
+        {
+          "title": "DeepSeek应用API专题｜从推理报价转向完整工作流成本",
+          "url": "https://api-docs.deepseek.com/updates/",
+          "date": "2026-11-13",
+          "evidence": "归档2026-11-15；仅免费读取官方文档，未调用收费API；产品开放不等于质量得到独立验证。"
+        },
+        {
+          "title": "MiniMax H3-Image专题｜开放权重可部署，速度与质量须同配置比较",
+          "url": "https://www.minimax.io/blog/minimax-h3-image",
+          "date": "2026-11-11",
+          "evidence": "归档2026-11-15；本轮重读官方页面；开发者结果只聚合归档，未自行运行模型。"
+        },
+        {
+          "title": "中国模型工程进展：权重、模板、研究论文与API计费不能混作新模型",
+          "url": "https://huggingface.co/Qwen",
+          "date": "2026-11-07",
+          "evidence": "归档2026-11-08；Qwen PR仅核验到标题，未声称全已合并；MiniMax PR #7为结果元数据；API全档计费与全仓提交未穷尽。"
+        },
+        {
+          "title": "腾讯混元Hy4 flash发布｜12B激活参数、1M上下文与低价办公定位",
+          "url": "https://www.tencent.com/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows/",
+          "date": "2026-11-16",
+          "evidence": "归档2026-11-22；参数、价格和速度均来自官方；WorkIndex、1/13至1/20成本比及接近Claude Haiku 5.5的满意度属于官方自测，AA/Epoch/METR未见对应公开专项。 本轮只复核11月17日归档，未重新运行API；独立专项失败集仍缺。"
+        }
+      ]
+    },
+    {
+      "id": "monthly-openai-commercialization-20261130",
+      "category": "核心团队",
+      "title": "OpenAI商业化｜采购、钱包、语音与额度进入总账单管理",
+      "summary": "月内Enterprise进入AWS Marketplace，Wallet向美国部分Pro逐步开放；GPT-Live-1.1 API主动0.05美元/分钟、待机0.02美元/分钟，后台模型和工具另计。Healthcare配置进入API不自动满足BAA等要求。12月Plus/Pro/Business的ChatGPT与Codex共享额度、Instant chat例外是未来政策，不写成11月全面生效；Tibo本人和产品发现账号分开，Dots候选模型扩展按计划标注。",
+      "why": "从单token价格转向席位、占用、工具和合规成本。下月核对生效日、实际额度、Usage重置记录与付费转化；官方对使用体验的预期不当实测。",
+      "source": "AI Tracker归档综合｜证据级别分列",
+      "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits",
+      "publishedAt": "2026-11-02核验；官方页未给首次发布日期，政策自2026年12月起",
+      "evidence": "月度综合；原始日期、版本及证据级别见相关来源，不将汇总日改为发布日期。",
+      "tags": [
+        "核心团队",
+        "月度综合",
+        "OpenAI",
+        "Tibo"
+      ],
+      "relatedSources": [
+        {
+          "title": "OpenAI确认12月起ChatGPT与Codex共享额度，Plus包含在内、Instant chat除外",
+          "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits",
+          "date": "2026-11-02核验；官方页未给首次发布日期，政策自2026年12月起",
+          "evidence": "归档2026-11-02；已实际读取官方帮助页全文。Tibo 10月28日Chat/Work整合回应和Tibor Blaho 10月29日结账页截图仅为早期线索；两者不是同一账号。X原帖直读403，未把索引/镜像冒充已读原帖。正式结论以本次读取的OpenAI帮助页为准。"
+        },
+        {
+          "title": "OpenAI GPT‑Live‑1.1进入API，新增待机计费",
+          "url": "https://developers.openai.com/api/docs/models/gpt-live-1.1",
+          "date": "2026-11-20",
+          "evidence": "归档2026-11-23；模型ID、能力描述和费率来自OpenAI官方模型页与定价页；开发者社区公告核验API上线日期。官方系统卡属于公司自测，未发现发布后72小时内可复现的高质量独立语音评测。"
+        },
+        {
+          "title": "OpenAI向API开放医疗模型配置",
+          "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+          "date": "2026-11-24",
+          "evidence": "归档2026-11-25；官方发布确认配置、Responses API入口、专用医疗索引及非医疗建议限制；第三方GitHub仅显示模型目录快速接入，尚不是独立质量测评。"
+        },
+        {
+          "title": "OpenAI补录｜ChatGPT Wallet向美国部分Pro用户逐步开放",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "date": "2026-11-13",
+          "evidence": "归档2026-11-16；官方产品事实；未把灰度开放写成所有Plus、Business或全球用户已可用，也未把用户授权写成Agent可自主付款。"
+        },
+        {
+          "title": "企业AI商业化｜采购更便利，Token量增长快于支出",
+          "url": "https://ramp.com/data/ai-index",
+          "date": "2026-11-11",
+          "evidence": "归档2026-11-15；采用率来自卡/账单/ACH；Token来自AI Spend Management子样本，历史可修订；数据期早于入库日。"
+        }
+      ]
+    },
+    {
+      "id": "monthly-anthropic-capital-20261130",
+      "category": "产业链新闻",
+      "title": "Anthropic｜融资走到交割，承诺与收入仍须现金兑现",
+      "summary": "11月2日S‑1/A归档Q3收入169.56亿美元、环比+46.7%，多年算力/设施承诺约8954亿美元、未来12个月约698亿美元，非当季费用。20日确认IPO和同期私募交割，含绿鞋11.27亿股、83美元；总毛额约1195亿美元含老股出售且未扣费，不全是公司净现金。19日首日97.17美元、20日88.30美元。25日Rust迁移案例中代码生成约一周，之后验证、隐私与人工审查仍决定生产交付。",
+      "why": "月初关注能否融资，月底转为净额、合同利用率与现金流；技术效率和资金期限并看。公司工程案例非独立审计，股票定价不代表模型质量。",
+      "source": "AI Tracker归档综合｜证据级别分列",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/0001628280-26-068676-index.htm",
+      "publishedAt": "2026-11-02",
+      "evidence": "月度综合；原始日期、版本及证据级别见相关来源，不将汇总日改为发布日期。",
+      "tags": [
+        "产业链新闻",
+        "月度综合",
+        "Anthropic",
+        "IPO"
+      ],
+      "relatedSources": [
+        {
+          "title": "Anthropic 2026年Q3财务更新（S-1/A）",
+          "url": "https://www.sec.gov/Archives/edgar/data/2130357/0001628280-26-068676-index.htm",
+          "date": "2026-11-02",
+          "evidence": "归档2026-11-04；SEC原始申报与Reuters/AP交叉核验；财务数据为未经审计中期数。约8,954亿美元为跨多年购买承诺与租赁，不是当期费用。"
+        },
+        {
+          "title": "Anthropic IPO周评｜融资完成，二级市场迅速重估",
+          "url": "https://www.anthropic.com/news/ipo-close",
+          "date": "2026-11-20",
+          "evidence": "归档2026-11-22；IPO/私募金额按官方毛额；收盘来自Reuters。首日涨幅、次日跌幅与发行价累计回报基准分开。"
+        },
+        {
+          "title": "Anthropic用Claude代理迁移Messages API至Rust",
+          "url": "https://www.anthropic.com/research/migrating-api-to-rust",
+          "date": "2026-11-25",
+          "evidence": "归档2026-11-27；流量、CPU下降、迁移时间与验证流程均为公司自述，尚缺独立性能审计；文章明确指出代理只能看到差异指纹而非客户内容。"
+        }
+      ]
+    },
+    {
+      "id": "monthly-nvidia-governance-20261130",
+      "category": "产业链新闻",
+      "title": "NVIDIA治理｜先交接后复职，月底状态不能停留在月中",
+      "summary": "11月12日宣布CEO交接，23日董事会立即恢复黄仁勋总裁、CEO和董事职务；Colette Kress继续任CFO，Harvey Jones仍为董事长。董事会称听取美国政府高级官员意见，但对外国情报活动报道的独立调查继续。复职不是调查结论或监管背书。",
+      "why": "完整状态变化使经营连续性改善，但调查和合规风险未消失。本次复核官方复职原文；下月观察独立调查、合规岗位、客户审查和路线图兑现。",
+      "source": "AI Tracker归档综合｜证据级别分列",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/default.aspx",
+      "publishedAt": "2026-11-23",
+      "evidence": "月度综合；原始日期、版本及证据级别见相关来源，不将汇总日改为发布日期。",
+      "tags": [
+        "产业链新闻",
+        "月度综合",
+        "NVIDIA",
+        "公司治理"
+      ],
+      "relatedSources": [
+        {
+          "title": "NVIDIA恢复黄仁勋CEO职务，独立调查仍在继续",
+          "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/default.aspx",
+          "date": "2026-11-23",
+          "evidence": "归档2026-11-24；复职、董事会表决、政府意见、独立委员会和调查状态均来自NVIDIA官方公告；政府意见不等同监管背书，外部调查尚未发布结论。"
+        },
+        {
+          "title": "NVIDIA宣布CEO交接：黄仁勋辞任，Colette Kress任临时CEO",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition/",
+          "date": "2026-11-12",
+          "evidence": "归档2026-11-15；公司公告确认人事变动与生效日；市场对业务影响仍是预期，未把媒体对原因的报道写成公司已证实事实。"
+        }
+      ]
+    },
+    {
+      "id": "monthly-weekly-nvidia-fy27q3-20261122",
+      "category": "产业链新闻",
+      "title": "NVIDIA FY2027 Q3财报（截至2026-10-25）",
+      "summary": "NVIDIA营收1158亿美元，环比增20%、同比增103%；数据中心收入1076亿美元，环比增21%、同比增110%。GAAP/非GAAP毛利率为74.8%/74.9%，稀释EPS为2.70/2.68美元。Q4因多一周，收入指引1300亿美元±3%，不假设中国数据中心计算收入，GAAP与非GAAP毛利率均指引71%—72%。公司称Vera Rubin NVL72已开始出货。",
+      "why": "收入仍强，但Q4多一周、毛利率降至71%—72%、指引不含中国数据中心收入使简单年化失真。月末Dell积压与渠道需求是反证，不能替代NVIDIA实际验收与回款；缺当晚盘后精确时点，11月18日常规跌2.89%不冒充盘后。",
+      "source": "公司正式财报｜已核验归档",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx",
+      "publishedAt": "2026-11-17",
+      "evidence": "本轮重开官方财报；实际/指引分列。未重新获取可核验一致预期，不以同比翻倍判定超预期。 月报按跨期含义重写简评，未重新读取全部SEC附件。",
+      "tags": [
+        "产业链新闻",
+        "NVIDIA",
+        "财报",
+        "半导体",
+        "数据中心",
+        "Rubin",
+        "月度综合"
+      ],
+      "relatedSources": [
+        {
+          "title": "NVIDIA FY2027 Q3财报（截至2026-10-25）",
+          "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx",
+          "date": "2026-11-17",
+          "evidence": "归档2026-11-22；本轮重开官方财报；实际/指引分列。未重新获取可核验一致预期，不以同比翻倍判定超预期。"
+        },
+        {
+          "date": "2026-11-17",
+          "title": "Reuters：NVIDIA earnings beat estimates",
+          "url": "https://www.reuters.com/business/view-nvidia-earnings-beat-estimates-attention-turns-call-2026-11-17/",
+          "evidence": "核验市场一致预期方向与盘后反应。"
+        }
+      ]
+    },
+    {
+      "id": "monthly-amd-q3-2026-earnings-20261103",
+      "category": "产业链新闻",
+      "title": "AMD 2026年Q3财报",
+      "summary": "营收133.77亿美元、同比+45%，高于一致预期约131亿美元；调整后EPS 2.09美元，高于约1.95美元。数据中心收入85亿美元、同比+97%，已占总收入约64%；客户端与游戏收入37亿美元、同比-8%，其中游戏收入-40%。调整后毛利率56%。Q4收入指引约170亿美元±3%，中值高于市场约162.3亿美元，调整后毛利率约55%。财报盘后股价约涨9%。",
+      "why": "月初数据中心收入和Q4指引双强是AI需求未消失的正式反证，游戏下滑与行业去风险并存。下月跟踪AI毛利、客户集中和交付；当晚盘后约+9%，精确分钟缺失，不从随后股价反推订单。",
+      "source": "公司正式财报｜已核验归档",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results",
+      "publishedAt": "2026-11-03",
+      "evidence": "公司业绩稿与LSEG/FactSet一致预期交叉核验；盘后涨幅以11月3日常规收盘为基准、约数。 月报按跨期含义重写简评，未重新读取全部SEC附件。",
+      "tags": [
+        "财报",
+        "AMD",
+        "半导体",
+        "AI GPU",
+        "数据中心",
+        "盘后",
+        "月度综合"
+      ],
+      "relatedSources": [
+        {
+          "title": "AMD 2026年Q3财报",
+          "url": "https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results",
+          "date": "2026-11-03",
+          "evidence": "归档2026-11-04；公司业绩稿与LSEG/FactSet一致预期交叉核验；盘后涨幅以11月3日常规收盘为基准、约数。"
+        }
+      ]
+    },
+    {
+      "id": "monthly-weekly-dell-fy2027q3-20261129",
+      "category": "产业链新闻",
+      "title": "Dell FY2027 Q3财报（截至2026-10-30）",
+      "summary": "Dell第三财季营收549亿美元；ISG营收420亿美元、同比增长198%，AI服务器收入220亿美元、增长291%。AI服务器订单602亿美元，积压1323亿美元；CSG营收129亿美元、增长3%，但营业利润7.04亿美元、下降6%。前三季经营现金流108亿美元。公司把FY2027营收指引从1920亿上调至2020亿美元、AI服务器收入指引从740亿上调至780亿美元，并给出Q4营收563亿美元。11月25日常规交易约涨0.6%。 本次未取得同口径可靠一致预期，暂不判断超预期。",
+      "why": "月末订单与积压为月中融资/交付担忧提供公司级反证，但积压不等于等额收入或利润。下月看客户资本、电力、验收和回款；11月25日约+0.6%是次日常规，缺发布当晚盘后时点。",
+      "source": "公司正式财报｜已核验归档",
+      "url": "https://investors.delltechnologies.com/news-events/press-releases/detail/1665/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results",
+      "publishedAt": "2026-11-24",
+      "evidence": "财务与指引来自公司公告；电话会称多数新订单转向Vera Rubin、企业需求仍多在POC阶段。收盘反应来自公开行情，缺统一20日量比。 月报按跨期含义重写简评，未重新读取全部SEC附件。",
+      "tags": [
+        "Dell",
+        "DELL",
+        "财报",
+        "AI服务器",
+        "Vera Rubin",
+        "产业链新闻",
+        "月度综合"
+      ],
+      "relatedSources": [
+        {
+          "title": "Dell FY2027 Q3财报（截至2026-10-30）",
+          "url": "https://investors.delltechnologies.com/news-events/press-releases/detail/1665/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results",
+          "date": "2026-11-24",
+          "evidence": "归档2026-11-29；财务与指引来自公司公告；电话会称多数新订单转向Vera Rubin、企业需求仍多在POC阶段。收盘反应来自公开行情，缺统一20日量比。"
+        }
+      ]
+    },
+    {
+      "id": "monthly-weekly-coreweave-q3-20261115",
+      "category": "产业链新闻",
+      "title": "CoreWeave 2026年Q3财报",
+      "summary": "截至9月30日季度营收36.61亿美元，同比增168%；GAAP经营利润2.07亿美元、经营利润率6%，但净利息费用8.46亿美元令净亏损达7.09亿美元。调整后EBITDA为22.56亿美元、利润率62%，收入积压1325亿美元；活跃功率超过1.7GW、签约功率超过4.6GW。公司将全年营收指引上调至130亿—133亿美元、资本开支收窄至370亿—390亿美元，并预计Q4利息费用10.5亿—11.5亿美元。 缺少可靠一致预期，暂不判断超预期。",
+      "why": "月内最鲜明分歧是高增长、高EBITDA与高利息、GAAP亏损同在。下月看活跃而非签约GW、预付、DSCR与付息后现金流；缺一致预期和发布当晚报价，不能补造超预期与盘后反应。",
+      "source": "公司正式财报｜已核验归档",
+      "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Third-Quarter-2026-Results/default.aspx",
+      "publishedAt": "2026-11-10",
+      "evidence": "公司未经审计业绩与非GAAP口径；积压受交付和服务可用性条件约束。电话会与发布同日，市场盘后涨幅在不同报价时点波动较大，正文不固定单一盘后数字。 本轮复核IR；非GAAP利润不能替代现金回报。 月报按跨期含义重写简评，未重新读取全部SEC附件。",
+      "tags": [
+        "财报",
+        "AI云",
+        "数据中心",
+        "CoreWeave",
+        "融资成本",
+        "产业链新闻",
+        "月度综合"
+      ],
+      "relatedSources": [
+        {
+          "title": "CoreWeave 2026年Q3财报",
+          "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Third-Quarter-2026-Results/default.aspx",
+          "date": "2026-11-10",
+          "evidence": "归档2026-11-15；公司未经审计业绩与非GAAP口径；积压受交付和服务可用性条件约束。电话会与发布同日，市场盘后涨幅在不同报价时点波动较大，正文不固定单一盘后数字。 本轮复核IR；非GAAP利润不能替代现金回报。"
+        }
+      ]
+    },
+    {
+      "id": "monthly-arista-q3-2026-earnings-20261103",
+      "category": "产业链新闻",
+      "title": "Arista Networks 2026年Q3财报",
+      "summary": "营收36.6亿美元、同比+58.5%、环比+20.5%，比一致预期约33.3亿美元高近10%；调整后EPS 1.20美元，高于约1.08美元。GAAP/调整后经营利润率分别44.9%和49.1%。Q4指引营收39亿—40亿美元、调整后EPS 1.26—1.30美元，均高于市场约36亿美元和1.15美元；公司把全年收入展望提高至约133亿美元。财报盘后股价约涨12.1%。",
+      "why": "网络收入和利润率共同兑现，区别于低毛利系统集成；与DSP、认证和光互联瓶颈并看。下月观察AI收入、客户集中、预收和交付；保留当晚盘后约+12.1%，不以月底价替代。",
+      "source": "公司正式财报｜已核验归档",
+      "url": "https://investors.arista.com/Communications/Press-Releases-and-Events/Press-Release-Detail/2026/Arista-Networks-Inc--Reports-Third-Quarter-2026-Financial-Results/default.aspx",
+      "publishedAt": "2026-11-03",
+      "evidence": "公司业绩稿/SEC与公开一致预期交叉核验；盘后涨幅约数。 月报按跨期含义重写简评，未重新读取全部SEC附件。",
+      "tags": [
+        "财报",
+        "Arista",
+        "网络设备",
+        "AI互连",
+        "软件",
+        "盘后",
+        "月度综合"
+      ],
+      "relatedSources": [
+        {
+          "title": "Arista Networks 2026年Q3财报",
+          "url": "https://investors.arista.com/Communications/Press-Releases-and-Events/Press-Release-Detail/2026/Arista-Networks-Inc--Reports-Third-Quarter-2026-Financial-Results/default.aspx",
+          "date": "2026-11-03",
+          "evidence": "归档2026-11-04；公司业绩稿/SEC与公开一致预期交叉核验；盘后涨幅约数。"
+        }
+      ]
+    },
+    {
+      "id": "monthly-weekly-workday-fy2027q3-20261129",
+      "category": "产业链新闻",
+      "title": "Workday FY2027 Q3财报（截至2026-10-31）",
+      "summary": "Workday营收27.05亿美元、同比增长11.2%，订阅收入25.32亿美元、增长12.8%；GAAP/非GAAP营业利润率12.1%/31.4%，非GAAP EPS 2.82美元，自由现金流6.91亿美元。未来12个月订阅积压92.16亿美元、增长12.3%，总订阅积压275.48亿美元、仅增6.1%。约2200家核心客户购买AI产品，季度AI产品新ACV约1.5亿美元、同比逾3倍。全年订阅收入指引上调至99.58亿美元；11月25日常规收盘约涨0.7%。 缺可靠同口径一致预期，暂不判断超预期。",
+      "why": "AI新ACV逾三倍而总订阅积压仅增6.1%，签约不自动加速整体收入。下月看AI续费、生产使用、扩席与回款；缺一致预期，暂不判断超预期。11月25日约+0.7%是次日常规，发布当晚盘后缺失。",
+      "source": "公司正式财报｜已核验归档",
+      "url": "https://investor.workday.com/news-and-events/press-releases/news-details/2026/Workday-Announces-Fiscal-2027-Third-Quarter-Financial-Results/default.aspx",
+      "publishedAt": "2026-11-24",
+      "evidence": "财务、积压、AI客户和指引来自公司公告；常规收盘与盘前报价分开，未把盘前跌幅冒充收盘。 月报按跨期含义重写简评，未重新读取全部SEC附件。",
+      "tags": [
+        "Workday",
+        "WDAY",
+        "财报",
+        "企业软件",
+        "AI商业化",
+        "产业链新闻",
+        "月度综合"
+      ],
+      "relatedSources": [
+        {
+          "title": "Workday FY2027 Q3财报（截至2026-10-31）",
+          "url": "https://investor.workday.com/news-and-events/press-releases/news-details/2026/Workday-Announces-Fiscal-2027-Third-Quarter-Financial-Results/default.aspx",
+          "date": "2026-11-24",
+          "evidence": "归档2026-11-29；财务、积压、AI客户和指引来自公司公告；常规收盘与盘前报价分开，未把盘前跌幅冒充收盘。"
+        }
+      ]
+    },
+    {
+      "id": "monthly-analog-devices-fy2026-q4-20261124",
+      "category": "产业链新闻",
+      "title": "Analog Devices FY2026 Q4财报（截至2026-10-31）",
+      "summary": "ADI第四财季营收43.7亿美元，全年营收152亿美元、同比增长38%；调整后EPS为4.06美元。FY2026经营现金流62亿美元、自由现金流55亿美元。公司给出FY2027 Q1营收44亿美元上下1.5亿美元、调整后EPS 3.82美元的指引，数据中心和工业需求是主要增长来源。财报公布后常规交易下跌约17.4%，反映市场对指引结构和高预期的重新定价。",
+      "why": "全年现金流是质量支撑，高增长与发布日常规跌约17.4%并存。缺可靠一致预期，不以同比断言超预期，也不以跌幅证明订单恶化；AI电源库存9—12个月只属渠道反证，下月看官方库存、工业需求和数据中心利润。",
+      "source": "公司正式财报｜已核验归档",
+      "url": "https://www.analog.com/en/newsroom/press-releases/2026/11-24-26-adi-reports-record-4th-qtr-and-fiscal-2026-financial-results.html",
+      "publishedAt": "2026-11-24",
+      "evidence": "营收、EPS、现金流与指引来自公司发布；市场反应为11月24日常规收盘，不能据单日跌幅推断订单已恶化。 月报按跨期含义重写简评，未重新读取全部SEC附件。",
+      "tags": [
+        "Analog Devices",
+        "ADI",
+        "财报",
+        "半导体",
+        "数据中心",
+        "产业链新闻",
+        "月度综合"
+      ],
+      "relatedSources": [
+        {
+          "title": "Analog Devices FY2026 Q4财报（截至2026-10-31）",
+          "url": "https://www.analog.com/en/newsroom/press-releases/2026/11-24-26-adi-reports-record-4th-qtr-and-fiscal-2026-financial-results.html",
+          "date": "2026-11-24",
+          "evidence": "归档2026-11-25；营收、EPS、现金流与指引来自公司发布；市场反应为11月24日常规收盘，不能据单日跌幅推断订单已恶化。"
+        }
+      ]
+    },
+    {
+      "id": "monthly-ai-profit-divergence-20261130",
+      "category": "产业链新闻",
+      "title": "AI利润分化｜广告现金流、光互联景气、PC渗透和云扩张不可统一外推",
+      "summary": "AppLovin Q3收入21.85亿美元、FCF约14亿美元，Unity首次季度GAAP盈利，说明应用端已有可见现金回报；Cloudflare增长/指引强但毛利和FCF率降，Datadog当季beat大体解释全年上调、Q4新增改善有限。Lumentum收入与采购承诺强，但股价受Marvell换股条款主导。月底HP AI PC接近出货60%，个人系统利润率仅3%；阿里云增53%，集团FCF仍净流出344.72亿元。",
+      "why": "不是需求统一恶化，而是利润归属和估值容忍度分化。并购协议不等于完成，渗透不等于利润，AI收入不等于集团现金流；下月跟踪毛利、库存、续费、稀释与营运资本。",
+      "source": "AI Tracker归档综合｜证据级别分列",
+      "url": "https://investors.applovin.com/news/news-details/2026/AppLovin-Announces-Third-Quarter-2026-Financial-Results/default.aspx",
+      "publishedAt": "2026-11-04",
+      "evidence": "原始日期和归属见相关来源，本次为月度综合。",
+      "tags": [
+        "产业链新闻",
+        "月度综合",
+        "软件",
+        "光通信",
+        "云",
+        "AI PC"
+      ],
+      "relatedSources": [
+        {
+          "title": "AppLovin 2026年Q3财报",
+          "url": "https://investors.applovin.com/news/news-details/2026/AppLovin-Announces-Third-Quarter-2026-Financial-Results/default.aspx",
+          "date": "2026-11-04",
+          "evidence": "归档2026-11-08；基于2026-11-05已归档财报，保留原发布日期、实际/预期/指引及当时市场反应，不冒充本周末新业绩。公司财报为实际值；一致预期来自公开媒体。盘后涨幅为发布后早段、以常规收盘为基准。"
+        },
+        {
+          "title": "Unity 2026年Q3财报",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/unity-reports-third-quarter-2026-120000870.html",
+          "date": "2026-11-05T07:00:00-05:00",
+          "evidence": "归档2026-11-08；基于2026-11-06已归档财报，保留原发布日期、实际/预期/指引及当时市场反应，不冒充本周末新业绩。电话会08:30 ET。公开营收一致预期约5.66—5.67亿美元；EPS预期来源0.03与约0.345美元冲突，拒绝混用，不给统一EPS超预期幅度。"
+        },
+        {
+          "title": "Cloudflare 2026年Q3财报",
+          "url": "https://www.cloudflare.com/es-la/press/press-releases/2026/cloudflare-announces-third-quarter-2026-financial-results/",
+          "date": "2026-11-05T16:15:00-05:00",
+          "evidence": "归档2026-11-08；基于2026-11-06已归档财报，保留原发布日期、实际/预期/指引及当时市场反应，不冒充本周末新业绩。公司发布16:15 ET、电话会17:00 ET；GAAP EPS -0.10美元，调整后0.38美元。现金流、利润与预期分列；不是盘后放量判断。"
+        },
+        {
+          "title": "Datadog 2026年Q3财报",
+          "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026069792/ex-991x20260930x8k.htm",
+          "date": "2026-11-04T07:00:00-05:00",
+          "evidence": "归档2026-11-08；基于2026-11-06已归档财报，保留原发布日期、实际/预期/指引及当时市场反应，不冒充本周末新业绩。电话会08:00 ET；GAAP EPS0.32美元；Q4调整后EPS指引0.69—0.71。预期来源存在小幅差异，给范围，不硬选数字。"
+        },
+        {
+          "title": "Lumentum FY2027 Q1财报（截至2026-09-26）",
+          "url": "https://investor.lumentum.com/news-releases/news-release-details/lumentum-announces-fiscal-first-quarter-2027-financial-results",
+          "date": "2026-11-02",
+          "evidence": "归档2026-11-08；基于2026-11-03已归档财报，保留原发布日期、实际/预期/指引及当时市场反应，不冒充本周末新业绩。公司财报与指引；市场反应注明交易事件干扰，不把跌幅直接解释为业绩失望。"
+        },
+        {
+          "title": "HP FY2026 Q4财报（截至2026-10-31）",
+          "url": "https://investor.hp.com/news-events/news/news-details/2026/HP-Inc--Reports-Fiscal-2026-Full-Year-and-Fourth-Quarter-Results-Announces-Dividend-Increase/default.aspx",
+          "date": "2026-11-24",
+          "evidence": "归档2026-11-25；收入、分部、现金流、指引和非GAAP口径变更均来自公司公告；AI PC比例为公司定义的出货口径。"
+        },
+        {
+          "title": "Alibaba FY2027 Q2财报（截至2026-09-30）",
+          "url": "https://www.alibabagroup.com/en-US/document-2060147792046718976",
+          "date": "2026-11-19",
+          "evidence": "归档2026-11-22；读取官方公告PDF财务摘要与分部说明。真武V900和新超节点计划2027Q1商用，不当作已量产收入。"
+        }
+      ]
+    },
+    {
+      "id": "monthly-investors-20261130",
+      "category": "投资人观点",
+      "title": "投资人分歧｜长期Capex、短期退出与软件信用风险可同时成立",
+      "summary": "Apollo从通胀、CCC延伸到软件到期墙与信用相对收益；AI投资贡献65%实际GDP增长是未扣进口的毛贡献，非净贡献。FUNDA对CPO交付更谨慎；Brad19日称Altimeter拟投Anthropic IPO50亿美元，存在买方归属。Gavin认为Capex增速见顶不等于绝对投入见顶，但归档文字稿非原视频；Elad26日建议每六个月审视出售，未来12—18个月估值高点是情景。Coatue月内新增原文覆盖不足，不以10月材料冒充。",
+      "why": "AI需求可长期扩张，个别股权融资、回报和退出窗口仍恶化。机构观点不是资金已流出的证据；下月用正式融资条款、租赁曲线、NRR和订单兑现检验。Gavin Boston论坛未获原始全文，不混用其他访谈。",
+      "source": "AI Tracker归档综合｜证据级别分列",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark",
+      "publishedAt": "2026-11-20",
+      "evidence": "原始日期和归属见相关来源，本次为月度综合。",
+      "tags": [
+        "投资人观点",
+        "月度综合",
+        "Apollo",
+        "Coatue",
+        "FUNDA",
+        "Gavin Baker",
+        "Brad Gerstner",
+        "Elad Gil"
+      ],
+      "relatedSources": [
+        {
+          "title": "Apollo周评｜AI增长贡献很大，股权风险补偿却被高质量信用压缩",
+          "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark",
+          "date": "2026-11-20",
+          "evidence": "归档2026-11-22；本轮读19/20日公开原文段落；GDP为机构估算，债券收益率与盈利收益率分母不同。"
+        },
+        {
+          "title": "Apollo与FUNDA｜需求韧性不排除融资与CPO兑现延后",
+          "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark",
+          "date": "2026-11-14",
+          "evidence": "归档2026-11-15；付费墙后未读；Citrini11月4日只作前期背景，Coatue可读列表未检出本期新条目。"
+        },
+        {
+          "title": "Brad Gerstner：Altimeter将Anthropic视为基石投资",
+          "url": "https://www.youtube.com/watch?v=sWxp_oRtwZU",
+          "date": "2026-11-19",
+          "evidence": "归档2026-11-20；嘉宾身份、首发日期与8分钟原始视频经CNBC互链页面核验；投资规模和观点按本人表述记录，未当作公司业绩披露。"
+        },
+        {
+          "title": "投资人分歧｜长期算力建设、短期退出窗口与软件信用风险并存",
+          "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark",
+          "date": "2026-11-26",
+          "evidence": "归档2026-11-29；Gavin原始视频完整字幕未取得，沿用已归档公开文字稿并降级；Elad字幕抓取曾429。Apollo为机构观点，新增装机不等于可接入稳定电力。"
+        },
+        {
+          "title": "Elad Gil：AI创业公司应把出售讨论变成董事会常规议题",
+          "url": "https://youtu.be/pvcKnPGCvSg",
+          "date": "2026-11-26",
+          "evidence": "归档2026-11-27；核验嘉宾、节目首发日期与1小时13分钟原始视频；可读机器字幕显示关键段落约53:43、56:19、1:03:44和1:10:51。last30days抓到视频但字幕接口429，故摘要以公开字幕页与原视频交叉。"
+        }
+      ]
+    },
+    {
+      "id": "monthly-global-macro-20261130",
+      "category": "宏观点评",
+      "title": "海外宏观月评｜能源缓和与高资本成本并存，政治表态不等于政策解除",
+      "summary": "10月30日财政部2Y/10Y为4.56%/4.94%，11月13日4.88%/5.15%，20日回落后27日4.69%/4.94%。1月Brent由10月30日113.43美元至11月27日95.44美元，同合约可比；WTI跨换月不算混合月幅。29日OPEC+维持2027Q1安排，后续配额仍待决。USTR25日301认定已公布，关税行动仍为提案。",
+      "why": "TMT能源成本回落与高融资成本并存，信用利差和许可仍重要。归档无完整认证中期选举结果；深圳声明、俄乌/美伊接触不等于停火或出口管制解除。下月看正式税率、能源实物流、就业通胀与期限溢价。",
+      "source": "AI Tracker归档综合｜证据级别分列",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+      "publishedAt": "2026-10-30结算；周末事件截至2026-11-02 08:30 +08:00",
+      "evidence": "原始日期和归属见相关来源，本次为月度综合。",
+      "tags": [
+        "宏观点评",
+        "月度综合",
+        "宏观点评",
+        "美债",
+        "原油",
+        "战争与政治"
+      ],
+      "relatedSources": [
+        {
+          "title": "海外宏观：利率回落但油价高位，周末外交进展尚未消除风险溢价",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+          "date": "2026-10-30结算；周末事件截至2026-11-02 08:30 +08:00",
+          "evidence": "归档2026-11-02；利率同口径；Brent分别列到期12月与活跃1月，未把换月差当日涨跌。美元同截面缺可靠免费数据，保留缺口。"
+        },
+        {
+          "title": "宏观周评｜利率再上台阶，中国资本补充不能等同股市放水",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&type=daily_treasury_yield_curve",
+          "date": "2026-11-13",
+          "evidence": "归档2026-11-15；2Y/10Y使用同一财政部日终口径，11月11日休市。油价Brent2027年1月/WTI2026年12月存在95.84/88.56与96.13/88.92两组结算，保留冲突。中国通知署11月5日、网页11月11日发布。"
+        },
+        {
+          "title": "海外宏观短评｜利率抬升，OPEC+维持一季度目标但推迟2027框架",
+          "url": "https://www.reuters.com/business/energy/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist-2026-11-29/",
+          "date": "2026-11-29",
+          "evidence": "归档2026-11-30；国债为财政部11月27日日终；油价为1月近月合约11月27日结算；OPEC+为11月29日会后报道。"
+        },
+        {
+          "title": "战争与政治｜301认定已公布，关税行动仍是提案",
+          "url": "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
+          "date": "2026-11-25",
+          "evidence": "归档2026-11-29；对旧日报提案状态作周末核验更新；未纳入未确认的产量损失或关税生效日期。美国中期选举结果不在本次新增核验范围，不用民调填充。"
+        },
+        {
+          "title": "战争与政治周评｜深圳声明是框架，停火仍未落实",
+          "url": "https://www.fmprc.gov.cn/gjhdq_676201/gjhdqzz_681964/zgzyjz_148218/xgxw_688964/202611/t20261119_12063191.shtml",
+          "date": "2026-11-21",
+          "evidence": "归档2026-11-22；声明全文已读；俄乌战况和美伊会谈为公开报道/当事方归属，未独立核验战场细节。"
+        }
+      ]
+    },
+    {
+      "id": "monthly-china-policy-20261130",
+      "category": "宏观点评",
+      "title": "中国宏观月评｜从流动性后盾到稳市框架，实际传导不可跳步",
+      "summary": "非银赎回支持工具是债市尾部后盾；1500亿元7年期注资特别国债18日招标、票息1.40%，发债非已注资或已放贷。20日1年/5年以上LPR3.0%/3.5%不变；25日8000亿元MLF较到期量单项净回笼2000亿元。27日国常会强调国家队、汇金类平准功能及长期资金入市，尚未披露新增买入额度。",
+      "why": "宣布、发债、资本补充、实际投放、风险偏好逐层核验。对TMT首先是尾部风险与融资预期，非无条件放水或盈利拐点；下月看细则、ETF份额、回购、资本充足率和信用需求。",
+      "source": "AI Tracker归档综合｜证据级别分列",
+      "url": "https://xinwen.bjd.com.cn/content/s6aebfd23e4b0e42f8f027c7b.html",
+      "publishedAt": "2026-11-05",
+      "evidence": "原始日期和归属见相关来源，本次为月度综合。",
+      "tags": [
+        "宏观点评",
+        "月度综合",
+        "宏观点评",
+        "中国政策"
+      ],
+      "relatedSources": [
+        {
+          "title": "中国宏观｜稳市框架与流动性后盾加强，但公告不等于股市等额增量资金",
+          "url": "https://xinwen.bjd.com.cn/content/s6aebfd23e4b0e42f8f027c7b.html",
+          "date": "2026-11-05",
+          "evidence": "归档2026-11-08；报告统计回顾与下一步安排分开；未获非银工具实际投放/使用条件完整表，不把“设立”写成无条件放水；不改日报历史。"
+        },
+        {
+          "title": "中国宏观周评｜资本补充落地至发债，LPR维持不变",
+          "url": "https://zwgls.mof.gov.cn/ywgg/202611/t20261118_4004931.htm",
+          "date": "2026-11-20",
+          "evidence": "归档2026-11-22；国债进度已读财政部原文；LPR读政府网站标注来源人行的原文转载，非新降息。"
+        },
+        {
+          "title": "中国宏观｜国常会强化稳市机制，承诺不等于已投放资金",
+          "url": "https://www.mee.gov.cn/ywdt/szyw/202611/t20261127_1187530.shtml",
+          "date": "2026-11-27",
+          "evidence": "归档2026-11-29；政策宣布、实施、额度、实际投放分开；MLF净额只限该工具，未补造逆回购净额。"
+        },
+        {
+          "title": "中国政策短评｜强化国家队稳市与汇金类平准功能，仍是制度安排",
+          "url": "https://www.mee.gov.cn/ywdt/szyw/202611/t20261127_1187530.shtml",
+          "date": "2026-11-27",
+          "evidence": "归档2026-11-30；官方转载原文；区分宣布、实施、额度和实际投放。"
+        }
+      ]
+    },
+    {
+      "id": "monthly-us-market-20261130",
+      "category": "市场资金面",
+      "title": "美股月度路径｜SOX先急跌再反弹，尚非基金资金全面回流",
+      "summary": "归档交易段：11月2—6日SOX周跌12.15%；13日收10146.32、日跌3.43%，全美量/20日均约0.884；16—20日周跌约17.1%至8408.59；23—27日反弹约9.25%至9186.706。27日标普7297.49、纳指24129.50、道指50774.94，日涨1.60%/2.31%/1.18%。截至25日一周股票基金净赎回305.7亿美元、科技基金92.7亿美元，与反弹相背。",
+      "why": "27日13:00 ET是完整半日收盘，109.7亿股不除完整日20日均。30日美股尚未开盘，不称全月最终回报；旧SOX冲突序列不连线。下月看正常日宽度、ETF申赎和半导体相对强弱，成交不等于净流入。",
+      "source": "AI Tracker归档综合｜证据级别分列",
+      "url": "https://portfolio-terminal.com/blog/stock-market-week-in-review-november-6-2026",
+      "publishedAt": "2026-11-06",
+      "evidence": "原始日期和归属见相关来源，本次为月度综合。",
+      "tags": [
+        "市场资金面",
+        "月度综合",
+        "市场资金面",
+        "美股",
+        "SOX"
+      ],
+      "relatedSources": [
+        {
+          "title": "美股周度｜SOX全周跌12.15%，周五反弹尚未逆转半导体去风险",
+          "url": "https://portfolio-terminal.com/blog/stock-market-week-in-review-november-6-2026",
+          "date": "2026-11-06",
+          "evidence": "归档2026-11-08；周回报按同一指数10/30→11/6自算，不将11/5日报市场快照当周末收盘。Reuters用于方向与路径交叉，精确点位来自公开收盘表；量比/申赎缺口不编造。"
+        },
+        {
+          "title": "美股周复盘｜周线修复，周五芯片与Neocloud再受压",
+          "url": "https://indexes.nasdaqomx.com/Index/Overview/SOX",
+          "date": "2026-11-13",
+          "evidence": "归档2026-11-15；股票均常规收盘；量比由同一Reuters报道的两个成交量计算，非个股量比。SOX历史口径冲突已明确。"
+        },
+        {
+          "title": "美股周复盘｜标普周跌8.6%、纳指跌10%，芯片去风险加深",
+          "url": "https://apnews.com/article/c10b797a17c2acf37924d834efebe135",
+          "date": "2026-11-20",
+          "evidence": "归档2026-11-22；本地最近完整交易日为20日；周收益以13日收盘至20日收盘。SOX精确点位由公开历史表、方向由Reuters交叉；不以此前台北晨报日期错位数据替代20日美东收盘。"
+        },
+        {
+          "title": "美国资金面｜SOX周涨约9.3%，基金赎回却尚未逆转",
+          "url": "https://www.reuters.com/business/us-equity-funds-post-biggest-outflows-11-weeks-tech-rout-weighs-2026-11-27/",
+          "date": "2026-11-27",
+          "evidence": "归档2026-11-29；指数为11月27日13:00 ET半日常规收盘；基金流统计截止11月25日，覆盖周度基金样本而非全市场资金。SOX周涨幅代码计算，成交量不等于净流入。"
+        }
+      ]
+    },
+    {
+      "id": "monthly-asia-market-20261130",
+      "category": "市场资金面",
+      "title": "亚洲月度路径｜科技去风险后政策反弹，跨境流量确认仍不足",
+      "summary": "最近归档完整日11月27日：上证3606.49、+3.73%，创业板+11.61%；恒指22694.77、+2.11%，恒科+6.45%，港股成交逾2571亿港元。日经58711.11、+2.11%，TOPIX+1.72%；KOSPI4915.68、+4.34%；台湾加权39308.08、+0.40%。20日日韩台曾重挫，台湾当周跌约17.5%；月初港股周涨仍伴南向净卖约32.38亿港元。",
+      "why": "是交易日路径而非30日收盘或全月回报。30日亚洲收盘未入库；无统一全月净额，不由价格推净流入。日本只用周频，A股不编北向日频或把主力估计当市场净额；下月看南向、韩台外资、ETF及融资连续性。",
+      "source": "AI Tracker归档综合｜证据级别分列",
+      "url": "https://finance.eastmoney.com/a/202611063925055779.html",
+      "publishedAt": "2026-11-06",
+      "evidence": "原始日期和归属见相关来源，本次为月度综合。",
+      "tags": [
+        "市场资金面",
+        "月度综合",
+        "市场资金面",
+        "A股",
+        "港股",
+        "日本",
+        "韩国",
+        "台湾"
+      ],
+      "relatedSources": [
+        {
+          "title": "亚洲周度｜港股周涨但资金并非单向回流，日韩台科技链受压",
+          "url": "https://finance.eastmoney.com/a/202611063925055779.html",
+          "date": "2026-11-06",
+          "evidence": "归档2026-11-08；南向按港元成交买卖差；台韩按当地机构统计转载、约数。日本只报指数，不编日频外资；A股无北向日频净流入；台湾盘中39485与最终39701不混用。"
+        },
+        {
+          "title": "亚洲周复盘｜中日韩台科技去风险，资金口径缺失不硬选",
+          "url": "https://www.stockq.org/stock/history/2026/11/20261120_tc.php",
+          "date": "2026-11-20",
+          "evidence": "归档2026-11-22；各市场均当地20日收盘；台湾TAIEX非TSEC50。恒指个别源把前收错配导致-3.79%，本期用两源一致的-1.89%；恒科具体跌幅降级。"
+        },
+        {
+          "title": "亚洲资金面｜中国政策反弹领先，跨市场资金确认仍不足",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1879507-20261127.htm",
+          "date": "2026-11-27",
+          "evidence": "归档2026-11-29；逐市场采用11月27日完整交易日；个别媒体台股方向与指数表冲突，采用两点收盘差39308.08-39151.81=156.27，保留约数，不引用冲突叙述。"
+        }
+      ]
+    },
+    {
+      "id": "monthly-research-cloud-20261130",
+      "category": "调研纪要",
+      "title": "云与Neocloud跨纪要｜订单、有效容量和付息后现金要分层建模",
+      "summary": "月初GPU租价与云增长纪要强调需求未消失，月中融资结构和并网延迟更突出，月底容量、预算和GPU自用优先说明资源分配比总卡数更重要。B200即期上涨与B300报价回落并不矛盾，型号、期限、服务层和地区不同，不能拼成统一租赁指数。Azure预算、AWS交付比例、Nebius ARR等仍是匿名渠道数字；更可靠的判断是订单、签约GW、已通电、验收、可调用容量和现金回报并非同一阶段。跨文档同向不等于独立确认，资本成本与债务起息可能先于收入。",
+      "why": "判断由名义需求转向合同质量、容量兑现和现金转换；与CoreWeave正式高利息、Dell正式积压互相制约，不用渠道预算覆盖公司指引。",
+      "source": "AceCamp已归档自有详记｜跨文档综合，匿名渠道未获公司确认",
+      "url": "https://www.acecamptech.com/article/detail/70568899",
+      "publishedAt": "原文标注2026/11/05 11:29:46；实际访谈时间未披露",
+      "evidence": "本次仅通过GitHub读取已有摘要和research详情；未直接访问Cubox/飞书或重读私人原文。同方向渠道可能同源，不视为独立多样本。",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "月度综合",
+        "跨纪要综合"
+      ],
+      "relatedSources": [
+        {
+          "title": "GPU云｜B200租价上涨与B300降价并存，关键在型号、服务层与合约",
+          "url": "https://www.acecamptech.com/article/detail/70568899",
+          "date": "原文标注2026/11/05 11:29:46；实际访谈时间未披露",
+          "evidence": "已归档2026-11-06；一篇匿名专家问答，无完整抽样方法；数据/预测均保留渠道归属"
+        },
+        {
+          "title": "Azure｜增长提速来自利用率与合约优化，利润率承压是更关键反证",
+          "url": "https://www.acecamptech.com/article/detail/70568838",
+          "date": "原文标注2026/11/03 22:32:41；实际访谈日未披露",
+          "evidence": "已归档2026-11-05；一篇匿名专家观点汇总；大量数据/模型代称不能当微软官方口径"
+        },
+        {
+          "title": "AceCamp｜北美Neocloud：订单强劲，执行与融资决定兑现",
+          "url": "https://www.acecamptech.com/article/detail/70569111",
+          "date": "2026-11-11",
+          "evidence": "已归档2026-11-12；单一北美算力基础设施专家，未披露覆盖客户数量"
+        },
+        {
+          "title": "AceCamp｜Neocloud融资、DDTL利差与GPU租赁价格",
+          "url": "https://www.acecamptech.com/article/detail/70569291",
+          "date": "2026-11-16T16:14:41+08:00",
+          "evidence": "已归档2026-11-18；单一GPU云/融资专家Q&A；未披露交易清单和合同样本。"
+        },
+        {
+          "title": "AceCamp｜AWS AI收入结构与GPU交付积压",
+          "url": "https://www.acecamptech.com/article/detail/70569402",
+          "date": "2026-11-19T10:27:00+08:00",
+          "evidence": "已归档2026-11-20；单一AWS相关专家Q&A；客户、合同和内部财务样本未公开。"
+        },
+        {
+          "title": "Nebius推理业务：高增长叙事受客户集中与分成约束",
+          "url": "https://www.acecamptech.com/article/detail/70569511",
+          "date": "2026-11-23T00:24:00+08:00",
+          "evidence": "已归档2026-11-24；单一Neocloud/推理服务行业专家或渠道；客户合同、ARR拆分、模型分成和项目容量未公开。"
+        },
+        {
+          "title": "AceCamp精读｜Azure仍以增长优先，FY28才可能进入更严ROI约束",
+          "url": "https://www.acecamptech.com/article/detail/70569696",
+          "date": "2026-11-27",
+          "evidence": "已归档2026-11-30；匿名Azure产业专家；无公司文件或样本分母"
+        },
+        {
+          "title": "AceCamp精读｜2027容量交付相对可见，2028审批与液冷成为折扣项",
+          "url": "https://www.acecamptech.com/article/detail/70569722",
+          "date": "2026-11-27",
+          "evidence": "已归档2026-11-30；匿名北美云基础设施专家；无项目清单与合同底稿"
+        },
+        {
+          "title": "AceCamp精读｜B卡外租收紧是资源再分配，不等于库存耗尽",
+          "url": "https://www.acecamptech.com/article/detail/70569708",
+          "date": "2026-11-27",
+          "evidence": "已归档2026-11-30；匿名AI云产业专家；无库存台账、合同或海关文件"
+        }
+      ],
+      "research": {
+        "meetingDate": "各来源原始日期见documents；未单列实际访谈日者不补造",
+        "savedAt": "各来源首次收藏时间见documents，不等同纪要日期",
+        "updatedAt": "各来源更新时间见documents，不改为月报时间",
+        "sample": "9份已归档详记，匿名/渠道样本、无统一抽样，不据篇数推独立样本量",
+        "documents": [
+          {
+            "title": "GPU云｜B200租价上涨与B300降价并存，关键在型号、服务层与合约",
+            "url": "https://www.acecamptech.com/article/detail/70568899",
+            "meetingDate": "原文标注2026/11/05 11:29:46；实际访谈时间未披露",
+            "savedAt": "2026-11-05T14:43:19.148+0800",
+            "updatedAt": "2026-11-05T14:43:27.117+0800",
+            "sample": "一篇匿名专家问答，无完整抽样方法；数据/预测均保留渠道归属",
+            "archivedIn": "2026-11-06"
+          },
+          {
+            "title": "Azure｜增长提速来自利用率与合约优化，利润率承压是更关键反证",
+            "url": "https://www.acecamptech.com/article/detail/70568838",
+            "meetingDate": "原文标注2026/11/03 22:32:41；实际访谈日未披露",
+            "savedAt": "2026-11-04 +08:00",
+            "updatedAt": "2026-11-05T00:44:06Z",
+            "sample": "一篇匿名专家观点汇总；大量数据/模型代称不能当微软官方口径",
+            "archivedIn": "2026-11-05"
+          },
+          {
+            "title": "AceCamp｜北美Neocloud：订单强劲，执行与融资决定兑现",
+            "url": "https://www.acecamptech.com/article/detail/70569111",
+            "meetingDate": "2026-11-11",
+            "savedAt": "2026-11-11T15:23:55+08:00",
+            "updatedAt": "2026-11-11T15:23:56+08:00",
+            "sample": "单一北美算力基础设施专家，未披露覆盖客户数量",
+            "archivedIn": "2026-11-12"
+          },
+          {
+            "title": "AceCamp｜Neocloud融资、DDTL利差与GPU租赁价格",
+            "url": "https://www.acecamptech.com/article/detail/70569291",
+            "meetingDate": "2026-11-16T16:14:41+08:00",
+            "savedAt": "2026-11-17T09:52:42.980+08:00",
+            "updatedAt": "2026-11-17T09:52:53.049+08:00",
+            "sample": "单一GPU云/融资专家Q&A；未披露交易清单和合同样本。",
+            "archivedIn": "2026-11-18"
+          },
+          {
+            "title": "AceCamp｜AWS AI收入结构与GPU交付积压",
+            "url": "https://www.acecamptech.com/article/detail/70569402",
+            "meetingDate": "2026-11-19T10:27:00+08:00",
+            "savedAt": "2026-11-19T13:43:02+08:00",
+            "updatedAt": "2026-11-19T13:43:08+08:00",
+            "sample": "单一AWS相关专家Q&A；客户、合同和内部财务样本未公开。",
+            "archivedIn": "2026-11-20"
+          },
+          {
+            "title": "Nebius推理业务：高增长叙事受客户集中与分成约束",
+            "url": "https://www.acecamptech.com/article/detail/70569511",
+            "meetingDate": "2026-11-23T00:24:00+08:00",
+            "savedAt": "2026-11-23T09:11:00+08:00",
+            "updatedAt": "2026-11-23T09:11:00+08:00",
+            "sample": "单一Neocloud/推理服务行业专家或渠道；客户合同、ARR拆分、模型分成和项目容量未公开。",
+            "archivedIn": "2026-11-24"
+          },
+          {
+            "title": "AceCamp精读｜Azure仍以增长优先，FY28才可能进入更严ROI约束",
+            "url": "https://www.acecamptech.com/article/detail/70569696",
+            "meetingDate": "2026-11-27",
+            "savedAt": "2026-11-28T15:51:12+08:00",
+            "updatedAt": "2026-11-28T15:52:12+08:00",
+            "sample": "匿名Azure产业专家；无公司文件或样本分母",
+            "archivedIn": "2026-11-30"
+          },
+          {
+            "title": "AceCamp精读｜2027容量交付相对可见，2028审批与液冷成为折扣项",
+            "url": "https://www.acecamptech.com/article/detail/70569722",
+            "meetingDate": "2026-11-27",
+            "savedAt": "2026-11-28T15:43:14+08:00",
+            "updatedAt": "2026-11-28T15:43:18+08:00",
+            "sample": "匿名北美云基础设施专家；无项目清单与合同底稿",
+            "archivedIn": "2026-11-30"
+          },
+          {
+            "title": "AceCamp精读｜B卡外租收紧是资源再分配，不等于库存耗尽",
+            "url": "https://www.acecamptech.com/article/detail/70569708",
+            "meetingDate": "2026-11-27",
+            "savedAt": "2026-11-28T15:45:16+08:00",
+            "updatedAt": "2026-11-28T15:46:06+08:00",
+            "sample": "匿名AI云产业专家；无库存台账、合同或海关文件",
+            "archivedIn": "2026-11-30"
+          }
+        ],
+        "topics": [
+          {
+            "heading": "月初至月底：从报价到有效服务",
+            "bullets": [
+              "11月5日来源给出B200即期约9.7美元/GPU小时、三年预留约6美元；另一份B300从夏季6—8美元至约5美元，随后AWS相关专家又称B300未明显降价。期限、区域、网络存储和SLA都不同，既不平均也不挑选一个作为市场价；报价更不等于统一可成交指数。",
+              "月初Azure纪要把增长拆成GPU利用率、CPU池变现、路由和合同；月末又给出FY27资本开支2200亿—2300亿美元及条件追加预算。这些为匿名口径，不是微软公开指引。可保留的研究机制是同一资产收入能被利用率与调度改变，但高价短期容量、折旧和采购承诺会同时压利润。"
+            ]
+          },
+          {
+            "heading": "融资与交付：先检查现金时间表",
+            "bullets": [
+              "11月11日Neocloud专家给目标IRR20%—25%、不同客户预付5%—25%；16日来源称DDTL/SPV新增利差约SOFR+550bp、五年摊还。没有交易底稿、担保和费用，不能当同条件横比，更不能把目标IRR当实际回报；正式贷款提款条件、债务起息与客户验收日才决定资金缺口。",
+              "月底北美容量来源称2027交付可见度高于2028，机房和电力就绪后仍需约六个月才可供调用。Partner Cloud、自建和租赁会有不同确认节奏。尚未签完的远期合同可造成容量数字偏低，也可能是许可/液冷拖延，不能把一种解释写成既成事实。"
+            ]
+          },
+          {
+            "heading": "分歧、反证与可验证指标",
+            "bullets": [
+              "Nebius客户集中、模型分成与ARR，AWS GPU订单交付不足30%，以及阿里云自持127万张等均未获公司确认；月底B卡外租收紧可以是内部训练优先而非库存归零。库存、资源上架、等效算力与自持/租赁口径必须分开，滞港数量无海关或合同支持不采为事实。",
+              "下月把相同SKU/期限的真实租金、利用率、活跃MW、验收、预付款、最低承诺、DSCR、到期债务和GPU残值放同一模型。若收入延期而债务按时起息，强订单仍可导致股权回报下降；若客户验收和现金先于预期，则构成悲观论点的反证。"
+            ]
+          },
+          {
+            "heading": "来源日期与样本｜均为已入库详记，非本次重读原文",
+            "bullets": [
+              "GPU云｜B200租价上涨与B300降价并存，关键在型号、服务层与合约｜原始/纪要日期：原文标注2026/11/05 11:29:46；实际访谈时间未披露；首次收藏：2026-11-05T14:43:19.148+0800；来源更新：2026-11-05T14:43:27.117+0800。一篇匿名专家问答，无完整抽样方法；数据/预测均保留渠道归属。归档日报2026-11-06，原链接见相关来源。",
+              "Azure｜增长提速来自利用率与合约优化，利润率承压是更关键反证｜原始/纪要日期：原文标注2026/11/03 22:32:41；实际访谈日未披露；首次收藏：2026-11-04 +08:00；来源更新：2026-11-05T00:44:06Z。一篇匿名专家观点汇总；大量数据/模型代称不能当微软官方口径。归档日报2026-11-05，原链接见相关来源。",
+              "AceCamp｜北美Neocloud：订单强劲，执行与融资决定兑现｜原始/纪要日期：2026-11-11；首次收藏：2026-11-11T15:23:55+08:00；来源更新：2026-11-11T15:23:56+08:00。单一北美算力基础设施专家，未披露覆盖客户数量。归档日报2026-11-12，原链接见相关来源。",
+              "AceCamp｜Neocloud融资、DDTL利差与GPU租赁价格｜原始/纪要日期：2026-11-16T16:14:41+08:00；首次收藏：2026-11-17T09:52:42.980+08:00；来源更新：2026-11-17T09:52:53.049+08:00。单一GPU云/融资专家Q&A；未披露交易清单和合同样本。。归档日报2026-11-18，原链接见相关来源。",
+              "AceCamp｜AWS AI收入结构与GPU交付积压｜原始/纪要日期：2026-11-19T10:27:00+08:00；首次收藏：2026-11-19T13:43:02+08:00；来源更新：2026-11-19T13:43:08+08:00。单一AWS相关专家Q&A；客户、合同和内部财务样本未公开。。归档日报2026-11-20，原链接见相关来源。",
+              "Nebius推理业务：高增长叙事受客户集中与分成约束｜原始/纪要日期：2026-11-23T00:24:00+08:00；首次收藏：2026-11-23T09:11:00+08:00；来源更新：2026-11-23T09:11:00+08:00。单一Neocloud/推理服务行业专家或渠道；客户合同、ARR拆分、模型分成和项目容量未公开。。归档日报2026-11-24，原链接见相关来源。",
+              "AceCamp精读｜Azure仍以增长优先，FY28才可能进入更严ROI约束｜原始/纪要日期：2026-11-27；首次收藏：2026-11-28T15:51:12+08:00；来源更新：2026-11-28T15:52:12+08:00。匿名Azure产业专家；无公司文件或样本分母。归档日报2026-11-30，原链接见相关来源。",
+              "AceCamp精读｜2027容量交付相对可见，2028审批与液冷成为折扣项｜原始/纪要日期：2026-11-27；首次收藏：2026-11-28T15:43:14+08:00；来源更新：2026-11-28T15:43:18+08:00。匿名北美云基础设施专家；无项目清单与合同底稿。归档日报2026-11-30，原链接见相关来源。",
+              "AceCamp精读｜B卡外租收紧是资源再分配，不等于库存耗尽｜原始/纪要日期：2026-11-27；首次收藏：2026-11-28T15:45:16+08:00；来源更新：2026-11-28T15:46:06+08:00。匿名AI云产业专家；无库存台账、合同或海关文件。归档日报2026-11-30，原链接见相关来源。"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "monthly-research-memory-20261130",
+      "category": "调研纪要",
+      "title": "存储跨纪要｜HBM与服务器仍紧，消费NAND转弱信号逐步增加",
+      "summary": "本月存储判断从泛化涨价收敛为分产品、分合同、分代际。月初服务器DRAM Q4涨幅10%—15%、部分NAND10%—20%的渠道预测，与另篇原厂接近长协上限0—5%的预测并不一致；月底消费现货疲弱和2027Q2—Q3下行风险更突出，服务器/HBM相对更晚见顶。HBM供给份额40/35/25与60/30/10没有相同客户、代际和出货分母，不能平均。高ASP、长协锁量与价格季度重定可并存，新增晶圆、层数、QLC和良率共同决定有效bit供给，不能只看洁净室产能。",
+      "why": "对SNDK、Micron、HBM原厂与下游模组的利润影响不同；不把消费现货回落推为全存储崩塌，也不把服务器紧缺推为所有规格继续涨价。",
+      "source": "AceCamp已归档自有详记｜跨文档综合，匿名渠道未获公司确认",
+      "url": "https://www.acecamptech.com/article/detail/70568786",
+      "publishedAt": "原文标注2026/11/02 16:32:54；访谈日未单列",
+      "evidence": "本次仅通过GitHub读取已有摘要和research详情；未直接访问Cubox/飞书或重读私人原文。同方向渠道可能同源，不视为独立多样本。",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "月度综合",
+        "跨纪要综合"
+      ],
+      "relatedSources": [
+        {
+          "title": "存储精读｜Q4 DRAM/NAND涨价，但客户库存与QLC接受度形成反证",
+          "url": "https://www.acecamptech.com/article/detail/70568786",
+          "date": "原文标注2026/11/02 16:32:54；访谈日未单列",
+          "evidence": "已归档2026-11-03；一篇匿名专家问答，无系统样本量"
+        },
+        {
+          "title": "存储供需｜三星2027新增DRAM产能多数投向HBM，NAND靠层数与QLC增bit",
+          "url": "https://www.acecamptech.com/article/detail/70568855",
+          "date": "原文标注2026/11/04 11:14:32；实际访谈日未披露",
+          "evidence": "已归档2026-11-05；一篇匿名专家问答；产能与规划未获三星/原厂确认"
+        },
+        {
+          "title": "HBM｜2027 HBM4占比或升至50%，三家份额与扩产进入再平衡",
+          "url": "https://www.acecamptech.com/article/detail/70568836",
+          "date": "原文标注2026/11/03 20:24:52；实际访谈日未披露",
+          "evidence": "已归档2026-11-05；一篇匿名专家问答；三家供货、份额与扩产预测均待公司/供应链验证"
+        },
+        {
+          "title": "Rubin / TPU交付｜延期预测与HBM份额分歧须靠工程验证，而非渠道数字定论",
+          "url": "https://www.acecamptech.com/article/detail/70568883",
+          "date": "原文标注2026/11/04 23:29:26；实际访谈时间未披露",
+          "evidence": "已归档2026-11-06；一篇匿名专家问答，无完整抽样方法；数据/预测均保留渠道归属"
+        },
+        {
+          "title": "定制企业SSD｜8TB价格较春季翻倍，但Q4环比持平与QLC预测构成反证",
+          "url": "https://www.acecamptech.com/article/detail/70568888",
+          "date": "原文标注2026/11/05 10:20:28；实际访谈时间未披露",
+          "evidence": "已归档2026-11-06；一篇匿名专家问答，无完整抽样方法；数据/预测均保留渠道归属"
+        },
+        {
+          "title": "存储价格纪要｜Q4官价仍涨，消费现货已出现分化",
+          "url": "https://www.acecamptech.com/article/detail/70568957",
+          "date": "2026-11-06",
+          "evidence": "已归档2026-11-09；单一产业专家；无原厂报价单与样本量"
+        },
+        {
+          "title": "AceCamp｜HBM紧张延续与2028扩产风险需同时看",
+          "url": "https://www.acecamptech.com/article/detail/70569210",
+          "date": "2026-11-13T17:43:47+08:00",
+          "evidence": "已归档2026-11-16；单一存储产业专家；未披露供应商访问、订单样本、市场定义与汇率口径"
+        },
+        {
+          "title": "AceCamp｜NAND合约价续涨与2027年消费端回调风险",
+          "url": "https://www.acecamptech.com/article/detail/70569405",
+          "date": "2026-11-19T10:49:05+08:00",
+          "evidence": "已归档2026-11-20；单一NAND产业专家Q&A；合同客户和厂商身份未公开。"
+        },
+        {
+          "title": "存储2027展望：NAND短期偏弱，DRAM相对更紧",
+          "url": "https://www.acecamptech.com/article/detail/70569409",
+          "date": "2026-11-23T07:31:00+08:00",
+          "evidence": "已归档2026-11-24；单一存储行业专家/渠道；现货、合同客户、规格、地区和库存样本未披露。"
+        },
+        {
+          "title": "AceCamp精读｜HBM仍紧，但消费存储先进入价格下行窗口",
+          "url": "https://www.acecamptech.com/article/detail/70569707",
+          "date": "2026-11-27",
+          "evidence": "已归档2026-11-30；匿名存储产业专家；样本数、订单底稿与公司身份未披露"
+        }
+      ],
+      "research": {
+        "meetingDate": "各来源原始日期见documents；未单列实际访谈日者不补造",
+        "savedAt": "各来源首次收藏时间见documents，不等同纪要日期",
+        "updatedAt": "各来源更新时间见documents，不改为月报时间",
+        "sample": "10份已归档详记，匿名/渠道样本、无统一抽样，不据篇数推独立样本量",
+        "documents": [
+          {
+            "title": "存储精读｜Q4 DRAM/NAND涨价，但客户库存与QLC接受度形成反证",
+            "url": "https://www.acecamptech.com/article/detail/70568786",
+            "meetingDate": "原文标注2026/11/02 16:32:54；访谈日未单列",
+            "savedAt": "2026-11-02",
+            "updatedAt": "2026-11-03T00:37:52.328Z",
+            "sample": "一篇匿名专家问答，无系统样本量",
+            "archivedIn": "2026-11-03"
+          },
+          {
+            "title": "存储供需｜三星2027新增DRAM产能多数投向HBM，NAND靠层数与QLC增bit",
+            "url": "https://www.acecamptech.com/article/detail/70568855",
+            "meetingDate": "原文标注2026/11/04 11:14:32；实际访谈日未披露",
+            "savedAt": "2026-11-04 +08:00",
+            "updatedAt": "2026-11-05T00:44:06Z",
+            "sample": "一篇匿名专家问答；产能与规划未获三星/原厂确认",
+            "archivedIn": "2026-11-05"
+          },
+          {
+            "title": "HBM｜2027 HBM4占比或升至50%，三家份额与扩产进入再平衡",
+            "url": "https://www.acecamptech.com/article/detail/70568836",
+            "meetingDate": "原文标注2026/11/03 20:24:52；实际访谈日未披露",
+            "savedAt": "2026-11-04 +08:00",
+            "updatedAt": "2026-11-05T00:44:06Z",
+            "sample": "一篇匿名专家问答；三家供货、份额与扩产预测均待公司/供应链验证",
+            "archivedIn": "2026-11-05"
+          },
+          {
+            "title": "Rubin / TPU交付｜延期预测与HBM份额分歧须靠工程验证，而非渠道数字定论",
+            "url": "https://www.acecamptech.com/article/detail/70568883",
+            "meetingDate": "原文标注2026/11/04 23:29:26；实际访谈时间未披露",
+            "savedAt": "2026-11-05T10:05:22.564+0800",
+            "updatedAt": "2026-11-05T10:06:12.986+0800",
+            "sample": "一篇匿名专家问答，无完整抽样方法；数据/预测均保留渠道归属",
+            "archivedIn": "2026-11-06"
+          },
+          {
+            "title": "定制企业SSD｜8TB价格较春季翻倍，但Q4环比持平与QLC预测构成反证",
+            "url": "https://www.acecamptech.com/article/detail/70568888",
+            "meetingDate": "原文标注2026/11/05 10:20:28；实际访谈时间未披露",
+            "savedAt": "2026-11-05T14:47:20.680+0800",
+            "updatedAt": "2026-11-05T14:47:30.935+0800",
+            "sample": "一篇匿名专家问答，无完整抽样方法；数据/预测均保留渠道归属",
+            "archivedIn": "2026-11-06"
+          },
+          {
+            "title": "存储价格纪要｜Q4官价仍涨，消费现货已出现分化",
+            "url": "https://www.acecamptech.com/article/detail/70568957",
+            "meetingDate": "2026-11-06",
+            "savedAt": "2026-11-08",
+            "updatedAt": "2026-11-08",
+            "sample": "单一产业专家；无原厂报价单与样本量",
+            "archivedIn": "2026-11-09"
+          },
+          {
+            "title": "AceCamp｜HBM紧张延续与2028扩产风险需同时看",
+            "url": "https://www.acecamptech.com/article/detail/70569210",
+            "meetingDate": "2026-11-13T17:43:47+08:00",
+            "savedAt": "2026-11-15T14:13:20+08:00",
+            "updatedAt": "2026-11-15T14:13:20+08:00",
+            "sample": "单一存储产业专家；未披露供应商访问、订单样本、市场定义与汇率口径",
+            "archivedIn": "2026-11-16"
+          },
+          {
+            "title": "AceCamp｜NAND合约价续涨与2027年消费端回调风险",
+            "url": "https://www.acecamptech.com/article/detail/70569405",
+            "meetingDate": "2026-11-19T10:49:05+08:00",
+            "savedAt": "2026-11-19T13:41:20+08:00",
+            "updatedAt": "2026-11-19T13:41:25+08:00",
+            "sample": "单一NAND产业专家Q&A；合同客户和厂商身份未公开。",
+            "archivedIn": "2026-11-20"
+          },
+          {
+            "title": "存储2027展望：NAND短期偏弱，DRAM相对更紧",
+            "url": "https://www.acecamptech.com/article/detail/70569409",
+            "meetingDate": "2026-11-23T07:31:00+08:00",
+            "savedAt": "2026-11-23T09:02:00+08:00",
+            "updatedAt": "2026-11-23T09:02:00+08:00",
+            "sample": "单一存储行业专家/渠道；现货、合同客户、规格、地区和库存样本未披露。",
+            "archivedIn": "2026-11-24"
+          },
+          {
+            "title": "AceCamp精读｜HBM仍紧，但消费存储先进入价格下行窗口",
+            "url": "https://www.acecamptech.com/article/detail/70569707",
+            "meetingDate": "2026-11-27",
+            "savedAt": "2026-11-28T15:50:29+08:00",
+            "updatedAt": "2026-11-28T19:28:52+08:00",
+            "sample": "匿名存储产业专家；样本数、订单底稿与公司身份未披露",
+            "archivedIn": "2026-11-30"
+          }
+        ],
+        "topics": [
+          {
+            "heading": "价格路径与分母",
+            "bullets": [
+              "11月2日来源估服务器DRAM Q3为2.60—2.65美元/Gb、Q4再涨10%—15%，NAND多数品类预期10%—20%；11月4日三星相关专家却判断服务器DRAM/企业NAND仅0—5%。未给同客户、规格、地区及成交样本，月报保留分歧，不能把两者顺序排列成已实现的价格走势。",
+              "定制8TB PCIe4从春季约1600美元至10月3200美元是跨季报价，Q3至Q4却持平；容量、耐久、控制器和服务不齐，无法推整盘利润翻倍。中旬消费NAND/eMMC现货回落、甚至倒挂合同，月底又有企业合同可能后转弱的判断；这提示周期分叉，不证明全行业拐点已经确认。"
+            ]
+          },
+          {
+            "heading": "HBM、扩产与合同结构",
+            "bullets": [
+              "HBM4/4E份额40:35:25和60:30:10可能混了认证、产能与实际出货，不择一当真。月底NVIDIA占配货55%—60%、2027企业SSD630EB/全球NAND1400EB也只是单一专家估算，不能用配货份额替代市场收入份额。未见原厂底稿时只能做敏感性分析。",
+              "三星NAND晶圆产能不扩，仍可能由层数、良率和TLC转QLC增加bit；DRAM新增晶圆偏HBM也会挤压消费供给。渠道称LTA大多锁量、价格季度重谈，三至五年框架不是固定价格保证。同代HBM年降约20%与新品提高整体ASP可并存，不能把产品迭代和同品降价混写。"
+            ]
+          },
+          {
+            "heading": "反证与下月观察",
+            "bullets": [
+              "消费SSD“有价无市”、PC库存约三个月、服务器两至三个月等都缺统一抽样，既反对全面缺货，也不足单独证明去库存结束。QLC便宜10%—15%未必补偿客户性能、寿命与固件适配，技术效率不自动转成采购接受。",
+              "下月逐原厂核对合同ASP、bit出货、库存天数、企业SSD收入、HBM认证/良率、Capex与客户预付；SNDK、Micron等正式财报优先于匿名价格。对2028供给过剩同时测算需求放慢、重复预订和扩产延后，不把2027紧缺外推为永续高利润。"
+            ]
+          },
+          {
+            "heading": "来源日期与样本｜均为已入库详记，非本次重读原文",
+            "bullets": [
+              "存储精读｜Q4 DRAM/NAND涨价，但客户库存与QLC接受度形成反证｜原始/纪要日期：原文标注2026/11/02 16:32:54；访谈日未单列；首次收藏：2026-11-02；来源更新：2026-11-03T00:37:52.328Z。一篇匿名专家问答，无系统样本量。归档日报2026-11-03，原链接见相关来源。",
+              "存储供需｜三星2027新增DRAM产能多数投向HBM，NAND靠层数与QLC增bit｜原始/纪要日期：原文标注2026/11/04 11:14:32；实际访谈日未披露；首次收藏：2026-11-04 +08:00；来源更新：2026-11-05T00:44:06Z。一篇匿名专家问答；产能与规划未获三星/原厂确认。归档日报2026-11-05，原链接见相关来源。",
+              "HBM｜2027 HBM4占比或升至50%，三家份额与扩产进入再平衡｜原始/纪要日期：原文标注2026/11/03 20:24:52；实际访谈日未披露；首次收藏：2026-11-04 +08:00；来源更新：2026-11-05T00:44:06Z。一篇匿名专家问答；三家供货、份额与扩产预测均待公司/供应链验证。归档日报2026-11-05，原链接见相关来源。",
+              "Rubin / TPU交付｜延期预测与HBM份额分歧须靠工程验证，而非渠道数字定论｜原始/纪要日期：原文标注2026/11/04 23:29:26；实际访谈时间未披露；首次收藏：2026-11-05T10:05:22.564+0800；来源更新：2026-11-05T10:06:12.986+0800。一篇匿名专家问答，无完整抽样方法；数据/预测均保留渠道归属。归档日报2026-11-06，原链接见相关来源。",
+              "定制企业SSD｜8TB价格较春季翻倍，但Q4环比持平与QLC预测构成反证｜原始/纪要日期：原文标注2026/11/05 10:20:28；实际访谈时间未披露；首次收藏：2026-11-05T14:47:20.680+0800；来源更新：2026-11-05T14:47:30.935+0800。一篇匿名专家问答，无完整抽样方法；数据/预测均保留渠道归属。归档日报2026-11-06，原链接见相关来源。",
+              "存储价格纪要｜Q4官价仍涨，消费现货已出现分化｜原始/纪要日期：2026-11-06；首次收藏：2026-11-08；来源更新：2026-11-08。单一产业专家；无原厂报价单与样本量。归档日报2026-11-09，原链接见相关来源。",
+              "AceCamp｜HBM紧张延续与2028扩产风险需同时看｜原始/纪要日期：2026-11-13T17:43:47+08:00；首次收藏：2026-11-15T14:13:20+08:00；来源更新：2026-11-15T14:13:20+08:00。单一存储产业专家；未披露供应商访问、订单样本、市场定义与汇率口径。归档日报2026-11-16，原链接见相关来源。",
+              "AceCamp｜NAND合约价续涨与2027年消费端回调风险｜原始/纪要日期：2026-11-19T10:49:05+08:00；首次收藏：2026-11-19T13:41:20+08:00；来源更新：2026-11-19T13:41:25+08:00。单一NAND产业专家Q&A；合同客户和厂商身份未公开。。归档日报2026-11-20，原链接见相关来源。",
+              "存储2027展望：NAND短期偏弱，DRAM相对更紧｜原始/纪要日期：2026-11-23T07:31:00+08:00；首次收藏：2026-11-23T09:02:00+08:00；来源更新：2026-11-23T09:02:00+08:00。单一存储行业专家/渠道；现货、合同客户、规格、地区和库存样本未披露。。归档日报2026-11-24，原链接见相关来源。",
+              "AceCamp精读｜HBM仍紧，但消费存储先进入价格下行窗口｜原始/纪要日期：2026-11-27；首次收藏：2026-11-28T15:50:29+08:00；来源更新：2026-11-28T19:28:52+08:00。匿名存储产业专家；样本数、订单底稿与公司身份未披露。归档日报2026-11-30，原链接见相关来源。"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "monthly-research-optics-20261130",
+      "category": "调研纪要",
+      "title": "光互联跨纪要｜可插拔需求强，DSP与认证比远期CPO台数更可验证",
+      "summary": "月初1.6T材料、耦合和DSP瓶颈延缓收入；月中CPO量产预测反复下修，NPO被视为过渡；月底更明确指向3nm DSP、互通与可靠性认证。多篇对2027出货量、CPO良率、供应商份额和替代日期给出激进但不一致数字，样本可能同源，不能相加。InP/CW光源、TIA和低损耗CCL各有不同客户认证与工艺门槛，单一模块出货增速不能等额传导到每个元件。正式光通信收入增长与渠道延期也可同在：可能是积压交付、代际错配或价值量转移，而非需求消失。",
+      "why": "研究由远期TAM转为DSP交付、激光器/耦合良率、客户认证和现金回款；对模块、DSP、InP、CCL与设备的受益节奏分开。",
+      "source": "AceCamp已归档自有详记｜跨文档综合，匿名渠道未获公司确认",
+      "url": "https://www.acecamptech.com/article/detail/70568705",
+      "publishedAt": "原文标注2026/11/01 17:07:57；访谈日未单列",
+      "evidence": "本次仅通过GitHub读取已有摘要和research详情；未直接访问Cubox/飞书或重读私人原文。同方向渠道可能同源，不视为独立多样本。",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "月度综合",
+        "跨纪要综合"
+      ],
+      "relatedSources": [
+        {
+          "title": "光通信精读｜CPO节奏下修，NPO跨柜互联可能先放量",
+          "url": "https://www.acecamptech.com/article/detail/70568705",
+          "date": "原文标注2026/11/01 17:07:57；访谈日未单列",
+          "evidence": "已归档2026-11-03；一篇渠道/专家调研总结"
+        },
+        {
+          "title": "1.6T电芯片纪要｜Driver已量产，TIA认证与锗硅产能仍是瓶颈",
+          "url": "https://www.acecamptech.com/article/detail/70568963",
+          "date": "2026-11-07",
+          "evidence": "已归档2026-11-09；单一电芯片厂商专家；客户与公司匿名"
+        },
+        {
+          "title": "AceCamp｜Marvell–Lumentum：CPO整合逻辑与时间风险",
+          "url": "https://www.acecamptech.com/article/detail/70569041",
+          "date": "2026-11-10",
+          "evidence": "已归档2026-11-11；单一北美光互联行业专家"
+        },
+        {
+          "title": "AceCamp｜1.6T光模块：需求强，但DSP/EML与价格口径需验证",
+          "url": "https://www.acecamptech.com/article/detail/70569259",
+          "date": "2026-11-16T10:17:32+08:00",
+          "evidence": "已归档2026-11-17；单一光模块产业专家；公司、客户和订单样本未披露"
+        },
+        {
+          "title": "AceCamp｜InP衬底扩产：AXT成本优势与设备瓶颈",
+          "url": "https://www.acecamptech.com/article/detail/70569368",
+          "date": "2026-11-18T10:51:09+08:00",
+          "evidence": "已归档2026-11-19；单一产业专家Q&A；未披露客户、区域和订单样本。"
+        },
+        {
+          "title": "AceCamp｜CPO量产节奏下修与NPO过渡窗口",
+          "url": "https://www.acecamptech.com/article/detail/70569361",
+          "date": "2026-11-19T08:00:39+08:00",
+          "evidence": "已归档2026-11-20；单一光通信产业专家Q&A；客户订单和良率样本未披露。"
+        },
+        {
+          "title": "AceCamp精读｜AI覆铜板M8升级与交付错配",
+          "url": "https://www.acecamptech.com/article/detail/70569580",
+          "date": "2026-11-23T19:17:47+08:00",
+          "evidence": "已归档2026-11-25；单篇材料产业链渠道纪要；未披露样本量和合同文件。"
+        },
+        {
+          "title": "AceCamp精读｜光互联DSP供给与CPO良率约束",
+          "url": "https://www.acecamptech.com/article/detail/70569631",
+          "date": "2026-11-25",
+          "evidence": "已归档2026-11-26；匿名光通信产业专家；单一访谈样本"
+        },
+        {
+          "title": "AceCamp精读｜1.6T交付瓶颈从需求转向3nm DSP与认证",
+          "url": "https://www.acecamptech.com/article/detail/70569661",
+          "date": "2026-11-25",
+          "evidence": "已归档2026-11-27；匿名二线光模块厂商专家；公司未披露"
+        }
+      ],
+      "research": {
+        "meetingDate": "各来源原始日期见documents；未单列实际访谈日者不补造",
+        "savedAt": "各来源首次收藏时间见documents，不等同纪要日期",
+        "updatedAt": "各来源更新时间见documents，不改为月报时间",
+        "sample": "9份已归档详记，匿名/渠道样本、无统一抽样，不据篇数推独立样本量",
+        "documents": [
+          {
+            "title": "光通信精读｜CPO节奏下修，NPO跨柜互联可能先放量",
+            "url": "https://www.acecamptech.com/article/detail/70568705",
+            "meetingDate": "原文标注2026/11/01 17:07:57；访谈日未单列",
+            "savedAt": "2026-11-02",
+            "updatedAt": "2026-11-03T00:37:52.328Z",
+            "sample": "一篇渠道/专家调研总结",
+            "archivedIn": "2026-11-03"
+          },
+          {
+            "title": "1.6T电芯片纪要｜Driver已量产，TIA认证与锗硅产能仍是瓶颈",
+            "url": "https://www.acecamptech.com/article/detail/70568963",
+            "meetingDate": "2026-11-07",
+            "savedAt": "2026-11-08T16:38:43+08:00",
+            "updatedAt": "2026-11-08T20:48:00+08:00",
+            "sample": "单一电芯片厂商专家；客户与公司匿名",
+            "archivedIn": "2026-11-09"
+          },
+          {
+            "title": "AceCamp｜Marvell–Lumentum：CPO整合逻辑与时间风险",
+            "url": "https://www.acecamptech.com/article/detail/70569041",
+            "meetingDate": "2026-11-10",
+            "savedAt": "2026-11-10T19:54:41+08:00",
+            "updatedAt": "2026-11-10T19:54:45+08:00",
+            "sample": "单一北美光互联行业专家",
+            "archivedIn": "2026-11-11"
+          },
+          {
+            "title": "AceCamp｜1.6T光模块：需求强，但DSP/EML与价格口径需验证",
+            "url": "https://www.acecamptech.com/article/detail/70569259",
+            "meetingDate": "2026-11-16T10:17:32+08:00",
+            "savedAt": "2026-11-16T13:22:48+08:00",
+            "updatedAt": "2026-11-16T13:22:55+08:00",
+            "sample": "单一光模块产业专家；公司、客户和订单样本未披露",
+            "archivedIn": "2026-11-17"
+          },
+          {
+            "title": "AceCamp｜InP衬底扩产：AXT成本优势与设备瓶颈",
+            "url": "https://www.acecamptech.com/article/detail/70569368",
+            "meetingDate": "2026-11-18T10:51:09+08:00",
+            "savedAt": "2026-11-18T14:38:55+08:00",
+            "updatedAt": "2026-11-18T14:40:01+08:00",
+            "sample": "单一产业专家Q&A；未披露客户、区域和订单样本。",
+            "archivedIn": "2026-11-19"
+          },
+          {
+            "title": "AceCamp｜CPO量产节奏下修与NPO过渡窗口",
+            "url": "https://www.acecamptech.com/article/detail/70569361",
+            "meetingDate": "2026-11-19T08:00:39+08:00",
+            "savedAt": "2026-11-19T13:43:17+08:00",
+            "updatedAt": "2026-11-19T13:43:24+08:00",
+            "sample": "单一光通信产业专家Q&A；客户订单和良率样本未披露。",
+            "archivedIn": "2026-11-20"
+          },
+          {
+            "title": "AceCamp精读｜AI覆铜板M8升级与交付错配",
+            "url": "https://www.acecamptech.com/article/detail/70569580",
+            "meetingDate": "2026-11-23T19:17:47+08:00",
+            "savedAt": "2026-11-24T09:10:00+08:00",
+            "updatedAt": "2026-11-24T21:10:00+08:00",
+            "sample": "单篇材料产业链渠道纪要；未披露样本量和合同文件。",
+            "archivedIn": "2026-11-25"
+          },
+          {
+            "title": "AceCamp精读｜光互联DSP供给与CPO良率约束",
+            "url": "https://www.acecamptech.com/article/detail/70569631",
+            "meetingDate": null,
+            "savedAt": "2026-11-25",
+            "updatedAt": "2026-11-25",
+            "sample": "匿名光通信产业专家；单一访谈样本",
+            "archivedIn": "2026-11-26"
+          },
+          {
+            "title": "AceCamp精读｜1.6T交付瓶颈从需求转向3nm DSP与认证",
+            "url": "https://www.acecamptech.com/article/detail/70569661",
+            "meetingDate": "2026-11-25",
+            "savedAt": "2026-11-26T10:05:02+08:00",
+            "updatedAt": "2026-11-26T10:05:12+08:00",
+            "sample": "匿名二线光模块厂商专家；公司未披露",
+            "archivedIn": "2026-11-27"
+          }
+        ],
+        "topics": [
+          {
+            "heading": "时间线：需求与可交付量分开",
+            "bullets": [
+              "11月1日原文把CPO延期归于先进封装、混合键合和双面测试，预测NPO先过渡；11月7日电芯片专家说1.6T Driver量产而TIA仍送样，目标2027Q1认证、Q2量产。送样领先不等于量产领先，转厂涉及工艺开发和可靠性，不只增加晶圆采购。",
+              "中旬渠道将CPO规模化推到2028年以后，月底又称当前良率约20%、NPO订单偏2027后段。没有正式良率定义、测试批次与客户验收，这些只能作交付压力测试。部分文本说玻璃基板转型推迟，不等于所有CPO路径都采用同一基板。"
+            ]
+          },
+          {
+            "heading": "元件与材料：不同瓶颈决定利润归属",
+            "bullets": [
+              "月底二线模块专家把3nm DSP列为主要约束，同时关注CW/PIC国产化降BOM；此前锗硅TIA来源称Foundry集中、转厂至少两年。先进制程DSP与90nm锗硅是不同工艺，不因都叫电芯片而合并产能；DSP修复、EML供给和硅光耦合也须独立追踪。",
+              "AXT相关来源给InP北京通美约5万片/月、2027超10万目标与3英寸价格4500元、成本2000元，均未审计。VGF低Capex可能被均匀性、良率和认证抵消。M8 CCL长期协议与项目用量没有合同支持；v8/Trainium延期会使强需求与短期拉货弱并存。"
+            ]
+          },
+          {
+            "heading": "相反证据与验证顺序",
+            "bullets": [
+              "Lumentum、Coherent正式业绩可证部分光需求兑现，却不能证明所有匿名800G/1.6T台数预测。Marvell并购协议、采购承诺和未来NPO/CPO平台也不是已经交割或确认收入；模块年降与DSP涨价可把利润向上游转移。",
+              "下月按客户记录DSP到货、互通/高低温测试、TIA认证、激光器交期、PIC耦合损耗、InP尺寸与良率、CCL实际拉货；再核对供应商应收、库存和预付。不要由三个月外可调整订单推永续需求，也不因CPO延后就断言可插拔长期无竞争。"
+            ]
+          },
+          {
+            "heading": "来源日期与样本｜均为已入库详记，非本次重读原文",
+            "bullets": [
+              "光通信精读｜CPO节奏下修，NPO跨柜互联可能先放量｜原始/纪要日期：原文标注2026/11/01 17:07:57；访谈日未单列；首次收藏：2026-11-02；来源更新：2026-11-03T00:37:52.328Z。一篇渠道/专家调研总结。归档日报2026-11-03，原链接见相关来源。",
+              "1.6T电芯片纪要｜Driver已量产，TIA认证与锗硅产能仍是瓶颈｜原始/纪要日期：2026-11-07；首次收藏：2026-11-08T16:38:43+08:00；来源更新：2026-11-08T20:48:00+08:00。单一电芯片厂商专家；客户与公司匿名。归档日报2026-11-09，原链接见相关来源。",
+              "AceCamp｜Marvell–Lumentum：CPO整合逻辑与时间风险｜原始/纪要日期：2026-11-10；首次收藏：2026-11-10T19:54:41+08:00；来源更新：2026-11-10T19:54:45+08:00。单一北美光互联行业专家。归档日报2026-11-11，原链接见相关来源。",
+              "AceCamp｜1.6T光模块：需求强，但DSP/EML与价格口径需验证｜原始/纪要日期：2026-11-16T10:17:32+08:00；首次收藏：2026-11-16T13:22:48+08:00；来源更新：2026-11-16T13:22:55+08:00。单一光模块产业专家；公司、客户和订单样本未披露。归档日报2026-11-17，原链接见相关来源。",
+              "AceCamp｜InP衬底扩产：AXT成本优势与设备瓶颈｜原始/纪要日期：2026-11-18T10:51:09+08:00；首次收藏：2026-11-18T14:38:55+08:00；来源更新：2026-11-18T14:40:01+08:00。单一产业专家Q&A；未披露客户、区域和订单样本。。归档日报2026-11-19，原链接见相关来源。",
+              "AceCamp｜CPO量产节奏下修与NPO过渡窗口｜原始/纪要日期：2026-11-19T08:00:39+08:00；首次收藏：2026-11-19T13:43:17+08:00；来源更新：2026-11-19T13:43:24+08:00。单一光通信产业专家Q&A；客户订单和良率样本未披露。。归档日报2026-11-20，原链接见相关来源。",
+              "AceCamp精读｜AI覆铜板M8升级与交付错配｜原始/纪要日期：2026-11-23T19:17:47+08:00；首次收藏：2026-11-24T09:10:00+08:00；来源更新：2026-11-24T21:10:00+08:00。单篇材料产业链渠道纪要；未披露样本量和合同文件。。归档日报2026-11-25，原链接见相关来源。",
+              "AceCamp精读｜光互联DSP供给与CPO良率约束｜原始/纪要日期：归档未提供；首次收藏：2026-11-25；来源更新：2026-11-25。匿名光通信产业专家；单一访谈样本。归档日报2026-11-26，原链接见相关来源。",
+              "AceCamp精读｜1.6T交付瓶颈从需求转向3nm DSP与认证｜原始/纪要日期：2026-11-25；首次收藏：2026-11-26T10:05:02+08:00；来源更新：2026-11-26T10:05:12+08:00。匿名二线光模块厂商专家；公司未披露。归档日报2026-11-27，原链接见相关来源。"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "monthly-research-domestic-20261130",
+      "category": "调研纪要",
+      "title": "国产算力跨纪要｜迁移加速不代表大规模训练效率已经追平",
+      "summary": "月初纪要讨论国产HBM、封装与长期模型路线；BIS规则后焦点转向可持续获得算力、CUDA迁移和完整集群效率。多篇认为推理与后训练可用性领先最大规模预训练，但卡数、份额、单芯片性能和下一代模型排期均缺公开复现。Qwen渠道4T/100B、12月发布被同日官方2.4T/71B、11月16日正式发布直接反证，是本月降低匿名信息权重的具体案例。HBM、KGD筛选、双Die封装、互联、通讯库和运维是串联约束，单环节良率或算力峰值不能代表最终交付成本。",
+      "why": "国产替代的研究分母应从出货卡数改为稳定有效训练/推理产出；海外预算受限不自动等额回流，部分订单也可能延期。",
+      "source": "AceCamp已归档自有详记｜跨文档综合，匿名渠道未获公司确认",
+      "url": "https://www.acecamptech.com/article/detail/70569108",
+      "publishedAt": "2026-11-11",
+      "evidence": "本次仅通过GitHub读取已有摘要和research详情；未直接访问Cubox/飞书或重读私人原文。同方向渠道可能同源，不视为独立多样本。",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "月度综合",
+        "跨纪要综合"
+      ],
+      "relatedSources": [
+        {
+          "title": "AceCamp｜国产AI芯片：HBM与先进封装仍是硬约束",
+          "url": "https://www.acecamptech.com/article/detail/70569108",
+          "date": "2026-11-11",
+          "evidence": "已归档2026-11-12；单一国产GPU/HBM产业专家，未披露具体公司访谈数量"
+        },
+        {
+          "title": "AceCamp｜Qwen4渠道口径与正式发布冲突，匿名信息时点风险暴露",
+          "url": "https://www.acecamptech.com/article/detail/70569170",
+          "date": "2026-11-16T07:21:24+08:00",
+          "evidence": "已归档2026-11-17；单一模型产业专家；未披露访问版本、任务集和内部权限"
+        },
+        {
+          "title": "AceCamp｜国内公有云算力采购与国产供应链瓶颈",
+          "url": "https://www.acecamptech.com/article/detail/70569272",
+          "date": "2026-11-16T11:54:10+08:00",
+          "evidence": "已归档2026-11-18；单一产业链专家Q&A；未披露云厂商采购订单与供应商覆盖数量。"
+        },
+        {
+          "title": "AceCamp｜海外远程算力管制下的国产模型训练路径",
+          "url": "https://www.acecamptech.com/article/detail/70569345",
+          "date": "2026-11-18T09:12:11+08:00",
+          "evidence": "已归档2026-11-19；单一专家/渠道Q&A；受访者身份、客户样本和合同范围未公开。"
+        },
+        {
+          "title": "AceCamp｜2027年国产AI芯片交付与供应链瓶颈",
+          "url": "https://www.acecamptech.com/article/detail/70569398",
+          "date": "2026-11-19T08:44:45+08:00",
+          "evidence": "已归档2026-11-20；单一资深行业专家Q&A；厂商采购、交付和良率样本未公开。"
+        },
+        {
+          "title": "国产AI芯片双Die先进封装：良率仍是核心变量",
+          "url": "https://www.acecamptech.com/article/detail/70569469",
+          "date": "2026-11-20T15:57:45+08:00",
+          "evidence": "已归档2026-11-23；单一先进封装供应链专家；晶圆批次、Die面积、测试标准和客户分配样本未公开。"
+        },
+        {
+          "title": "国产模型与算力迁移：训练可用不等于效率追平",
+          "url": "https://www.acecamptech.com/article/detail/70569439",
+          "date": "2026-11-23T07:32:00+08:00",
+          "evidence": "已归档2026-11-24；单一国产模型/算力行业专家或渠道问答；公司、任务集、芯片型号、训练规模和成本口径未完整披露。"
+        },
+        {
+          "title": "AceCamp精读｜国产模型训练迁移与BIS规则不确定性",
+          "url": "https://www.acecamptech.com/article/detail/70569559",
+          "date": "2026-11-24T00:18:37+08:00",
+          "evidence": "已归档2026-11-25；单篇渠道纪要；模型、客户和训练样本未披露。"
+        },
+        {
+          "title": "AceCamp精读｜国产云算力的可用性差距仍在系统层",
+          "url": "https://www.acecamptech.com/article/detail/70569652",
+          "date": "2026-11-25",
+          "evidence": "已归档2026-11-26；匿名国内云计算产业专家；样本规模未披露"
+        }
+      ],
+      "research": {
+        "meetingDate": "各来源原始日期见documents；未单列实际访谈日者不补造",
+        "savedAt": "各来源首次收藏时间见documents，不等同纪要日期",
+        "updatedAt": "各来源更新时间见documents，不改为月报时间",
+        "sample": "9份已归档详记，匿名/渠道样本、无统一抽样，不据篇数推独立样本量",
+        "documents": [
+          {
+            "title": "AceCamp｜国产AI芯片：HBM与先进封装仍是硬约束",
+            "url": "https://www.acecamptech.com/article/detail/70569108",
+            "meetingDate": "2026-11-11",
+            "savedAt": "2026-11-11T15:24:31+08:00",
+            "updatedAt": "2026-11-11T15:24:40+08:00",
+            "sample": "单一国产GPU/HBM产业专家，未披露具体公司访谈数量",
+            "archivedIn": "2026-11-12"
+          },
+          {
+            "title": "AceCamp｜Qwen4渠道口径与正式发布冲突，匿名信息时点风险暴露",
+            "url": "https://www.acecamptech.com/article/detail/70569170",
+            "meetingDate": "2026-11-16T07:21:24+08:00",
+            "savedAt": "2026-11-16T09:19:23+08:00",
+            "updatedAt": "2026-11-16T09:19:30+08:00",
+            "sample": "单一模型产业专家；未披露访问版本、任务集和内部权限",
+            "archivedIn": "2026-11-17"
+          },
+          {
+            "title": "AceCamp｜国内公有云算力采购与国产供应链瓶颈",
+            "url": "https://www.acecamptech.com/article/detail/70569272",
+            "meetingDate": "2026-11-16T11:54:10+08:00",
+            "savedAt": "2026-11-17T22:14:54.902+08:00",
+            "updatedAt": "2026-11-17T22:14:58.902+08:00",
+            "sample": "单一产业链专家Q&A；未披露云厂商采购订单与供应商覆盖数量。",
+            "archivedIn": "2026-11-18"
+          },
+          {
+            "title": "AceCamp｜海外远程算力管制下的国产模型训练路径",
+            "url": "https://www.acecamptech.com/article/detail/70569345",
+            "meetingDate": "2026-11-18T09:12:11+08:00",
+            "savedAt": "2026-11-18T15:00:31+08:00",
+            "updatedAt": "2026-11-18T15:00:38+08:00",
+            "sample": "单一专家/渠道Q&A；受访者身份、客户样本和合同范围未公开。",
+            "archivedIn": "2026-11-19"
+          },
+          {
+            "title": "AceCamp｜2027年国产AI芯片交付与供应链瓶颈",
+            "url": "https://www.acecamptech.com/article/detail/70569398",
+            "meetingDate": "2026-11-19T08:44:45+08:00",
+            "savedAt": "2026-11-19T13:44:16+08:00",
+            "updatedAt": "2026-11-19T13:44:22+08:00",
+            "sample": "单一资深行业专家Q&A；厂商采购、交付和良率样本未公开。",
+            "archivedIn": "2026-11-20"
+          },
+          {
+            "title": "国产AI芯片双Die先进封装：良率仍是核心变量",
+            "url": "https://www.acecamptech.com/article/detail/70569469",
+            "meetingDate": "2026-11-20T15:57:45+08:00",
+            "savedAt": "2026-11-22T21:32:18+08:00",
+            "updatedAt": "2026-11-22T21:33:10+08:00",
+            "sample": "单一先进封装供应链专家；晶圆批次、Die面积、测试标准和客户分配样本未公开。",
+            "archivedIn": "2026-11-23"
+          },
+          {
+            "title": "国产模型与算力迁移：训练可用不等于效率追平",
+            "url": "https://www.acecamptech.com/article/detail/70569439",
+            "meetingDate": "2026-11-23T07:32:00+08:00",
+            "savedAt": "2026-11-23T09:03:00+08:00",
+            "updatedAt": "2026-11-23T09:03:00+08:00",
+            "sample": "单一国产模型/算力行业专家或渠道问答；公司、任务集、芯片型号、训练规模和成本口径未完整披露。",
+            "archivedIn": "2026-11-24"
+          },
+          {
+            "title": "AceCamp精读｜国产模型训练迁移与BIS规则不确定性",
+            "url": "https://www.acecamptech.com/article/detail/70569559",
+            "meetingDate": "2026-11-24T00:18:37+08:00",
+            "savedAt": "2026-11-24T23:33:00+08:00",
+            "updatedAt": "2026-11-24T23:33:00+08:00",
+            "sample": "单篇渠道纪要；模型、客户和训练样本未披露。",
+            "archivedIn": "2026-11-25"
+          },
+          {
+            "title": "AceCamp精读｜国产云算力的可用性差距仍在系统层",
+            "url": "https://www.acecamptech.com/article/detail/70569652",
+            "meetingDate": null,
+            "savedAt": "2026-11-25",
+            "updatedAt": "2026-11-25",
+            "sample": "匿名国内云计算产业专家；样本规模未披露",
+            "archivedIn": "2026-11-26"
+          }
+        ],
+        "topics": [
+          {
+            "heading": "月内判断变化",
+            "bullets": [
+              "月初专家预测HBM约占国产GPU BOM40%，国产HBM量产时点靠后；月中远程许可与最终受益人尽调使海外租卡路径更不确定。纪要称国内可承担后训练与部分中等训练，不足替代最大基座；这是渠道判断，未提供同模型、同精度、同集群的运行日志。",
+              "11月16日Qwen渠道给4T总参数、100B激活和12月排期，官方实际2.4T/71B并同日发布。版本混淆或信息滞后足以改变投资判断；同篇蒸馏、芯片承载流量、Computer Use10%—15%等不能因一项描述相似就全部采信。"
+            ]
+          },
+          {
+            "heading": "从芯片到系统的良率与效率",
+            "bullets": [
+              "双Die来源示意每片晶圆约140颗Die、筛后70—76良品、封装良率85%后30—35成品，缺面积、制程和测试阈值，只能说明KGD和封装串联会放大损失，不能当具体厂商真实良率。封测厂名义月产能也不等于合格成品。",
+              "HBM供给、先进制程、超节点互联和软件适配共同决定有效产出。单卡可跑模型不等于万卡稳定训练，峰值FLOPS不等于MFU；应计入故障恢复、通信等待、精度、能耗与迁移工时。自研CPU/GPU还会在有限代工和封装配额中相互挤占。"
+            ]
+          },
+          {
+            "heading": "反证与下月研究清单",
+            "bullets": [
+              "DeepSeek下一代用昇腾、迭代由6—8个月变12—18个月、厂商份额44%—47%等都不是公司指引。旧纪要仍称BIS提案的部分必须由正式规则覆盖，不能让早期不确定口径倒退修订已生效事实；具体合同适用仍需逐案。",
+              "下月核验官方模型卡、训练披露、真实交付与验收；同任务比较CUDA/国产栈吞吐、千瓦时成本、MFU、故障率、恢复时间、输出质量和总账单。若集群效率、供应与客户接受低于计划，应同时下调收入兑现与利润，而不是只把海外受限量搬给国内公司。"
+            ]
+          },
+          {
+            "heading": "来源日期与样本｜均为已入库详记，非本次重读原文",
+            "bullets": [
+              "AceCamp｜国产AI芯片：HBM与先进封装仍是硬约束｜原始/纪要日期：2026-11-11；首次收藏：2026-11-11T15:24:31+08:00；来源更新：2026-11-11T15:24:40+08:00。单一国产GPU/HBM产业专家，未披露具体公司访谈数量。归档日报2026-11-12，原链接见相关来源。",
+              "AceCamp｜Qwen4渠道口径与正式发布冲突，匿名信息时点风险暴露｜原始/纪要日期：2026-11-16T07:21:24+08:00；首次收藏：2026-11-16T09:19:23+08:00；来源更新：2026-11-16T09:19:30+08:00。单一模型产业专家；未披露访问版本、任务集和内部权限。归档日报2026-11-17，原链接见相关来源。",
+              "AceCamp｜国内公有云算力采购与国产供应链瓶颈｜原始/纪要日期：2026-11-16T11:54:10+08:00；首次收藏：2026-11-17T22:14:54.902+08:00；来源更新：2026-11-17T22:14:58.902+08:00。单一产业链专家Q&A；未披露云厂商采购订单与供应商覆盖数量。。归档日报2026-11-18，原链接见相关来源。",
+              "AceCamp｜海外远程算力管制下的国产模型训练路径｜原始/纪要日期：2026-11-18T09:12:11+08:00；首次收藏：2026-11-18T15:00:31+08:00；来源更新：2026-11-18T15:00:38+08:00。单一专家/渠道Q&A；受访者身份、客户样本和合同范围未公开。。归档日报2026-11-19，原链接见相关来源。",
+              "AceCamp｜2027年国产AI芯片交付与供应链瓶颈｜原始/纪要日期：2026-11-19T08:44:45+08:00；首次收藏：2026-11-19T13:44:16+08:00；来源更新：2026-11-19T13:44:22+08:00。单一资深行业专家Q&A；厂商采购、交付和良率样本未公开。。归档日报2026-11-20，原链接见相关来源。",
+              "国产AI芯片双Die先进封装：良率仍是核心变量｜原始/纪要日期：2026-11-20T15:57:45+08:00；首次收藏：2026-11-22T21:32:18+08:00；来源更新：2026-11-22T21:33:10+08:00。单一先进封装供应链专家；晶圆批次、Die面积、测试标准和客户分配样本未公开。。归档日报2026-11-23，原链接见相关来源。",
+              "国产模型与算力迁移：训练可用不等于效率追平｜原始/纪要日期：2026-11-23T07:32:00+08:00；首次收藏：2026-11-23T09:03:00+08:00；来源更新：2026-11-23T09:03:00+08:00。单一国产模型/算力行业专家或渠道问答；公司、任务集、芯片型号、训练规模和成本口径未完整披露。。归档日报2026-11-24，原链接见相关来源。",
+              "AceCamp精读｜国产模型训练迁移与BIS规则不确定性｜原始/纪要日期：2026-11-24T00:18:37+08:00；首次收藏：2026-11-24T23:33:00+08:00；来源更新：2026-11-24T23:33:00+08:00。单篇渠道纪要；模型、客户和训练样本未披露。。归档日报2026-11-25，原链接见相关来源。",
+              "AceCamp精读｜国产云算力的可用性差距仍在系统层｜原始/纪要日期：归档未提供；首次收藏：2026-11-25；来源更新：2026-11-25。匿名国内云计算产业专家；样本规模未披露。归档日报2026-11-26，原链接见相关来源。"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "monthly-research-enterprise-20261130",
+      "category": "调研纪要",
+      "title": "企业Agent跨纪要｜模型路由与验证成本决定毛利，Token增长并非收入等速增长",
+      "summary": "月初企业项目从试点走向生产、约半数费用审核项目需定制；月中FDE、数据底座和回款决定ROI，月底多模型路由又削弱单一模型锁定。匿名专家把简单高吞吐任务分给低价开源、复杂合规任务留给强闭源，但份额和毛利估算缺账单。模型价格下降可能被长思维链、工具、人工复核抵消，单GW收入与每成功任务成本是不同分母。购物Agent、端侧AI和视频生成均有权限、实时数据、功耗或验证约束；这些是具体失败机制，不据渠道低成功率断言全市场无需求。",
+      "why": "与Ramp自有支付样本、Workday正式ACV和Anthropic工程验证并读：使用、合同、收入、毛利、现金是五个层次。",
+      "source": "AceCamp已归档自有详记｜跨文档综合，匿名渠道未获公司确认",
+      "url": "https://www.acecamptech.com/article/detail/70568587",
+      "publishedAt": "原文标注2026/11/01；实际访谈日未单列",
+      "evidence": "本次仅通过GitHub读取已有摘要和research详情；未直接访问Cubox/飞书或重读私人原文。同方向渠道可能同源，不视为独立多样本。",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "月度综合",
+        "跨纪要综合"
+      ],
+      "relatedSources": [
+        {
+          "title": "企业SaaS｜AI试点从0到1转向1到3，定制与生产部署成为变现瓶颈",
+          "url": "https://www.acecamptech.com/article/detail/70568587",
+          "date": "原文标注2026/11/01；实际访谈日未单列",
+          "evidence": "已归档2026-11-02；单一匿名从业者，含约20个费用审核项目案例"
+        },
+        {
+          "title": "AI经济性精读｜单GW推理收入或年降10%—20%，垂直落地仍受验证约束",
+          "url": "https://www.acecamptech.com/article/detail/70568762",
+          "date": "原文标注2026/11/02 14:44:35；访谈日未单列",
+          "evidence": "已归档2026-11-03；一篇匿名专家问答"
+        },
+        {
+          "title": "模型任务成本纪要｜低token价格不等于低完成成本",
+          "url": "https://www.acecamptech.com/article/detail/70569007",
+          "date": "2026-11-09",
+          "evidence": "已归档2026-11-10；单一匿名专家；公司与客户未披露"
+        },
+        {
+          "title": "AI SaaS纪要｜数据底座与FDE交付比基础模型更接近ROI",
+          "url": "https://www.acecamptech.com/article/detail/70568927",
+          "date": "2026-11-08",
+          "evidence": "已归档2026-11-09；单一垂直SaaS从业者；未披露客户样本量"
+        },
+        {
+          "title": "AceCamp｜AI原生SaaS向KA扩展：项目收入与Token续费须分开看",
+          "url": "https://www.acecamptech.com/article/detail/70569150",
+          "date": "2026-11-12",
+          "evidence": "已归档2026-11-13；单一产业专家，案例与客户覆盖范围未披露"
+        },
+        {
+          "title": "AceCamp｜购物Agent仍以降低搜索负担为主，转化闭环受真实评价与实时数据制约",
+          "url": "https://www.acecamptech.com/article/detail/70569149",
+          "date": "2026-11-12",
+          "evidence": "已归档2026-11-13；单一电商产业专家，未披露平台数据权限、样本和统计口径"
+        },
+        {
+          "title": "AceCamp｜多模型路由的毛利改善受能力边界约束",
+          "url": "https://www.acecamptech.com/article/detail/70569201",
+          "date": "2026-11-16T00:09:16+08:00",
+          "evidence": "已归档2026-11-17；两篇匿名专家汇总；无合同、财务或调用日志"
+        },
+        {
+          "title": "AI手机的瓶颈从TOPS转向内存、带宽与生态",
+          "url": "https://www.acecamptech.com/article/detail/70569430",
+          "date": "2026-11-22T07:34:20+08:00",
+          "evidence": "已归档2026-11-23；单一端侧AI/手机产业专家；机型、功耗、内存和应用留存样本未公开。"
+        },
+        {
+          "title": "AceCamp精读｜推理降本未自动转化为企业需求",
+          "url": "https://www.acecamptech.com/article/detail/70569637",
+          "date": "2026-11-25",
+          "evidence": "已归档2026-11-26；匿名AI基础设施/推理市场专家；单一样本"
+        },
+        {
+          "title": "AceCamp精读｜企业模型用量加速，但价格与多模型路由削弱锁定",
+          "url": "https://www.acecamptech.com/article/detail/70569678",
+          "date": "2026-11-26",
+          "evidence": "已归档2026-11-27；匿名头部云厂商专家；样本规模与公司身份未披露"
+        },
+        {
+          "title": "AceCamp精读｜多模型路由正在切分高低价值推理任务",
+          "url": "https://www.acecamptech.com/article/detail/70569672",
+          "date": "2026-11-26",
+          "evidence": "已归档2026-11-27；匿名北美SOTA模型厂商相关专家；身份与样本规模未披露"
+        }
+      ],
+      "research": {
+        "meetingDate": "各来源原始日期见documents；未单列实际访谈日者不补造",
+        "savedAt": "各来源首次收藏时间见documents，不等同纪要日期",
+        "updatedAt": "各来源更新时间见documents，不改为月报时间",
+        "sample": "11份已归档详记，匿名/渠道样本、无统一抽样，不据篇数推独立样本量",
+        "documents": [
+          {
+            "title": "企业SaaS｜AI试点从0到1转向1到3，定制与生产部署成为变现瓶颈",
+            "url": "https://www.acecamptech.com/article/detail/70568587",
+            "meetingDate": "原文标注2026/11/01；实际访谈日未单列",
+            "savedAt": "2026-11-01T19:00:28.982+0800",
+            "updatedAt": "2026-11-01T19:01:02.350+0800",
+            "sample": "单一匿名从业者，含约20个费用审核项目案例",
+            "archivedIn": "2026-11-02"
+          },
+          {
+            "title": "AI经济性精读｜单GW推理收入或年降10%—20%，垂直落地仍受验证约束",
+            "url": "https://www.acecamptech.com/article/detail/70568762",
+            "meetingDate": "原文标注2026/11/02 14:44:35；访谈日未单列",
+            "savedAt": "2026-11-02",
+            "updatedAt": "2026-11-03T00:37:52.328Z",
+            "sample": "一篇匿名专家问答",
+            "archivedIn": "2026-11-03"
+          },
+          {
+            "title": "模型任务成本纪要｜低token价格不等于低完成成本",
+            "url": "https://www.acecamptech.com/article/detail/70569007",
+            "meetingDate": "2026-11-09",
+            "savedAt": "2026-11-09T23:28:46+08:00",
+            "updatedAt": "2026-11-09T23:28:47+08:00",
+            "sample": "单一匿名专家；公司与客户未披露",
+            "archivedIn": "2026-11-10"
+          },
+          {
+            "title": "AI SaaS纪要｜数据底座与FDE交付比基础模型更接近ROI",
+            "url": "https://www.acecamptech.com/article/detail/70568927",
+            "meetingDate": "2026-11-08",
+            "savedAt": "2026-11-08",
+            "updatedAt": "2026-11-08",
+            "sample": "单一垂直SaaS从业者；未披露客户样本量",
+            "archivedIn": "2026-11-09"
+          },
+          {
+            "title": "AceCamp｜AI原生SaaS向KA扩展：项目收入与Token续费须分开看",
+            "url": "https://www.acecamptech.com/article/detail/70569150",
+            "meetingDate": "2026-11-12",
+            "savedAt": "2026-11-12T13:13:11.825+08:00",
+            "updatedAt": "2026-11-12T13:13:18.637+08:00",
+            "sample": "单一产业专家，案例与客户覆盖范围未披露",
+            "archivedIn": "2026-11-13"
+          },
+          {
+            "title": "AceCamp｜购物Agent仍以降低搜索负担为主，转化闭环受真实评价与实时数据制约",
+            "url": "https://www.acecamptech.com/article/detail/70569149",
+            "meetingDate": "2026-11-12",
+            "savedAt": "2026-11-12T13:13:04.457+08:00",
+            "updatedAt": "2026-11-12T13:13:10.652+08:00",
+            "sample": "单一电商产业专家，未披露平台数据权限、样本和统计口径",
+            "archivedIn": "2026-11-13"
+          },
+          {
+            "title": "AceCamp｜多模型路由的毛利改善受能力边界约束",
+            "url": "https://www.acecamptech.com/article/detail/70569201",
+            "meetingDate": "2026-11-16T00:09:16+08:00",
+            "savedAt": "2026-11-16T09:19:15+08:00",
+            "updatedAt": "2026-11-16T09:19:22+08:00",
+            "sample": "两篇匿名专家汇总；无合同、财务或调用日志",
+            "archivedIn": "2026-11-17"
+          },
+          {
+            "title": "AI手机的瓶颈从TOPS转向内存、带宽与生态",
+            "url": "https://www.acecamptech.com/article/detail/70569430",
+            "meetingDate": "2026-11-22T07:34:20+08:00",
+            "savedAt": "2026-11-22T21:28:27+08:00",
+            "updatedAt": "2026-11-22T21:28:54+08:00",
+            "sample": "单一端侧AI/手机产业专家；机型、功耗、内存和应用留存样本未公开。",
+            "archivedIn": "2026-11-23"
+          },
+          {
+            "title": "AceCamp精读｜推理降本未自动转化为企业需求",
+            "url": "https://www.acecamptech.com/article/detail/70569637",
+            "meetingDate": null,
+            "savedAt": "2026-11-25",
+            "updatedAt": "2026-11-25",
+            "sample": "匿名AI基础设施/推理市场专家；单一样本",
+            "archivedIn": "2026-11-26"
+          },
+          {
+            "title": "AceCamp精读｜企业模型用量加速，但价格与多模型路由削弱锁定",
+            "url": "https://www.acecamptech.com/article/detail/70569678",
+            "meetingDate": "2026-11-26",
+            "savedAt": "2026-11-26T16:06:17+08:00",
+            "updatedAt": "2026-11-26T16:06:22+08:00",
+            "sample": "匿名头部云厂商专家；样本规模与公司身份未披露",
+            "archivedIn": "2026-11-27"
+          },
+          {
+            "title": "AceCamp精读｜多模型路由正在切分高低价值推理任务",
+            "url": "https://www.acecamptech.com/article/detail/70569672",
+            "meetingDate": "2026-11-26",
+            "savedAt": "2026-11-26T13:08:50+08:00",
+            "updatedAt": "2026-11-26T13:08:58+08:00",
+            "sample": "匿名北美SOTA模型厂商相关专家；身份与样本规模未披露",
+            "archivedIn": "2026-11-27"
+          }
+        ],
+        "topics": [
+          {
+            "heading": "从试点到生产：真正的实施分母",
+            "bullets": [
+              "11月1日从业者以约20个费用审核项目说明约半数需定制；11月8日SaaS专家说KA销售两至三个月、按结果付费常仍分首付、上线和达标尾款。这些局部案例不能代表全行业，但说明演示成功与可复制交付之间有数据、流程和责任边界。",
+              "FDE可用行业知识提高部署成功率，也会吞噬软件毛利。集团级项目中平台、定制、订阅和Token分别确认，不能以一次性项目收入充作经常性收入。匿名单客价值翻倍、渗透率、MAU或NRR缺公司/客户样本，不用于精算估值。"
+            ]
+          },
+          {
+            "heading": "多模型路由与任务总成本",
+            "bullets": [
+              "月中至月底多份纪要建议规划/复核用强模型，标准化执行用低价或自研模型；这可能改善边际毛利，也降低供应商锁定。但材料里的22%—60%毛利、调用比例与财务拆分不一致，不能替代正式损益。外部token采购成本为零也不等于没有训练、折旧、工程和安全成本。",
+              "复杂Agent可调用20k至100k以上token，更长思考、工具失败和重试可能抵消单价下降。单GW收入年降10%—20%只是预测，不是价格弹性因果估计。应固定质量、缓存、额度与任务，计量每完成任务账单、人工接管和客户节省工时。"
+            ]
+          },
+          {
+            "heading": "失败案例与下月观察",
+            "bullets": [
+              "购物Agent缺实时库存、评价和退货判断，端侧受内存带宽、功耗与应用权限约束，视频生成受帧率、时长和版权/工作流限制；这些不能由模型榜单自动解决。多Agent会增加协调与循环，更多token也不一定增加可收费成果。",
+              "下月同时追生产部署率、POC转正式、续费/扩席、FDE人天、每任务成功率与总成本、公私云回款周期。与Ramp数据对照时保留样本分母：采用率、支出份额和token份额不可互换；若客户主动多路由但总使用仍升，不应把份额下降误判为绝对收入下降。"
+            ]
+          },
+          {
+            "heading": "来源日期与样本｜均为已入库详记，非本次重读原文",
+            "bullets": [
+              "企业SaaS｜AI试点从0到1转向1到3，定制与生产部署成为变现瓶颈｜原始/纪要日期：原文标注2026/11/01；实际访谈日未单列；首次收藏：2026-11-01T19:00:28.982+0800；来源更新：2026-11-01T19:01:02.350+0800。单一匿名从业者，含约20个费用审核项目案例。归档日报2026-11-02，原链接见相关来源。",
+              "AI经济性精读｜单GW推理收入或年降10%—20%，垂直落地仍受验证约束｜原始/纪要日期：原文标注2026/11/02 14:44:35；访谈日未单列；首次收藏：2026-11-02；来源更新：2026-11-03T00:37:52.328Z。一篇匿名专家问答。归档日报2026-11-03，原链接见相关来源。",
+              "模型任务成本纪要｜低token价格不等于低完成成本｜原始/纪要日期：2026-11-09；首次收藏：2026-11-09T23:28:46+08:00；来源更新：2026-11-09T23:28:47+08:00。单一匿名专家；公司与客户未披露。归档日报2026-11-10，原链接见相关来源。",
+              "AI SaaS纪要｜数据底座与FDE交付比基础模型更接近ROI｜原始/纪要日期：2026-11-08；首次收藏：2026-11-08；来源更新：2026-11-08。单一垂直SaaS从业者；未披露客户样本量。归档日报2026-11-09，原链接见相关来源。",
+              "AceCamp｜AI原生SaaS向KA扩展：项目收入与Token续费须分开看｜原始/纪要日期：2026-11-12；首次收藏：2026-11-12T13:13:11.825+08:00；来源更新：2026-11-12T13:13:18.637+08:00。单一产业专家，案例与客户覆盖范围未披露。归档日报2026-11-13，原链接见相关来源。",
+              "AceCamp｜购物Agent仍以降低搜索负担为主，转化闭环受真实评价与实时数据制约｜原始/纪要日期：2026-11-12；首次收藏：2026-11-12T13:13:04.457+08:00；来源更新：2026-11-12T13:13:10.652+08:00。单一电商产业专家，未披露平台数据权限、样本和统计口径。归档日报2026-11-13，原链接见相关来源。",
+              "AceCamp｜多模型路由的毛利改善受能力边界约束｜原始/纪要日期：2026-11-16T00:09:16+08:00；首次收藏：2026-11-16T09:19:15+08:00；来源更新：2026-11-16T09:19:22+08:00。两篇匿名专家汇总；无合同、财务或调用日志。归档日报2026-11-17，原链接见相关来源。",
+              "AI手机的瓶颈从TOPS转向内存、带宽与生态｜原始/纪要日期：2026-11-22T07:34:20+08:00；首次收藏：2026-11-22T21:28:27+08:00；来源更新：2026-11-22T21:28:54+08:00。单一端侧AI/手机产业专家；机型、功耗、内存和应用留存样本未公开。。归档日报2026-11-23，原链接见相关来源。",
+              "AceCamp精读｜推理降本未自动转化为企业需求｜原始/纪要日期：归档未提供；首次收藏：2026-11-25；来源更新：2026-11-25。匿名AI基础设施/推理市场专家；单一样本。归档日报2026-11-26，原链接见相关来源。",
+              "AceCamp精读｜企业模型用量加速，但价格与多模型路由削弱锁定｜原始/纪要日期：2026-11-26；首次收藏：2026-11-26T16:06:17+08:00；来源更新：2026-11-26T16:06:22+08:00。匿名头部云厂商专家；样本规模与公司身份未披露。归档日报2026-11-27，原链接见相关来源。",
+              "AceCamp精读｜多模型路由正在切分高低价值推理任务｜原始/纪要日期：2026-11-26；首次收藏：2026-11-26T13:08:50+08:00；来源更新：2026-11-26T13:08:58+08:00。匿名北美SOTA模型厂商相关专家；身份与样本规模未披露。归档日报2026-11-27，原链接见相关来源。"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "monthly-research-power-20261130",
+      "category": "调研纪要",
+      "title": "电力与液冷跨纪要｜设备预集成减少现场任务，许可与验收仍在关键路径",
+      "summary": "从DSX POD、800V电源到SOFC、冷板与CDU，月内纪要的共同方向是系统配套决定可调用算力，而非只看GPU。工厂预集成能减少现场工序，却不消除高压接入、外部冷却、土建和许可。月中SOFC被视为严格排放地区的替代，月底Trainium与Rubin渠道延期又指向钎焊、检漏、HBM和机房验收；客户订单、机柜数、采购份额与量产日期均未获正式确认。BBU当前选配与未来标配预测必须区分，功率架构升级提高BOM并不自动提高供应商利润。",
+      "why": "下月沿电力合同、许可、设备、调试、验收、收入、回款验证，防止把签约GW或送样收入当已投产。",
+      "source": "AceCamp已归档自有详记｜跨文档综合，匿名渠道未获公司确认",
+      "url": "https://www.acecamptech.com/article/detail/70568785",
+      "publishedAt": "原文标注2026/11/02 16:30:27；访谈日未单列",
+      "evidence": "本次仅通过GitHub读取已有摘要和research详情；未直接访问Cubox/飞书或重读私人原文。同方向渠道可能同源，不视为独立多样本。",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "月度综合",
+        "跨纪要综合"
+      ],
+      "relatedSources": [
+        {
+          "title": "数据中心精读｜DSX POD把集成前移，不能消除外部电力与冷却工程",
+          "url": "https://www.acecamptech.com/article/detail/70568785",
+          "date": "原文标注2026/11/02 16:30:27；访谈日未单列",
+          "evidence": "已归档2026-11-03；一篇企业/专家问答"
+        },
+        {
+          "title": "服务器电源精读｜Google 10kW模块先行，NVIDIA 800V转48V仍在测试",
+          "url": "https://www.acecamptech.com/article/detail/70568784",
+          "date": "原文标注2026/11/02 16:33:17；访谈日未单列",
+          "evidence": "已归档2026-11-03；一篇匿名公司/渠道问答"
+        },
+        {
+          "title": "AceCamp｜模拟芯片：AI电源库存升高，汽车低值料转紧",
+          "url": "https://www.acecamptech.com/article/detail/70569048",
+          "date": "2026-11-09",
+          "evidence": "已归档2026-11-11；单一模拟芯片供应链专家"
+        },
+        {
+          "title": "AceCamp｜高功率AI机柜推动BBU与800V HVDC",
+          "url": "https://www.acecamptech.com/article/detail/70569066",
+          "date": "2026-11-10",
+          "evidence": "已归档2026-11-11；单一AI电源/电池行业专家"
+        },
+        {
+          "title": "AceCamp｜北美AI数据中心电力：PJM容量与SOFC并非无风险替代",
+          "url": "https://www.acecamptech.com/article/detail/70569258",
+          "date": "2026-11-16T10:22:51+08:00",
+          "evidence": "已归档2026-11-17；单一北美数据中心项目专家；项目身份与合同未披露"
+        },
+        {
+          "title": "AceCamp｜SOFC、燃气轮机与数据中心许可约束",
+          "url": "https://www.acecamptech.com/article/detail/70569317",
+          "date": "2026-11-17T10:42:29+08:00",
+          "evidence": "已归档2026-11-18；单一能源/数据中心专家Q&A；未提供项目许可文件或订单清单。"
+        },
+        {
+          "title": "AI服务器液冷：Rubin交付延后与TPU需求上修并存",
+          "url": "https://www.acecamptech.com/article/detail/70569506",
+          "date": "2026-11-22T20:03:00+08:00",
+          "evidence": "已归档2026-11-24；单一AI服务器液冷供应链专家/渠道；客户订单、机柜规格和供应商份额样本未公开。"
+        },
+        {
+          "title": "AceCamp精读｜Trainium3交付受冷板与机房验收约束",
+          "url": "https://www.acecamptech.com/article/detail/70569596",
+          "date": "2026-11-24T10:26:58+08:00",
+          "evidence": "已归档2026-11-25；单篇供应链渠道纪要；未披露受访者和订单样本。"
+        },
+        {
+          "title": "AceCamp精读｜AI数据中心从算卡采购转向电力与验收",
+          "url": "https://www.acecamptech.com/article/detail/70569603",
+          "date": "2026-11-25",
+          "evidence": "已归档2026-11-26；数据中心产业链渠道访谈；样本规模未披露"
+        },
+        {
+          "title": "AceCamp精读｜2027容量交付相对可见，2028审批与液冷成为折扣项",
+          "url": "https://www.acecamptech.com/article/detail/70569722",
+          "date": "2026-11-27",
+          "evidence": "已归档2026-11-30；匿名北美云基础设施专家；无项目清单与合同底稿"
+        }
+      ],
+      "research": {
+        "meetingDate": "各来源原始日期见documents；未单列实际访谈日者不补造",
+        "savedAt": "各来源首次收藏时间见documents，不等同纪要日期",
+        "updatedAt": "各来源更新时间见documents，不改为月报时间",
+        "sample": "10份已归档详记，匿名/渠道样本、无统一抽样，不据篇数推独立样本量",
+        "documents": [
+          {
+            "title": "数据中心精读｜DSX POD把集成前移，不能消除外部电力与冷却工程",
+            "url": "https://www.acecamptech.com/article/detail/70568785",
+            "meetingDate": "原文标注2026/11/02 16:30:27；访谈日未单列",
+            "savedAt": "2026-11-02",
+            "updatedAt": "2026-11-03T00:37:52.328Z",
+            "sample": "一篇企业/专家问答",
+            "archivedIn": "2026-11-03"
+          },
+          {
+            "title": "服务器电源精读｜Google 10kW模块先行，NVIDIA 800V转48V仍在测试",
+            "url": "https://www.acecamptech.com/article/detail/70568784",
+            "meetingDate": "原文标注2026/11/02 16:33:17；访谈日未单列",
+            "savedAt": "2026-11-02",
+            "updatedAt": "2026-11-03T00:37:52.328Z",
+            "sample": "一篇匿名公司/渠道问答",
+            "archivedIn": "2026-11-03"
+          },
+          {
+            "title": "AceCamp｜模拟芯片：AI电源库存升高，汽车低值料转紧",
+            "url": "https://www.acecamptech.com/article/detail/70569048",
+            "meetingDate": "2026-11-09",
+            "savedAt": "2026-11-10T22:48:45+08:00",
+            "updatedAt": "2026-11-10T22:48:50+08:00",
+            "sample": "单一模拟芯片供应链专家",
+            "archivedIn": "2026-11-11"
+          },
+          {
+            "title": "AceCamp｜高功率AI机柜推动BBU与800V HVDC",
+            "url": "https://www.acecamptech.com/article/detail/70569066",
+            "meetingDate": "2026-11-10",
+            "savedAt": "2026-11-10T19:50:57+08:00",
+            "updatedAt": "2026-11-10T19:51:01+08:00",
+            "sample": "单一AI电源/电池行业专家",
+            "archivedIn": "2026-11-11"
+          },
+          {
+            "title": "AceCamp｜北美AI数据中心电力：PJM容量与SOFC并非无风险替代",
+            "url": "https://www.acecamptech.com/article/detail/70569258",
+            "meetingDate": "2026-11-16T10:22:51+08:00",
+            "savedAt": "2026-11-16T13:22:54+08:00",
+            "updatedAt": "2026-11-16T13:23:02+08:00",
+            "sample": "单一北美数据中心项目专家；项目身份与合同未披露",
+            "archivedIn": "2026-11-17"
+          },
+          {
+            "title": "AceCamp｜SOFC、燃气轮机与数据中心许可约束",
+            "url": "https://www.acecamptech.com/article/detail/70569317",
+            "meetingDate": "2026-11-17T10:42:29+08:00",
+            "savedAt": "2026-11-17T22:13:07.569+08:00",
+            "updatedAt": "2026-11-17T22:13:11.761+08:00",
+            "sample": "单一能源/数据中心专家Q&A；未提供项目许可文件或订单清单。",
+            "archivedIn": "2026-11-18"
+          },
+          {
+            "title": "AI服务器液冷：Rubin交付延后与TPU需求上修并存",
+            "url": "https://www.acecamptech.com/article/detail/70569506",
+            "meetingDate": "2026-11-22T20:03:00+08:00",
+            "savedAt": "2026-11-23T09:06:00+08:00",
+            "updatedAt": "2026-11-23T16:25:00+08:00",
+            "sample": "单一AI服务器液冷供应链专家/渠道；客户订单、机柜规格和供应商份额样本未公开。",
+            "archivedIn": "2026-11-24"
+          },
+          {
+            "title": "AceCamp精读｜Trainium3交付受冷板与机房验收约束",
+            "url": "https://www.acecamptech.com/article/detail/70569596",
+            "meetingDate": "2026-11-24T10:26:58+08:00",
+            "savedAt": "2026-11-24T20:39:00+08:00",
+            "updatedAt": "2026-11-24T20:39:00+08:00",
+            "sample": "单篇供应链渠道纪要；未披露受访者和订单样本。",
+            "archivedIn": "2026-11-25"
+          },
+          {
+            "title": "AceCamp精读｜AI数据中心从算卡采购转向电力与验收",
+            "url": "https://www.acecamptech.com/article/detail/70569603",
+            "meetingDate": null,
+            "savedAt": "2026-11-25",
+            "updatedAt": "2026-11-25",
+            "sample": "数据中心产业链渠道访谈；样本规模未披露",
+            "archivedIn": "2026-11-26"
+          },
+          {
+            "title": "AceCamp精读｜2027容量交付相对可见，2028审批与液冷成为折扣项",
+            "url": "https://www.acecamptech.com/article/detail/70569722",
+            "meetingDate": "2026-11-27",
+            "savedAt": "2026-11-28T15:43:14+08:00",
+            "updatedAt": "2026-11-28T15:43:18+08:00",
+            "sample": "匿名北美云基础设施专家；无项目清单与合同底稿",
+            "archivedIn": "2026-11-30"
+          }
+        ],
+        "topics": [
+          {
+            "heading": "模块化和高压架构的边界",
+            "bullets": [
+              "11月2日POD来源估约1.4MW、可容六至七台下一代NVL72类设备，把现场约100项任务降到60项。体重、功率和占比没有项目底稿，不作通用标准；更可靠机制是电力、冷却、网络预集成能复制工序，而高压接入、土建、外部散热和当地验收仍在现场。",
+              "Google10kW ±400V转48V与NVIDIA13.3kW 800V转48V的认证、测试、量产目标不同；VPD尚评估、无订单。BBU来源对2027后标配与现有GB200/300选配作区分，不能把未来BOM全计入当期收入。效率97.8%—97.9%、供应份额和价值量均为匿名样品/渠道估计。"
+            ]
+          },
+          {
+            "heading": "供电与液冷：转移而非消除风险",
+            "bullets": [
+              "SOFC在排放许可严地区可能比燃机易部署，但依赖天然气、融资与控制系统；高温电堆衰减、燃气单点、孤岛切换及GPU冲击负载可能影响SLA。容量拍卖影响新增项目多于旧长期合同，不能拿同一电价冲击所有项目，也不能宣称自备电不受外部约束。",
+              "月底Trainium3来源把延期归于冷板钎焊/检漏、CDU和机房电力；Rubin来源还涉及HBM4、CoWoS、中板。不同文本出货量和时点不一，不能把同一延误重复累加；TPU需求上修只是渠道压力测试，不是抵消GPU延期的确定订单。"
+            ]
+          },
+          {
+            "heading": "反证、库存与下月观察",
+            "bullets": [
+              "AI电源客户库存九至十二个月与汽车低值料交期拉长可以同时存在：规格、客户和产能调配不同。高功率价值量上升不代表交付更快，复杂BOM和长期协议反而可能增加长短料错配及库存；这些是收入增速之外的利润反证。",
+              "下月逐项目记录电力已签/可用MW、空气许可、天然气管线、冷板/CDU良率、现场联调、客户验收与现金回款。若设备已发而机房未验收，供应商库存/应收和现金流可能先恶化；若标准化POD缩短工期且通过SLA，可构成延期论点反证。所有未来功率、柜数和份额均等正式文件确认。"
+            ]
+          },
+          {
+            "heading": "来源日期与样本｜均为已入库详记，非本次重读原文",
+            "bullets": [
+              "数据中心精读｜DSX POD把集成前移，不能消除外部电力与冷却工程｜原始/纪要日期：原文标注2026/11/02 16:30:27；访谈日未单列；首次收藏：2026-11-02；来源更新：2026-11-03T00:37:52.328Z。一篇企业/专家问答。归档日报2026-11-03，原链接见相关来源。",
+              "服务器电源精读｜Google 10kW模块先行，NVIDIA 800V转48V仍在测试｜原始/纪要日期：原文标注2026/11/02 16:33:17；访谈日未单列；首次收藏：2026-11-02；来源更新：2026-11-03T00:37:52.328Z。一篇匿名公司/渠道问答。归档日报2026-11-03，原链接见相关来源。",
+              "AceCamp｜模拟芯片：AI电源库存升高，汽车低值料转紧｜原始/纪要日期：2026-11-09；首次收藏：2026-11-10T22:48:45+08:00；来源更新：2026-11-10T22:48:50+08:00。单一模拟芯片供应链专家。归档日报2026-11-11，原链接见相关来源。",
+              "AceCamp｜高功率AI机柜推动BBU与800V HVDC｜原始/纪要日期：2026-11-10；首次收藏：2026-11-10T19:50:57+08:00；来源更新：2026-11-10T19:51:01+08:00。单一AI电源/电池行业专家。归档日报2026-11-11，原链接见相关来源。",
+              "AceCamp｜北美AI数据中心电力：PJM容量与SOFC并非无风险替代｜原始/纪要日期：2026-11-16T10:22:51+08:00；首次收藏：2026-11-16T13:22:54+08:00；来源更新：2026-11-16T13:23:02+08:00。单一北美数据中心项目专家；项目身份与合同未披露。归档日报2026-11-17，原链接见相关来源。",
+              "AceCamp｜SOFC、燃气轮机与数据中心许可约束｜原始/纪要日期：2026-11-17T10:42:29+08:00；首次收藏：2026-11-17T22:13:07.569+08:00；来源更新：2026-11-17T22:13:11.761+08:00。单一能源/数据中心专家Q&A；未提供项目许可文件或订单清单。。归档日报2026-11-18，原链接见相关来源。",
+              "AI服务器液冷：Rubin交付延后与TPU需求上修并存｜原始/纪要日期：2026-11-22T20:03:00+08:00；首次收藏：2026-11-23T09:06:00+08:00；来源更新：2026-11-23T16:25:00+08:00。单一AI服务器液冷供应链专家/渠道；客户订单、机柜规格和供应商份额样本未公开。。归档日报2026-11-24，原链接见相关来源。",
+              "AceCamp精读｜Trainium3交付受冷板与机房验收约束｜原始/纪要日期：2026-11-24T10:26:58+08:00；首次收藏：2026-11-24T20:39:00+08:00；来源更新：2026-11-24T20:39:00+08:00。单篇供应链渠道纪要；未披露受访者和订单样本。。归档日报2026-11-25，原链接见相关来源。",
+              "AceCamp精读｜AI数据中心从算卡采购转向电力与验收｜原始/纪要日期：归档未提供；首次收藏：2026-11-25；来源更新：2026-11-25。数据中心产业链渠道访谈；样本规模未披露。归档日报2026-11-26，原链接见相关来源。",
+              "AceCamp精读｜2027容量交付相对可见，2028审批与液冷成为折扣项｜原始/纪要日期：2026-11-27；首次收藏：2026-11-28T15:43:14+08:00；来源更新：2026-11-28T15:43:18+08:00。匿名北美云基础设施专家；无项目清单与合同底稿。归档日报2026-11-30，原链接见相关来源。"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sourceChecks": [
+    {
+      "name": "统计期与截点",
+      "status": "已核验",
+      "note": "上期月报periodEnd=2026-10-31T18:00:00+08:00，本期[2026-10-31 18:00,2026-11-30 18:00)，Asia/Shanghai左闭右开。生成已越过18:00，不覆盖截点后事件。10月31日18:00后至11月1日的已归档新增纳入；旧事件仅作背景并保留原日期。"
+    },
+    {
+      "name": "GitHub归档读取",
+      "status": "已完成",
+      "url": "https://github.com/audreyyuan-svg/audreyyuan-svg.github.io/tree/main/data",
+      "note": "通过已验证GitHub连接读取配置v18、日报/周报/月报索引、最近月报及21期日报327条、5期周报135条。条目含重复和跨期背景，不等于462个新事件；11月1日周报跨越月报起点，仅期内增量可作本期事件。未改配置或关注名单。"
+    },
+    {
+      "name": "实际覆盖与月末缺口",
+      "status": "部分覆盖／已明确",
+      "note": "最近日报11月30日08:43，最近周报11月29日18:00。日报工作日频率非周末缺报；五期周报均存在。11月30日上午至18:00未归档新闻、收藏与修订不在实质采集范围，不能声称完整覆盖该时段或无更新。月报不重新全量扫描固定来源。"
+    },
+    {
+      "name": "重点免费原文复核",
+      "status": "已完成四项",
+      "note": "本次打开NVIDIA11月23日复职公告、BIS117页IFR公开文本、Qwen11月16日正式发布及中国11月27日国常会原文。复核状态变化与重要政策，未因此声称全部归档重新核验；财报大部仍依先前已核验归档。"
+    },
+    {
+      "name": "AceCamp归档与去重",
+      "status": "已完成／仅归档",
+      "note": "日报91条带research记录含导航与跨期背景。仅选精确article/detail URL且非10月30日收藏记录，去重得83份可恢复详记；一份只有首页链接不作为精确原文样本，早期跨期纪要不冒充新增。正文六主题用57份唯一原链接，保留原日期/首次收藏/更新/匿名样本；不是本次新读83份全文，也不是全库穷尽。"
+    },
+    {
+      "name": "仅标题导航与未入库收藏",
+      "status": "覆盖有限",
+      "note": "已入库标题/链接导航不视为已读正文，不依据平台AI摘要扩写。部分日报虽记载全文读取数量，仓库未保留对应精确原链接与详记，不能恢复其正文或用数量声称已读。未入库、索引漏项和月末未采集资料保持缺口。"
+    },
+    {
+      "name": "久谦／飞书",
+      "status": "归档全文缺失／本次不直接访问",
+      "note": "五期已归档周报分别记录CLI缺失或not_configured，未取得可用久谦目录/正文。历史授权不等于这些运行成功，也不等于用户账号未授权。本次按用户要求不调用飞书/Cubox，不能声称无久谦更新或做未读纪要综合。"
+    },
+    {
+      "name": "行情与历史图表",
+      "status": "片段可用／完整月度不足",
+      "note": "最近归档完整日11月27日；30日亚洲收盘未入库、美股在北京时间18:00尚未开盘。SOX部分历史日值冲突，未拼接月收益/连续曲线；缺四组完整同日对齐历史，整个重点趋势省略。Wind用户已安装，不代表本次存在可调用入口；本次未调用。"
+    },
+    {
+      "name": "美股量价与资金",
+      "status": "已读归档／口径限制",
+      "note": "SOX必含；11月26日感恩节休市、27日13:00ET提前收盘。半日成交109.7亿股不除完整日20日均量；Lipper截至25日一周赎回不是27日日频流量。无完整月ETF/期权/融资数据，不补造流向。"
+    },
+    {
+      "name": "中国、日本、韩国、台湾资金面",
+      "status": "已读归档／不推全月净额",
+      "note": "A股/港股、日本、韩国、台湾均有日期明确片段；不把价格当净流入，不编A股北向日频或用供应商主力代替全市场。日本只用有统计期周频，韩台部分转引及源冲突保留；没有跨市场统一全月净额。"
+    },
+    {
+      "name": "last30days",
+      "status": "本次未执行",
+      "note": "月报限定已归档资料，不调用日报补采流程。既有日报的成功/限流状态仅是历史证据，不移植成本次已运行。"
+    },
+    {
+      "name": "发布范围与隐私",
+      "status": "已校验",
+      "note": "仅写data/monthly/2026-11-30.json及data/monthly/index.json；不修改日报/周报索引、历史、配置、前端或权限。不复制原文全文、附件、私人批注、个人身份、目录标识、连接凭据或内部任务ID。"
+    },
+    {
+      "name": "DeepSeek · 独立跟踪｜月报归档层",
+      "status": "已读期内归档／非本次全量直采",
+      "url": "https://huggingface.co/deepseek-ai",
+      "note": "保留关注：DeepSeek 官方、Hugging Face 模型卡、GitHub 发布与技术文档。本次依据期内日报/周报条目及sourceChecks综合，未逐一重读所有原帖/节目/SEC；原访问限制不消失，未覆盖部分不填“无更新”。"
+    },
+    {
+      "name": "OpenAI｜月报归档层",
+      "status": "已读期内归档／非本次全量直采",
+      "url": "https://openai.com/news/",
+      "note": "保留关注：OpenAI 官方、OpenAI Developers、Sam Altman、Greg Brockman、Jakub Pachocki、Mark Chen、Tibo / @thsottiaux、Dean W. Ball、@marcus_J_W。本次依据期内日报/周报条目及sourceChecks综合，未逐一重读所有原帖/节目/SEC；原访问限制不消失，未覆盖部分不填“无更新”。"
+    },
+    {
+      "name": "Anthropic｜月报归档层",
+      "status": "已读期内归档／非本次全量直采",
+      "url": "https://www.anthropic.com/news",
+      "note": "保留关注：Anthropic 官方、Dario Amodei、Jack Clark、Amanda Askell、Boris Cherny、Cat Wu。本次依据期内日报/周报条目及sourceChecks综合，未逐一重读所有原帖/节目/SEC；原访问限制不消失，未覆盖部分不填“无更新”。"
+    },
+    {
+      "name": "Meta · NVIDIA · 其他模型公司｜月报归档层",
+      "status": "已读期内归档／非本次全量直采",
+      "url": "https://about.fb.com/news/",
+      "note": "保留关注：Meta 官方、Mark Zuckerberg、Alexandr Wang、Jensen Huang / 黄仁勋、Google DeepMind、Demis Hassabis、Jeff Dean、Qwen、Kimi。本次依据期内日报/周报条目及sourceChecks综合，未逐一重读所有原帖/节目/SEC；原访问限制不消失，未覆盖部分不填“无更新”。"
+    },
+    {
+      "name": "投资人原文｜月报归档层",
+      "status": "已读期内归档／非本次全量直采",
+      "url": "https://www.altimeter.com/",
+      "note": "保留关注：Gavin Baker / Atreides、Brad Gerstner / Altimeter、Freda Duan / Altimeter、FUNDA / FundaAI、Sarah Guo / Conviction、Elad Gil。本次依据期内日报/周报条目及sourceChecks综合，未逐一重读所有原帖/节目/SEC；原访问限制不消失，未覆盖部分不填“无更新”。"
+    },
+    {
+      "name": "研究、测评与开发者｜月报归档层",
+      "status": "已读期内归档／非本次全量直采",
+      "url": "https://artificialanalysis.ai/",
+      "note": "保留关注：Artificial Analysis、Epoch AI、METR、Simon Willison、Andrej Karpathy、Lilian Weng / Lil’Log。本次依据期内日报/周报条目及sourceChecks综合，未逐一重读所有原帖/节目/SEC；原访问限制不消失，未覆盖部分不填“无更新”。"
+    },
+    {
+      "name": "产业链与商业新闻｜月报归档层",
+      "status": "已读期内归档／非本次全量直采",
+      "url": "https://www.reuters.com/technology/",
+      "note": "保留关注：Reuters、Financial Times、ZDNet Korea、SemiAnalysis、公司公告与投资者关系、The Information。本次依据期内日报/周报条目及sourceChecks综合，未逐一重读所有原帖/节目/SEC；原访问限制不消失，未覆盖部分不填“无更新”。"
+    },
+    {
+      "name": "播客精华｜月报归档层",
+      "status": "已读期内归档／非本次全量直采",
+      "url": "https://www.xiaoyuzhoufm.com/podcast/670f3da40d2f24f28978736f",
+      "note": "保留关注：All-In Podcast、BG2、No Priors、Dwarkesh Podcast、Lex Fridman Podcast、Latent Space、The Cognitive Revolution、Big Technology Podcast、AI Engineer Podcast、SemiAnalysis / Chipstrat、Thrive / 重要CEO访谈。本次依据期内日报/周报条目及sourceChecks综合，未逐一重读所有原帖/节目/SEC；原访问限制不消失，未覆盖部分不填“无更新”。"
+    },
+    {
+      "name": "中国模型 · 固定跟踪｜月报归档层",
+      "status": "已读期内归档／非本次全量直采",
+      "url": "https://www.minimax.io/blog",
+      "note": "保留关注：DeepSeek、MiniMax、Qwen、Kimi、GLM / Z.ai、StepFun、MiMo。本次依据期内日报/周报条目及sourceChecks综合，未逐一重读所有原帖/节目/SEC；原访问限制不消失，未覆盖部分不填“无更新”。"
+    },
+    {
+      "name": "Elon Musk · SpaceX｜月报归档层",
+      "status": "已读期内归档／非本次全量直采",
+      "url": "https://www.spacex.com/",
+      "note": "保留关注：Elon Musk 本人、SpaceX 官方。本次依据期内日报/周报条目及sourceChecks综合，未逐一重读所有原帖/节目/SEC；原访问限制不消失，未覆盖部分不填“无更新”。"
+    },
+    {
+      "name": "市场行情｜月报归档层",
+      "status": "已读期内归档／非本次全量直采",
+      "url": "https://www.reuters.com/markets/",
+      "note": "保留关注：美债与原油、美国选举与财政货币政策、中国央行及金融监管、美股（必含SOX）、A股与港股、日本、韩国、台湾。本次依据期内日报/周报条目及sourceChecks综合，未逐一重读所有原帖/节目/SEC；原访问限制不消失，未覆盖部分不填“无更新”。"
+    },
+    {
+      "name": "科技公司CEO访谈 · 跨平台｜月报归档层",
+      "status": "已读期内归档／非本次全量直采",
+      "url": "https://www.bigtechnology.com/",
+      "note": "保留关注：Sundar Pichai / Google / Alphabet、Andy Jassy / Amazon / AWS。本次依据期内日报/周报条目及sourceChecks综合，未逐一重读所有原帖/节目/SEC；原访问限制不消失，未覆盖部分不填“无更新”。"
+    },
+    {
+      "name": "Ara Kharazian · Ramp Economics Lab｜月报归档层",
+      "status": "已读期内归档／非本次全量直采",
+      "url": "https://ramp.com/authors/ara-kharazian",
+      "note": "保留关注：Ara Kharazian。本次依据期内日报/周报条目及sourceChecks综合，未逐一重读所有原帖/节目/SEC；原访问限制不消失，未覆盖部分不填“无更新”。"
+    },
+    {
+      "name": "Ramp AI Index · 官方发布与社媒｜月报归档层",
+      "status": "已读期内归档／非本次全量直采",
+      "url": "https://ramp.com/data/ai-index",
+      "note": "保留关注：Ramp Economics Lab、Ramp AI Index、Ramp 官方。本次依据期内日报/周报条目及sourceChecks综合，未逐一重读所有原帖/节目/SEC；原访问限制不消失，未覆盖部分不填“无更新”。"
+    },
+    {
+      "name": "Coatue｜月报归档层",
+      "status": "已读期内归档／非本次全量直采",
+      "url": "https://www.coatue.com/c/takes",
+      "note": "保留关注：Coatue、Philippe Laffont、Thomas Laffont、Coatue投资团队。本次依据期内日报/周报条目及sourceChecks综合，未逐一重读所有原帖/节目/SEC；原访问限制不消失，未覆盖部分不填“无更新”。"
+    },
+    {
+      "name": "Apollo｜月报归档层",
+      "status": "已读期内归档／非本次全量直采",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark",
+      "note": "保留关注：Torsten Slok、Marc Rowan、Apollo投资团队。本次依据期内日报/周报条目及sourceChecks综合，未逐一重读所有原帖/节目/SEC；原访问限制不消失，未覆盖部分不填“无更新”。"
+    },
+    {
+      "name": "美股主要科技公司与财报｜月报归档层",
+      "status": "已读期内归档／非本次全量直采",
+      "url": "https://www.sec.gov/edgar/search/",
+      "note": "保留关注：Apple、Microsoft、Alphabet / Google、Amazon / AWS、Meta、NVIDIA、Tesla、IBM、Oracle、Netflix、Texas Instruments / TI、Lam Research、AMD、Intel、Broadcom、Micron、Supermicro、Corning / 康宁、Celestica / 天弘科技、Arista Networks、Coherent、Lumentum、Fabrinet、Ciena、Amphenol、Vertiv、Jabil、Flex、Dell、HPE、Cisco、其他重要AI数据中心光通信/服务器ODM/EMS/网络与电力基础设施公司。本次依据期内日报/周报条目及sourceChecks综合，未逐一重读所有原帖/节目/SEC；原访问限制不消失，未覆盖部分不填“无更新”。"
+    },
+    {
+      "name": "美伊、俄乌、中美与美国选举｜月报归档层",
+      "status": "已读期内归档／非本次全量直采",
+      "url": "https://www.reuters.com/world/",
+      "note": "保留关注：美伊战争与谈判、俄乌战争与谈判、中美重要政治事件、美国大选/中期选举。本次依据期内日报/周报条目及sourceChecks综合，未逐一重读所有原帖/节目/SEC；原访问限制不消失，未覆盖部分不填“无更新”。"
+    },
+    {
+      "name": "TrendForce · Citrini Research｜月报归档层",
+      "status": "已读期内归档／非本次全量直采",
+      "url": "https://insights.trendforce.com/",
+      "note": "保留关注：TrendForce、Citrini Research。本次依据期内日报/周报条目及sourceChecks综合，未逐一重读所有原帖/节目/SEC；原访问限制不消失，未覆盖部分不填“无更新”。"
+    },
+    {
+      "name": "中国模型逐家边界",
+      "status": "已按归档范围核对／局部缺口",
+      "note": "DeepSeek计费/工具与模板不当新基模；MiniMax H3图像有部署体验但独立质量盲测不足；Qwen正式规格纠正渠道；Kimi开放权重有AA与部署限制；GLM-5.4独立/API/权重缺口；StepFun论文非旗舰；MiMo未核实渠道型号不采用。"
+    },
+    {
+      "name": "Tibo @thsottiaux",
+      "status": "已按归档范围核对／局部缺口",
+      "note": "单列复核已归档额度与产品记录，X访问限制保留；不混Tibor Blaho，不把12月共享额度写11月已全面生效，Plus/Pro/Business与Instant例外明确。"
+    },
+    {
+      "name": "Coatue",
+      "status": "已按归档范围核对／局部缺口",
+      "note": "本期归档未提供足够11月新增原文；最近可读10月15日仅背景，不能标全月无更新，不扩写未读视频/私密材料。"
+    },
+    {
+      "name": "Gavin／Brad／Sarah／Elad",
+      "status": "已按归档范围核对／局部缺口",
+      "note": "Gavin Monetary Matters归档文字稿非原视频，Boston论坛原始全文未获；Brad IPO订单是有利益关系买方观点；Elad原始节目日期保留；Sarah近月新全文覆盖不足，不凭短剪或标题填观点。"
+    },
+    {
+      "name": "Pichai／Jassy",
+      "status": "已按归档范围核对／局部缺口",
+      "note": "Jassy11月17日CNBC本人采访与10月Ben Horowitz私聊转述分开；Pichai10月访谈只作背景，本月新长访谈归档不足，不称无更新。"
+    },
+    {
+      "name": "The Information",
+      "status": "已按归档范围核对／局部缺口",
+      "note": "仅既有公开标题/导语、未读订阅正文不扩写；独家线索不足以单独确定事实。"
+    },
+    {
+      "name": "FUNDA／TrendForce／Citrini",
+      "status": "已按归档范围核对／局部缺口",
+      "note": "免费公开部分、预测/渠道和公司披露分开；预览非正式财报，付费区未读。TrendForce token/算力倍数缺完整样本不当独立实测。"
+    },
+    {
+      "name": "Musk本人／SpaceX官方",
+      "status": "已按归档范围核对／局部缺口",
+      "note": "两独立来源，原帖限制延续；公司股份计划和电厂申请不当季度已实现结果。无足够本月正式季度业绩不以渠道补造。"
+    },
+    {
+      "name": "Ara／Ramp",
+      "status": "已按归档范围核对／局部缺口",
+      "note": "采用率、美元支出、token份额分母保留，样本不外推全美国企业或全市场收入。月报引用支付样本和先前自有数据，不冒充独立模型测评。"
+    },
+    {
+      "name": "美国科技财报覆盖",
+      "status": "已按归档范围核对／局部缺口",
+      "note": "月内正式卡覆盖NVIDIA、AMD、Arista、Dell、CoreWeave、Workday、ADI；跨公司综合加入APP/Unity/Cloudflare/DDOG/Lumentum/HP/Alibaba。Apple、Cisco、PANW、Keysight、Intuit、Autodesk、Coherent及其他已归档财报保持原历史。本次未逐家全量重扫IR/SEC，不把未选正文视为未发布。Microsoft/Alphabet/Amazon、TI/Lam/IBM与SNDK/AXT前月财报只作背景，日期不移入11月。"
+    },
+    {
+      "name": "财报预期与股价",
+      "status": "已按归档范围核对／局部缺口",
+      "note": "实际/指引、GAAP/调整后分开；缺可靠一致预期即不判断beat。盘前用当日常规，盘后保留归档ET快照与分钟缺口；Dell/Workday次日常规不冒充当晚盘后，CoreWeave/NVIDIA等缺口不填造。"
+    },
+    {
+      "name": "战争、政治与政策",
+      "status": "已按归档范围核对／局部缺口",
+      "note": "BIS已生效、USTR301认定已公布而行动仍拟议；深圳声明、俄乌/美伊接触、台湾选后表态不等同解除管制、停火或军事行动。归档未有完整认证美国选举结果，不用民调/预测补齐；中国非银工具、注资国债、稳市表态区分实施与实际流量。"
+    }
+  ],
+  "updatedAt": "2026-11-30T18:07:38.000+08:00"
+}
