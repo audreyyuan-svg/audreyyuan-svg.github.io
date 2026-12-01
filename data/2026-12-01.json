@@ -1,0 +1,1137 @@
+{
+  "date": "2026-12-01",
+  "title": "AI Tracker日报｜2026-12-01",
+  "intro": "今日增量集中在四条线：OpenAI把ChatGPT与Codex套餐额度转向统一token池；Anthropic一边主动放慢下一轮前沿训练，一边展示AI辅助固件审计；MiniMax安全事件作为7日漏项补录，暴露多跳API与ZDR边界；市场上SOX领涨、亚洲科技同步反弹，但量能与资金持续性仍待确认。调研纪要精读国产算力、Rubin服务器、1.6T交换机与Gemini/RSI渠道观点，全部保留匿名来源和验证缺口。",
+  "coverage": "优先覆盖2026-11-30 08:43至2026-12-01 08:45（Asia/Shanghai），并补查前7天漏项；市场采用2026-11-30各地最近完整交易日。AceCamp只读检查2026-11-30北京时间自然日收藏，普通31篇、归档0篇。截点后的AWS re:Invent主题演讲与12月1日美股盘后财报不在本期覆盖。",
+  "takeaways": [
+    "OpenAI确认Plus、Pro、Business的ChatGPT/Codex将从12月起共享按token计量的额度，但没有统一切换日；Instant聊天与部分Chat模型额度存在例外。",
+    "Anthropic自报把下一次预训练至少从11月延至1月，并提出14天研发缓冲；这是公司承诺，不是独立审计或行业法规。",
+    "MiniMax承认转发API请求中的URL曾被安全机制自动访问，已停用并删除记录；研究者与托管商仍留下未解释的第三方访问和代码克隆风险。",
+    "11月30日SOX涨3.73%并显著跑赢，道指仅涨0.10%；亚洲科技同步反弹，但美国20日量能/ETF流、台湾调仓效应和后续外资延续仍是关键验证。",
+    "匿名供应链纪要共同指向：AI硬件订单强不等于收入同步，M9 PCB、内存/SSD、1.6T芯片、液冷与CSP适配均可能推迟兑现。"
+  ],
+  "sectionOverviews": {
+    "technology": {
+      "summary": "科技增量由商业化规则、安全治理和系统级基础设施主导。OpenAI把代理产品额度统一为token池，Anthropic把安全承诺放进训练日程；MiniMax补录显示API路由的数据边界需要逐跳审计。Google与CrowdStrike的官方发布则把竞争从单模型延伸到TPU调度、KV cache与AI Agent运行时安全。中国模型近24小时没有新旗舰或小版本，GLM-5.4等仍缺72小时独立实测，未为凑数制造条目。",
+      "points": [
+        "变化：套餐计量、训练节奏与API数据治理成为产品竞争的一部分",
+        "分歧：厂商自测/承诺与独立复现仍有明显证据落差",
+        "观察：共享额度实际切换、Anthropic下一次训练、MiniMax ZDR整改、Google TPU真实成本"
+      ]
+    },
+    "markets": {
+      "summary": "11月30日科技风险偏好明显修复：SOX涨3.73%、纳指涨1.45%，亚洲中日韩台亦普涨；但美国市场宽度仍弱于指数，且缺20日量能与ETF申赎确认。美债短端上行、长端小降，油价处于Brent换月窗口；中国两融保证金新规生效提供理论杠杆空间，但实际使用尚无数据。战争与政治线索仍以匿名消息和谈判为主，未出现可确认的停火或新增制裁落地。",
+      "points": [
+        "变化：半导体与亚洲科技同步反弹，韩国外资现货转为大额净买",
+        "分歧：价格弹性强，但宽度、量能和台湾调仓提示技术性成分",
+        "观察：SOX量能/ETF流、韩国与台湾外资延续、融资余额实际变化、Brent换月后风险溢价"
+      ]
+    },
+    "research": {
+      "summary": "11月30日AceCamp定向检索得到31篇、归档0篇，全文精读4篇。跨纪要的共同主线是“需求强、兑现受系统瓶颈约束”：Rubin受M9 PCB及存储物料限制，1.6T受芯片与液冷约束，国产算力仍需通过CSP真实业务TCO与适配。Gemini/RSI纪要提出激进训练和token用量判断，但没有Google文档或复现实验，证据强度最低。其余27篇只保留题名与链接。",
+      "points": [
+        "变化：渠道关注从GPU数量转向PCB、内存、交换机、液冷和软件适配",
+        "分歧：订单/出货乐观估算与融资、良率、生态稳定性形成反证",
+        "观察：Rubin机柜发货、1.6T交付率、CSP送测转订单、Gemini公开训练证据"
+      ]
+    }
+  },
+  "items": [
+    {
+      "id": "openai-shared-chatgpt-codex-usage-20261201",
+      "category": "核心团队",
+      "title": "OpenAI将ChatGPT与Codex套餐额度合并，12月起逐步切换",
+      "summary": "OpenAI帮助中心12月1日更新称，Plus、Pro与Business的ChatGPT和Codex将共用按token计量的额度；Instant聊天不计入，共享剩余额度与重置时间将在Settings→Usage显示。另一份官方说明明确：Work/Codex可同时受5小时和周窗口约束，模型、推理档位、Fast模式和多步骤任务影响消耗；API仍单独计费。文件写的是“Starting in December”，未给统一切换日，不能表述为所有账户已经全面生效。",
+      "why": "这把代理式产品的商业化从“消息次数”进一步转向统一算力预算；对重度Codex/Work用户，模型选择和推理档位开始直接影响同一套餐池的可用时长。",
+      "source": "OpenAI Help Center",
+      "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits",
+      "publishedAt": "2026-12-01",
+      "evidence": "官方帮助文档；当前规则与未来切换分开。未使用Tibo受限原帖或搜索摘要补全细节。",
+      "tags": [
+        "OpenAI",
+        "Codex",
+        "ChatGPT Work",
+        "套餐额度",
+        "商业化"
+      ],
+      "relatedSources": [
+        {
+          "date": "2026-12-01",
+          "title": "Managing usage with GPT-6 Astra in Work and Codex",
+          "url": "https://help.openai.com/en/articles/20001516-managing-usage-with-gpt-6-astra-in-work-and-codex",
+          "evidence": "官方说明给出估算区间、共享额度、5小时/周窗口及产品例外；非API价格。"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-pace-frontier-voluntary-slowdown-20261130",
+      "category": "核心团队",
+      "title": "Anthropic主动放慢前沿研发：下一次预训练至少延后六周",
+      "summary": "Dario Amodei在《We Must Pace the Frontier, Part 2》中提出前沿AI立法框架，并披露Anthropic的自愿措施：每次前沿模型后先留14天再把模型用于下一代能力研发；原定11月启动的下一次预训练至少延至1月，以加强模型权重安全与对齐；逾100名技术员工从能力研发转向安全、对齐、监控与防御。14天和六周均是公司自报的早期措施，不等于行业监管，也不代表停止其他较小规模研发。",
+      "why": "若安全节奏真正进入训练排期，模型发布速度、算力利用率和竞争格局都会受影响；但可验证性仍依赖嵌入式评估者、审计与后续训练时间线。",
+      "source": "Dario Amodei原文",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "publishedAt": "2026-11-30",
+      "evidence": "公司创始人政策主张及自述；不是独立审计。Reuters只作为交叉核验，不把公司承诺当已执行的法规。",
+      "tags": [
+        "Anthropic",
+        "Dario Amodei",
+        "AI安全",
+        "模型训练",
+        "核心团队"
+      ],
+      "relatedSources": [
+        {
+          "date": "2026-11-30",
+          "title": "Reuters：Anthropic放慢前沿AI研发",
+          "url": "https://www.reuters.com/technology/artificial-intelligence/anthropic-slow-ai-development-safety-concerns-2026-11-30/",
+          "evidence": "媒体交叉核验公司披露；不替代原文。"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-edk2-cve-202697631-20261130",
+      "category": "核心团队",
+      "title": "Anthropic用未发布模型发现EDK II的18年固件漏洞",
+      "summary": "Anthropic Frontier Red Team称，内部未发布研究模型在EDK II网络启动驱动中发现CVE-2026-97631，并在受控实验室复现代码执行、生成补丁；维护者10月15日合并修订版。漏洞发生在操作系统和Secure Boot之前，CVSS 4.0为9.5，但利用要求攻击者在PXE启动窗口能向目标发送特制ICMP错误；只从本地盘启动的设备不受该路径影响。Google团队同期独立发现，表明“AI发现”并非唯一来源。",
+      "why": "它同时说明AI辅助代码审计已能找到传统审计长期遗漏的冷路径，也提醒服务器运营商：固件补丁落地可能慢于漏洞再发现速度。",
+      "source": "Anthropic Research",
+      "url": "https://www.anthropic.com/research/server-firmware-vulnerability",
+      "publishedAt": "2026-11-30",
+      "evidence": "官方技术披露、CVE与开源维护者合并记录；没有把模型能力外推到任意代码库。",
+      "tags": [
+        "Anthropic",
+        "网络安全",
+        "EDK II",
+        "CVE",
+        "服务器"
+      ]
+    },
+    {
+      "id": "minimax-url-access-security-catchup-20261126",
+      "category": "中国模型",
+      "title": "MiniMax转发API请求曾自动访问提示词URL，官方称已停用机制",
+      "summary": "补录11月24—26日披露。MiniMax承认其安全监控从经OpenRouter、Novita、Streamlake和Atlas Cloud转发的请求中提取URL，并在后续自动分析中访问，其中包括标记为ZDR/不收集的数据；公司称未保留完整对话、未发现第三方披露，已停用该路径并删除URL。Dragos基于约200万条带金丝雀链接/凭据的测试，认为MiniMax相关请求出现延迟访问和代码仓库克隆尝试；Reuters指出后者及飞书事件未获MiniMax公开说明。Atlas Cloud停止转发并建议M3、M2.7、M3.1 Flash用户把提交过的秘密视为可能暴露。",
+      "why": "这是中国模型API开放方式的关键风险：ZDR标签只约束第一跳，路由商、托管商与模型方的数据链条必须逐层验证。企业不应在提示词中放凭据或私有仓库链接。",
+      "source": "MiniMax官方说明",
+      "url": "https://www.minimax.io/blog/update-on-url-access-in-forwarded-api-requests-20261124",
+      "publishedAt": "2026-11-24",
+      "evidence": "官方承认URL提取和自动访问；Dragos与Reuters提供相反证据/未解释部分。没有把“URL被访问”扩大为已证实的完整对话外泄。",
+      "tags": [
+        "MiniMax",
+        "中国模型",
+        "数据安全",
+        "ZDR",
+        "API"
+      ],
+      "relatedSources": [
+        {
+          "date": "2026-11-19",
+          "title": "Dragos：AI Supply Chain Security",
+          "url": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens",
+          "evidence": "研究者方法、样本约200万请求及延迟访问证据；原文最初未点名MiniMax。"
+        },
+        {
+          "date": "2026-11-26",
+          "title": "Reuters：研究者确认涉事中国AI公司为MiniMax",
+          "url": "https://www.reuters.com/world/data-chinese-ai-firm-minimax-accessed-by-unidentified-parties-researcher-says-2026-11-26/",
+          "evidence": "交叉核验双方说法及Atlas Cloud处置；研究者未能确认访问者身份。"
+        }
+      ]
+    },
+    {
+      "id": "google-cloud-ai-infrastructure-november-20261130",
+      "category": "产业链新闻",
+      "title": "Google Cloud汇总11月AI基础设施更新：TPU 8tx、8i Max与TPU Sync",
+      "summary": "Google Cloud 11月30日月度回顾称，TPU 8tx把TPU 8t与第五代AMD EPYC及Boardfly网络结合，面向机密推理和微调；TPU 8i Max为双die封装，单机架提供384GB HBM与17.2TB/s带宽。开源C++库TPU Sync统一HBM、主机DRAM、共享存储和网络，用于KV cache分层与模型权重传输，官方测试称KV传输延迟和首token时间下降逾90%；Cloud Pathways已在GKE GA。该文是月度汇总，指标均为厂商自测。",
+      "why": "Google正把TPU差异化从芯片扩展至机密计算、KV cache和多集群调度，竞争焦点转向系统级推理成本与可用性。",
+      "source": "Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month",
+      "publishedAt": "2026-11-30",
+      "evidence": "官方产品回顾；未取得统一第三方基准、价格和真实生产负载复现，不把>90%外推到所有工作负载。",
+      "tags": [
+        "Google Cloud",
+        "TPU",
+        "AI基础设施",
+        "云",
+        "产业链新闻"
+      ]
+    },
+    {
+      "id": "crowdstrike-cloud-security-arr-reinvent-20261130",
+      "category": "产业链新闻",
+      "title": "CrowdStrike云安全ARR突破10亿美元，并扩展AI Agent运行时防护",
+      "summary": "CrowdStrike在AWS re:Invent前披露，Falcon Cloud Security FY2027 Q3期末ARR超过10亿美元；同时公布Cloud Risk Agent、软件供应链检测、AI Application Protection、跨云CDR、零常驻权限及Falcon Guardian for Cloud等能力。公告的ARR为公司口径，未给客户数、定价或完整同比；前瞻声明明确部分功能仍在开发、可能变化，客户不应据未发布功能做采购决定。",
+      "why": "云安全收入跨过10亿美元说明AI工作负载的运行时保护正在形成可量化预算，但产品兑现仍需看GA时间、定价与独立检测覆盖。",
+      "source": "CrowdStrike官方公告",
+      "url": "https://www.crowdstrike.com/en-us/press-releases/crowdstrike-cloud-security-surpasses-1-billion-ending-arr/",
+      "publishedAt": "2026-11-30",
+      "evidence": "公司披露；ARR与产品能力未获独立审计。12月1日财报尚未发布，不提前写成财报结果。",
+      "tags": [
+        "CrowdStrike",
+        "云安全",
+        "AI Agent",
+        "AWS re:Invent",
+        "产业链新闻"
+      ]
+    },
+    {
+      "id": "apollo-unicorn-valuation-higher-for-longer-20261130",
+      "category": "投资人观点",
+      "title": "Apollo：高利率正在把独角兽退出估值压回最后一轮融资以下",
+      "summary": "Apollo Daily Spark引用PitchBook称，2026年Q3退出的15家独角兽中有10家成交估值低于最后一轮私募估值；其解释是高利率降低远期收益现值、提高买方融资成本，叠加增长放缓、IPO窗口偏弱和VC返还资本压力。样本只有15家，且“退出价低于上一轮”不等于全部未上市科技公司估值同比下跌。",
+      "why": "对TMT融资链的含义是：即便公开科技股反弹，私募退出折价仍会抬高后续融资门槛并压缩并购估值。",
+      "source": "Apollo Daily Spark",
+      "url": "https://www.apollo.com/institutional/insights-news/insights/daily-spark",
+      "publishedAt": "2026-11-30",
+      "evidence": "Apollo/PitchBook样本与机构解读，属于投资观点和数据图表，不是公司披露。",
+      "tags": [
+        "Apollo",
+        "投资人观点",
+        "独角兽",
+        "融资成本",
+        "TMT"
+      ]
+    },
+    {
+      "id": "funda-horizon-insurance-ai-economics-20261130",
+      "category": "投资人观点",
+      "title": "FUNDA推出Horizon，首篇估算保险理赔AI收入池",
+      "summary": "FUNDA公开段落称，美国财险理赔处理年成本约860亿美元，AI或创造265亿美元年度价值，模型实验室可能取得26亿—132亿美元年收入；产品最早2027年末出现、收入自2028年放量。该估算来自FUNDA工程团队的投资研究，完整方法、样本和分成假设未在免费段落披露，不能当作市场规模已实现。",
+      "why": "它提供了从“节省成本”到“模型厂商可获得收入”的商业化框架，但区间很宽，需用保险公司采购、理赔自动化渗透率和实际收费验证。",
+      "source": "FUNDA AI Substack公开段落",
+      "url": "https://fundaai.substack.com/p/weeklyintroducing-horizon-jensens",
+      "publishedAt": "2026-11-30",
+      "evidence": "仅使用免费可读标题与公开段落；付费墙后内容未读、未扩写。投资人观点不当独立测评或公司披露。",
+      "tags": [
+        "FUNDA AI",
+        "投资人观点",
+        "保险科技",
+        "AI商业化",
+        "Horizon"
+      ]
+    },
+    {
+      "id": "global-macro-rates-dollar-oil-20261130",
+      "category": "宏观点评",
+      "title": "海外宏观短评｜短端上行、长端小降，油价处于换月窗口",
+      "summary": "11月30日美国财政部日终：2Y 4.74%，较前日+5bp；10Y 4.93%，-1bp，曲线继续陡峭。美元指数约104.43、日涨约0.41%。油市临近Brent换月：到期1月合约95.66美元/桶、+0.23%，更活跃2月约90.44美元、下跌约0.40美元；WTI 1月82.40美元、-0.82%。合约价差不作为日涨跌比较。",
+      "why": "短端更高而长端未同步上行，TMT折现率压力集中在近端融资与再定价；油价的中东风险溢价仍会影响数据中心电力与风险偏好。",
+      "source": "美国财政部与公开市场报价",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+      "publishedAt": "2026-11-30",
+      "evidence": "收益率使用同一财政部日终；油价明确合约与换月，不混写1月和2月Brent。",
+      "tags": [
+        "宏观点评",
+        "美债",
+        "美元",
+        "原油",
+        "利率"
+      ]
+    },
+    {
+      "id": "china-margin-rule-effective-20261130",
+      "category": "宏观点评",
+      "title": "中国政策短评｜两融最低保证金比例降至80%正式生效",
+      "summary": "沪深北交易所自11月30日起将融资买入最低保证金比例由100%降至80%。市场估算的约4000亿元是基于存量规模的理论融资容量，不是已投放资金，也不等于北向或全市场净流入；实际效果取决于投资者使用、券商授信和风险控制。政策是资本市场杠杆参数调整，不应写成无条件放水。",
+      "why": "该措施降低部分投资者的融资占用，对风险偏好有边际支撑；TMT传导取决于成长板块融资买入是否持续，而非首日指数上涨本身。",
+      "source": "新华社/交易所规则",
+      "url": "https://english.news.cn/20261127/46ba2dd88f5f4c448595f8ee8e841197/c.html",
+      "publishedAt": "2026-11-30",
+      "evidence": "区分宣布、11月30日生效、理论容量与实际使用；未编造已停止披露的北向日频净流入。",
+      "tags": [
+        "宏观点评",
+        "中国政策",
+        "融资融券",
+        "资金面"
+      ]
+    },
+    {
+      "id": "war-politics-brief-20261130",
+      "category": "宏观点评",
+      "title": "战争与政治｜伊朗风险溢价仍在，乌克兰安全保证谈判不等于停火",
+      "summary": "美伊方向：AP援引匿名地区官员称，在美国反对下以方暂缓对伊朗打击，尚无当事方正式确认；油价仍计入较高风险溢价。俄乌方向：Reuters称乌方与北约欧洲盟军最高司令讨论具体安全保证方案，乌方称会谈“有成效”，但没有停火协议。中美方向：美国多部门发布在华经营风险提示，属于政策警示，不等于新关税或出口管制已经落地。",
+      "why": "对TMT的主要传导是能源成本、供应链保险与风险溢价；匿名消息、谈判进展和已生效政策必须分开。",
+      "source": "AP、Reuters与美国政府公开材料",
+      "url": "https://apnews.com/",
+      "publishedAt": "2026-11-30",
+      "evidence": "匿名来源仅按匿名来源表述；会谈不写成停火，风险提示不写成已实施制裁。",
+      "tags": [
+        "宏观点评",
+        "战争与政治",
+        "美伊",
+        "俄乌",
+        "中美"
+      ]
+    },
+    {
+      "id": "us-market-flows-20261130",
+      "category": "市场资金面",
+      "title": "美国市场资金面｜SOX领涨，但仍缺20日量能和ETF申赎确认",
+      "summary": "11月30日完整交易日：标普500收7344.73、+0.65%；纳指24479.21、+1.45%；道指50823.73、+0.10%；SOX 9529.65、+3.73%。半导体显著跑赢，GOOGL、MU、SNDK与CRWD均涨逾5%。公开宽度供应商显示仅约33%的美股站上50日均线、52周新高83家低于新低112家；但未取得统一20日均量、ETF申赎和期权净头寸，不能把反弹直接认定为增量资金入场。",
+      "why": "科技与半导体的弹性很强，但跨市场宽度仍弱；若SOX后续不能伴随量能、ETF流入和更广上涨家数，可能仍是超跌修复。",
+      "source": "公开指数日终与市场宽度数据",
+      "url": "https://indexes.nasdaqomx.com/Index/History/SOX",
+      "publishedAt": "2026-11-30",
+      "evidence": "价格为11月30日常规收盘；成交量与资金流缺口显式保留，成交不等于净流入。",
+      "tags": [
+        "市场资金面",
+        "美股",
+        "SOX",
+        "半导体",
+        "资金面"
+      ]
+    },
+    {
+      "id": "asia-market-flows-20261130",
+      "category": "市场资金面",
+      "title": "亚洲市场资金面｜中日韩台普涨，韩国与台湾资金口径最清晰",
+      "summary": "11月30日完整交易日：A股上证+1.89%、创业板+4.02%、沪深300+1.26%，沪深成交约2.32万亿元；港股恒指+0.92%、恒科+0.93%，成交约3198.7亿港元。日本日经+2.32%、TOPIX+1.66%，未伪造日频外资数据。韩国KOSPI+6.21%，外资现货净买约2.87万亿韩元。台湾加权+4.61%，外资现货净买约348亿新台币，但指数调仓尾盘成交约占全天27.27%，放大收盘读数。",
+      "why": "区域科技风险偏好同步修复，但台湾指数调仓和韩国sidecar提示价格含技术性成分；需观察下一交易日外资现货与成交是否延续。",
+      "source": "交易所及公开收盘数据",
+      "url": "https://www.hkex.com.hk/Market-Data/Securities-Prices/Equities?sc_lang=en",
+      "publishedAt": "2026-11-30",
+      "evidence": "逐市场使用当地最近完整交易日；日本只保留价格、不伪造日频外资；A股不使用供应商“主力净流入”。",
+      "tags": [
+        "市场资金面",
+        "A股",
+        "港股",
+        "日本",
+        "韩国",
+        "台湾"
+      ]
+    },
+    {
+      "id": "acecamp-collection-overview-20261130",
+      "category": "调研纪要",
+      "title": "AceCamp收藏总览｜31篇聚焦算力卡、服务器、交换机与AI商业化",
+      "summary": "北京时间11月30日普通收藏31篇、归档0篇；服务端在无AceCamp同名目录时采用AceCamp关键词定向检索并核验原URL精确属于acecamptech.com，普通/归档均分页至nextCursor=null。主题覆盖国产算力、AI服务器、800G/1.6T交换机、TPU供应链、光通信、存储、AI搜索广告、Copilot与能源基础设施。本期只读4篇全文并精读；其余27篇仅列题名和原链接，不用平台AI摘要或标题推断正文。索引检索不能证明全库穷尽。",
+      "why": "总览把“发现范围”与“已读全文”明确分层，既保留研究线索，又避免匿名渠道材料被误写为公司披露。",
+      "source": "AceCamp用户授权收藏元数据",
+      "url": "https://www.acecamptech.com/",
+      "publishedAt": "2026-11-30",
+      "evidence": "Cubox持久化只读连接实时验证成功；没有改变收藏、归档、已读或文件状态。",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "收藏总览",
+        "AI基础设施"
+      ],
+      "relatedSources": [
+        {
+          "date": "2026-11-30",
+          "title": "头部Fabless厂商：2027年特斯拉将成为第二大客户，中短期携手英特尔EMIB实现营收与毛利增长 – 谷歌/特斯拉/博通/Marvell/英特尔/台积电",
+          "url": "https://www.acecamptech.com/article/detail/70569662",
+          "evidence": "11月30日收藏；仅核验题名、原始链接与AceCamp来源，未据题名扩写正文。"
+        },
+        {
+          "date": "2026-11-30",
+          "title": "氧化锆行业调研：YSZ全球供需缺口临界，高端5N级价格翻倍与国产替代机遇",
+          "url": "https://www.acecamptech.com/article/detail/70569817",
+          "evidence": "11月30日收藏；仅核验题名、原始链接与AceCamp来源，未据题名扩写正文。"
+        },
+        {
+          "date": "2026-11-30",
+          "title": "AI服务器增收不增利，存储与通用服务器保利润",
+          "url": "https://www.acecamptech.com/article/detail/70569816",
+          "evidence": "11月30日收藏；仅核验题名、原始链接与AceCamp来源，未据题名扩写正文。"
+        },
+        {
+          "date": "2026-11-30",
+          "title": "国产算力芯片产业调研: CSP需求与资本开支, 显存及上游供应链瓶颈, 超节点适配与商业化格局-聚焦字节跳动/阿里巴巴/腾讯/昆仑芯/天数智芯",
+          "url": "https://www.acecamptech.com/article/detail/70569808",
+          "evidence": "11月30日收藏；仅核验题名、原始链接与AceCamp来源，未据题名扩写正文。"
+        },
+        {
+          "date": "2026-11-30",
+          "title": "Fab厂调研：先进制程良率突破与激进扩产规划分析",
+          "url": "https://www.acecamptech.com/article/detail/70569819",
+          "evidence": "11月30日收藏；仅核验题名、原始链接与AceCamp来源，未据题名扩写正文。"
+        },
+        {
+          "date": "2026-11-30",
+          "title": "薄膜电容器龙头近况更新—各业务情况、提价及竞争格局",
+          "url": "https://www.acecamptech.com/article/detail/70569833",
+          "evidence": "11月30日收藏；仅核验题名、原始链接与AceCamp来源，未据题名扩写正文。"
+        },
+        {
+          "date": "2026-11-30",
+          "title": "AI Cloud单MW算力涨价或持续，客户重心向锁定合约倾斜，Rubin和GB300上量节奏。ODM机架供应份额，国产开源模型风险和渗透等。Bloom Energy/CoreWeave",
+          "url": "https://www.acecamptech.com/article/detail/70569760",
+          "evidence": "11月30日收藏；仅核验题名、原始链接与AceCamp来源，未据题名扩写正文。"
+        },
+        {
+          "date": "2026-11-30",
+          "title": "AI海外交换机——1.6T交换机节奏/谷歌TPU订单变化/产能缺口/网络互联适配",
+          "url": "https://www.acecamptech.com/article/detail/70569836",
+          "evidence": "11月30日收藏；已读取全文并按匿名专家/渠道观点精读。"
+        },
+        {
+          "date": "2026-11-30",
+          "title": "光引擎及DFAU——NV光模块/光引擎格局/CPO进展/价值量/DFAU工艺",
+          "url": "https://www.acecamptech.com/article/detail/70569800",
+          "evidence": "11月30日收藏；仅核验题名、原始链接与AceCamp来源，未据题名扩写正文。"
+        },
+        {
+          "date": "2026-11-30",
+          "title": "Gemini与RSI调研：模型训练方法与迭代节奏，Agent产品竞争，token需求与算力投入",
+          "url": "https://www.acecamptech.com/article/detail/70569739",
+          "evidence": "11月30日收藏；已读取全文并按匿名专家/渠道观点精读。"
+        },
+        {
+          "date": "2026-11-30",
+          "title": "国产算力芯片产业调研: HBM供给与成本传导, 产品迭代及客户拓展, CSP超节点架构与互联适配-聚焦腾讯/字节跳动/阿里巴巴/海光信息",
+          "url": "https://www.acecamptech.com/article/detail/70569826",
+          "evidence": "11月30日收藏；仅核验题名、原始链接与AceCamp来源，未据题名扩写正文。"
+        },
+        {
+          "date": "2026-11-30",
+          "title": "先进制程——先进制程产能规划/订单及价格/设备难度",
+          "url": "https://www.acecamptech.com/article/detail/70569838",
+          "evidence": "11月30日收藏；仅核验题名、原始链接与AceCamp来源，未据题名扩写正文。"
+        },
+        {
+          "date": "2026-11-30",
+          "title": "氮化铝陶瓷材料产业调研: 高速光模块渗透率与用量, 粉体供需及素板产能, 竞争格局与数据中心应用验证-聚焦中瓷电子/旭光电子/金博股份/德山/英伟达",
+          "url": "https://www.acecamptech.com/article/detail/70569828",
+          "evidence": "11月30日收藏；仅核验题名、原始链接与AceCamp来源，未据题名扩写正文。"
+        },
+        {
+          "date": "2026-11-30",
+          "title": "OCS及无源器件——钒酸钇晶体/OCS价值量订单与交付/无源器件进展",
+          "url": "https://www.acecamptech.com/article/detail/70569747",
+          "evidence": "11月30日收藏；仅核验题名、原始链接与AceCamp来源，未据题名扩写正文。"
+        },
+        {
+          "date": "2026-11-30",
+          "title": "液冷机床产业链更新—乔锋/创世纪/津上等",
+          "url": "https://www.acecamptech.com/article/detail/70569734",
+          "evidence": "11月30日收藏；仅核验题名、原始链接与AceCamp来源，未据题名扩写正文。"
+        },
+        {
+          "date": "2026-11-30",
+          "title": "mi造车新势力：整体订单情况，2027毛利率趋势及整体规划，AI领域预算，大模型及玄戒芯片",
+          "url": "https://www.acecamptech.com/article/detail/70569820",
+          "evidence": "11月30日收藏；仅核验题名、原始链接与AceCamp来源，未据题名扩写正文。"
+        },
+        {
+          "date": "2026-11-30",
+          "title": "面板龙头调研：LCD 价格博弈持续，OLED 整合预期升温与苹果份额回升",
+          "url": "https://www.acecamptech.com/article/detail/70569815",
+          "evidence": "11月30日收藏；仅核验题名、原始链接与AceCamp来源，未据题名扩写正文。"
+        },
+        {
+          "date": "2026-11-30",
+          "title": "AI服务器调研：Rubin在2027年将迎来交付大年，核心瓶颈为M9材质PCB，存储芯片为通用服务器核心短缺物料 – 英伟达/戴尔/联想/海力士/美光",
+          "url": "https://www.acecamptech.com/article/detail/70569814",
+          "evidence": "11月30日收藏；已读取全文并按匿名专家/渠道观点精读。"
+        },
+        {
+          "date": "2026-11-30",
+          "title": "AI搜索广告调研：AI Overview变现进展，AI Mode用户行为与商业化，广告归因与推理成本",
+          "url": "https://www.acecamptech.com/article/detail/70569738",
+          "evidence": "11月30日收藏；仅核验题名、原始链接与AceCamp来源，未据题名扩写正文。"
+        },
+        {
+          "date": "2026-11-30",
+          "title": "光芯片产业调研: 高功率CW扩产与良率, EML订单及产能, NPO/CPO光源技术路线-聚焦中际旭创/高意/住友/鼎芯光电等",
+          "url": "https://www.acecamptech.com/article/detail/70569530",
+          "evidence": "11月30日收藏；仅核验题名、原始链接与AceCamp来源，未据题名扩写正文。"
+        },
+        {
+          "date": "2026-11-30",
+          "title": "Muse购物转化和渗透率更新，分区域GMV增长动力和Take Rate预期。海外份额趋势和获客挑战，用户和商家对购物Agent的正负面反馈等。Google/Meta",
+          "url": "https://www.acecamptech.com/article/detail/70569763",
+          "evidence": "11月30日收藏；仅核验题名、原始链接与AceCamp来源，未据题名扩写正文。"
+        },
+        {
+          "date": "2026-11-30",
+          "title": "国内储能装机2026复盘—项目储备、经济性及政策调整",
+          "url": "https://www.acecamptech.com/article/detail/70569832",
+          "evidence": "11月30日收藏；仅核验题名、原始链接与AceCamp来源，未据题名扩写正文。"
+        },
+        {
+          "date": "2026-11-30",
+          "title": "海风近况更新—项目审批进度、招标量及海外情况等",
+          "url": "https://www.acecamptech.com/article/detail/70569822",
+          "evidence": "11月30日收藏；仅核验题名、原始链接与AceCamp来源，未据题名扩写正文。"
+        },
+        {
+          "date": "2026-11-30",
+          "title": "燃气轮机——北美燃气轮机市场规模/增速/需求/主要竞争企业/价值量",
+          "url": "https://www.acecamptech.com/article/detail/70569744",
+          "evidence": "11月30日收藏；仅核验题名、原始链接与AceCamp来源，未据题名扩写正文。"
+        },
+        {
+          "date": "2026-11-30",
+          "title": "半导体激光切割和剥离设备分析—异同比较、光源选择及技术趋势",
+          "url": "https://www.acecamptech.com/article/detail/70569741",
+          "evidence": "11月30日收藏；仅核验题名、原始链接与AceCamp来源，未据题名扩写正文。"
+        },
+        {
+          "date": "2026-11-30",
+          "title": "测试设备调研：AI算力迭代驱动GPU测试时长倍增，软件授权与HBM成毛利增长极",
+          "url": "https://www.acecamptech.com/article/detail/70569829",
+          "evidence": "11月30日收藏；仅核验题名、原始链接与AceCamp来源，未据题名扩写正文。"
+        },
+        {
+          "date": "2026-11-30",
+          "title": "国产AI算力卡采购调研：算力紧缺未让CSP放松性价比门槛，CSP签订长约并租赁海外算力后的即期采购安排，国产新卡进入CSP前的适配导入验证",
+          "url": "https://www.acecamptech.com/article/detail/70569839",
+          "evidence": "11月30日收藏；已读取全文并按匿名专家/渠道观点精读。"
+        },
+        {
+          "date": "2026-11-30",
+          "title": "硅光芯片用SOI衬底分析—新傲科技/有研硅/奕斯伟",
+          "url": "https://www.acecamptech.com/article/detail/70569752",
+          "evidence": "11月30日收藏；仅核验题名、原始链接与AceCamp来源，未据题名扩写正文。"
+        },
+        {
+          "date": "2026-11-30",
+          "title": "交换机方向——交换机生态/接口协议/总体需求量/SerDes IP",
+          "url": "https://www.acecamptech.com/article/detail/70569746",
+          "evidence": "11月30日收藏；仅核验题名、原始链接与AceCamp来源，未据题名扩写正文。"
+        },
+        {
+          "date": "2026-11-30",
+          "title": "AI芯片市场调研：美国BIS新规对海外代工影响，字节等自研产品进展，2027及2028年市场展望 – 字节/阿里/寒武纪/海光/沐曦",
+          "url": "https://www.acecamptech.com/article/detail/70569633",
+          "evidence": "11月30日收藏；仅核验题名、原始链接与AceCamp来源，未据题名扩写正文。"
+        },
+        {
+          "date": "2026-11-30",
+          "title": "Copilot调研: 企业AI付费用户增长及商业化表现, AI与企业现有办公工作流的整合和应用场景变化, 对比Anthropic Claude差异化竞争格局",
+          "url": "https://www.acecamptech.com/article/detail/70569824",
+          "evidence": "11月30日收藏；仅核验题名、原始链接与AceCamp来源，未据题名扩写正文。"
+        }
+      ]
+    },
+    {
+      "id": "acecamp-gemini-rsi-20261128",
+      "category": "调研纪要",
+      "title": "AceCamp精读｜Gemini迭代加速的渠道解释仍缺官方与独立验证",
+      "summary": "匿名专家把Gemini近期迭代加速归因于员工数据回流、外部高质量轨迹、把对齐数据前置到预训练，以及所谓“参数空间编程”；并称内部员工日均token使用从年初约3000万增至1.5亿—1.6亿。材料还把这些变化解释为初步RSI，推断模型可月度迭代。上述训练方法、token口径、参数规模与竞争对手使用情况均无Google文件、样本或可复现实验支持，应视为渠道假设。可观察证据是模型发布日期、训练/后训练周期、独立基准与真实任务成本是否同步改善。",
+      "why": "精读原因：该纪要直接触及RSI、训练效率和算力需求，但异常强的技术与用量主张必须主动保留反证门槛。",
+      "source": "AceCamp匿名AI产业专家纪要",
+      "url": "https://www.acecamptech.com/article/detail/70569739",
+      "publishedAt": "2026-11-28",
+      "evidence": "已读授权全文；原文明确为专家观点，不是Google披露或独立测评。",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "Gemini",
+        "RSI",
+        "算力"
+      ],
+      "research": {
+        "meetingDate": "2026-11-28",
+        "savedAt": "2026-11-30T09:51:59+08:00",
+        "updatedAt": "2026-11-30T09:53:08+08:00",
+        "sample": "匿名专家；身份、样本数、原始用量数据与训练底稿未披露",
+        "topics": [
+          {
+            "heading": "核心结论",
+            "bullets": [
+              "渠道将迭代提速归因于数据回流和训练方法变化",
+              "token消耗上升被用来反驳算力通缩"
+            ]
+          },
+          {
+            "heading": "关键口径",
+            "bullets": [
+              "员工日均token 3000万→1.5亿—1.6亿为匿名估算",
+              "“参数空间编程”和月度模型节奏无公开技术文档"
+            ]
+          },
+          {
+            "heading": "分歧/反证",
+            "bullets": [
+              "官方未确认训练方法、参数规模或员工用量",
+              "高用量可能部分来自内部强制升级和数据采集"
+            ]
+          },
+          {
+            "heading": "观察",
+            "bullets": [
+              "后续模型首发日期与训练周期",
+              "独立真实任务成功率、推理成本和失败案例"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "acecamp-ai-server-rubin-bottlenecks-20261130",
+      "category": "调研纪要",
+      "title": "AceCamp精读｜Rubin量产叙事仍受M9 PCB与存储物料约束",
+      "summary": "匿名ODM渠道称，Rubin 2026年10月才小批量，全年不超过100柜；客户口径指向2027年至少4000—5000个NV72机柜。AI服务器最紧的是M9材质PCB，缺口约10%—20%；通用服务器则主要受内存和SSD制约。其戴尔通用服务器主板口径显示2026Q3出货同比-6%，归因物料与涨价推迟需求；存储年度合同又使成本传导慢于通用服务器。上述数量、份额与BOM涨幅均为单一渠道估算，需与NVIDIA、OEM财报及PCB/存储厂指引交叉验证。",
+      "why": "精读原因：把AI服务器增长从“GPU有无”拆到PCB、存储、合同定价和ODM层级，能解释收入与出货错配。",
+      "source": "AceCamp匿名服务器ODM专家纪要",
+      "url": "https://www.acecamptech.com/article/detail/70569814",
+      "publishedAt": "2026-11-30",
+      "evidence": "已读授权全文；不是NVIDIA、Dell、Lenovo、HPE或Wistron正式披露。",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "Rubin",
+        "AI服务器",
+        "PCB",
+        "存储"
+      ],
+      "research": {
+        "meetingDate": "2026-11-30",
+        "savedAt": "2026-11-30T22:48:45+08:00",
+        "updatedAt": "2026-11-30T22:48:51+08:00",
+        "sample": "匿名ODM产业专家；单一访谈，未披露订单底稿",
+        "topics": [
+          {
+            "heading": "核心结论",
+            "bullets": [
+              "2027 Rubin交付放量叙事强",
+              "瓶颈从GPU延伸至M9 PCB、内存与SSD"
+            ]
+          },
+          {
+            "heading": "关键口径",
+            "bullets": [
+              "2027 NV72至少4000—5000柜为客户指引口径",
+              "M9 PCB缺口10%—20%、通用服务器Q3 -6%为渠道估算"
+            ]
+          },
+          {
+            "heading": "分歧/反证",
+            "bullets": [
+              "独角兽融资环境可能压低2027需求",
+              "存储涨价与年度合同会压缩OEM利润而非立刻抬升收入"
+            ]
+          },
+          {
+            "heading": "观察",
+            "bullets": [
+              "NVIDIA Rubin发货与OEM订单",
+              "M9材料产能、服务器DRAM/eSSD交付与OEM毛利"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "acecamp-16t-switch-delivery-20261130",
+      "category": "调研纪要",
+      "title": "AceCamp精读｜1.6T订单增长快于交付，芯片与液冷同时卡住TPU节奏",
+      "summary": "匿名供应链专家估算，2026年800G交换机80万—90万台，1.6T订单12万—13万台、实际交付约80%；Broadcom与NVIDIA份额约55:45。2027年800G或增约50%，1.6T或翻倍。材料同时称Google V8转向1.6T，但2MW CDU首批漏液和封装约束令相关交付下调20%—25%、至少推迟两个月。所有份额、订单和供应商事故均缺公司公告与订单底稿，且800G仍有V7生命周期支撑，不能把1.6T翻倍理解为800G立即退场。",
+      "why": "精读原因：把交换芯片、SerDes、液冷与TPU代际放在同一交付链上，能识别“订单强、收入延后”的来源。",
+      "source": "AceCamp匿名交换机供应链专家纪要",
+      "url": "https://www.acecamptech.com/article/detail/70569836",
+      "publishedAt": "2026-11-30",
+      "evidence": "已读授权全文；不是Broadcom、NVIDIA、Google、Celestica或液冷供应商披露。",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "1.6T",
+        "交换机",
+        "TPU",
+        "液冷"
+      ],
+      "research": {
+        "meetingDate": "2026-11-30",
+        "savedAt": "2026-11-30T22:45:51+08:00",
+        "updatedAt": "2026-11-30T22:45:58+08:00",
+        "sample": "匿名交换机/ODM供应链专家；未披露样本数与订单底稿",
+        "topics": [
+          {
+            "heading": "核心结论",
+            "bullets": [
+              "1.6T订单增速高但交付落后",
+              "800G与1.6T将并存而非立即替代"
+            ]
+          },
+          {
+            "heading": "关键口径",
+            "bullets": [
+              "1.6T订单12万—13万、交付率约80%",
+              "Broadcom:NVIDIA约55:45均为渠道估算"
+            ]
+          },
+          {
+            "heading": "分歧/反证",
+            "bullets": [
+              "TPU V7生命周期到2028支撑800G",
+              "液冷与封装延误可能把收入跨季而非消失"
+            ]
+          },
+          {
+            "heading": "观察",
+            "bullets": [
+              "V8真实部署与1.6T端口采购",
+              "2MW CDU良率、Broadcom芯片供给与ODM交付"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "acecamp-domestic-ai-accelerator-procurement-20261130",
+      "category": "调研纪要",
+      "title": "AceCamp精读｜国产算力供给紧，但CSP仍以TCO和适配筛选",
+      "summary": "匿名渠道称，国产AI卡即使在供给紧张时仍需通过真实业务TPS、首token/间token延迟、价格与运维成本比较，CSP通常选2—3家并签两年期合同；新卡仍要重新导入。材料估算部分厂商20%—30%出货依赖海外产线，并称审查政策执行尚需约一个月观察；寒武纪、壁仞、沐曦等出货与性能数字均未获公司披露。反证是训练端仍依赖NVIDIA海外租赁，国产卡在稳定性、生态和故障率上有差距；算力缺口并未自动转化为即期采购。",
+      "why": "精读原因：它把国产替代从宏观缺口拆成产能证明、TCO、软件生态、客户验证和合同周期，更适合跟踪真实商业化。",
+      "source": "AceCamp匿名国产AI芯片产业专家纪要",
+      "url": "https://www.acecamptech.com/article/detail/70569839",
+      "publishedAt": "2026-11-30",
+      "evidence": "已读授权全文；政策、出货、价格、性能与客户名单均为匿名渠道说法，未作为公司或监管披露。",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "国产算力",
+        "AI芯片",
+        "CSP"
+      ],
+      "research": {
+        "meetingDate": "2026-11-30",
+        "savedAt": "2026-11-30T22:45:46+08:00",
+        "updatedAt": "2026-11-30T22:45:46+08:00",
+        "sample": "匿名国产AI芯片产业专家；未披露订单、测试报告与客户确认",
+        "topics": [
+          {
+            "heading": "核心结论",
+            "bullets": [
+              "供给紧张没有取消CSP性价比门槛",
+              "新产品仍需完整适配和验证"
+            ]
+          },
+          {
+            "heading": "关键口径",
+            "bullets": [
+              "海外产线暴露20%—30%为综合估算",
+              "各厂出货、性能与价格均未获公开验证"
+            ]
+          },
+          {
+            "heading": "分歧/反证",
+            "bullets": [
+              "训练仍较多依赖海外NVIDIA算力租赁",
+              "国产卡稳定性、生态与故障率仍是约束"
+            ]
+          },
+          {
+            "heading": "观察",
+            "bullets": [
+              "监管执行细则与代工产能",
+              "CSP真实TPS测试、送测转订单周期和复购"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sourceChecks": [
+    {
+      "name": "OpenAI与核心团队",
+      "status": "已检查／有新增",
+      "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits",
+      "note": "检查官方帮助、产品说明及近7日公开材料；12月共享额度规则形成条目，未把逐步切换写成全面生效。"
+    },
+    {
+      "name": "Tibo @thsottiaux",
+      "status": "原帖访问受限／已交叉核验",
+      "url": "https://x.com/thsottiaux",
+      "note": "独立检索近24小时并回查7天；公开X原帖/重要回复未能完整读取，未以搜索摘要冒充原帖。套餐事实仅采用OpenAI官方帮助文档。"
+    },
+    {
+      "name": "Anthropic与核心团队",
+      "status": "已检查／有新增",
+      "url": "https://www.anthropic.com/news",
+      "note": "检查官网研究、政策与产品页；Dario节奏承诺及EDK II漏洞形成两条，均区分公司自报与独立事实。Claude Duet产品页亦查，近24小时无另行可核实新增。"
+    },
+    {
+      "name": "Gavin Baker",
+      "status": "已检查／无可核实新增",
+      "url": "https://x.com/GavinSBaker",
+      "note": "检查本人公开渠道、主办方与主持人线索并回查7天；Boston Investment Conference原始音视频/字幕/文字稿仍未公开，不用旧访谈替代。"
+    },
+    {
+      "name": "Brad Gerstner／Altimeter",
+      "status": "已检查／无可核实新增",
+      "url": "https://x.com/altcap",
+      "note": "检查近24小时及7天公开长帖、访谈与机构页面；未发现新的可核验TMT内容。"
+    },
+    {
+      "name": "Sarah Guo",
+      "status": "已检查／无可核实新增",
+      "url": "https://x.com/saranormous",
+      "note": "检查公开X、播客和活动线索；未取得新的原始长帖或访谈全文。"
+    },
+    {
+      "name": "Elad Gil",
+      "status": "已检查／无可核实新增",
+      "url": "https://eladgil.com/",
+      "note": "官网及公开访谈/社媒近24小时与7天回查，无新的可核实长文。"
+    },
+    {
+      "name": "DeepSeek",
+      "status": "已检查／无官方新模型",
+      "url": "https://github.com/deepseek-ai",
+      "note": "官网、GitHub、Hugging Face、API与公开X均查；近24小时无新模型、模型卡、价格或开放方式变化。发现单一开发者桌面端差异反馈，缺复现与官方回应，仅记缺口。"
+    },
+    {
+      "name": "MiniMax",
+      "status": "已检查／补录安全事件",
+      "url": "https://www.minimax.io/blog/update-on-url-access-in-forwarded-api-requests-20261124",
+      "note": "官网、模型/API入口、GitHub/Hugging Face及公开材料均查；无新模型，但发现前7日漏项的数据处理安全披露，已区分官方解释、研究者证据与托管商处置。"
+    },
+    {
+      "name": "Qwen",
+      "status": "已检查／无官方新模型",
+      "url": "https://github.com/QwenLM",
+      "note": "官网、Model Studio变更、GitHub/Hugging Face和API价格均查；近24小时无新模型或小版本。11月25日预览模型退役已在历史日报覆盖。"
+    },
+    {
+      "name": "Kimi／Moonshot",
+      "status": "已检查／无官方新模型",
+      "url": "https://status.moonshot.cn/",
+      "note": "官网、状态页、GitHub/Hugging Face与API开放方式均查；11月30日至12月1日状态页无事故，未发现新模型发布。"
+    },
+    {
+      "name": "GLM／Z.ai",
+      "status": "已检查／无官方新模型",
+      "url": "https://huggingface.co/zai-org",
+      "note": "官网、GitHub、Hugging Face、API和产品页均查；GLM-5.4后续仍缺Artificial Analysis/Epoch/METR及可复现实测，未发现新小版本。"
+    },
+    {
+      "name": "StepFun",
+      "status": "已检查／无官方新模型",
+      "url": "https://github.com/stepfun-ai",
+      "note": "官网、GitHub、Hugging Face、API与公开社媒均查；近24小时无新发布或价格变化。"
+    },
+    {
+      "name": "其他中国模型（MiMo等）",
+      "status": "已检查／无官方新模型",
+      "url": "https://github.com/XiaomiMiMo",
+      "note": "检查MiMo及公开中国模型发布索引；未找到近24小时可核验的新模型、模型卡或API变更。"
+    },
+    {
+      "name": "Artificial Analysis",
+      "status": "已检查／无72小时新结果",
+      "url": "https://artificialanalysis.ai/changelog",
+      "note": "最新可见模型更新停留在11月27日Quasar 1.2与11月26日ERNIE；今日无中国模型新结果。"
+    },
+    {
+      "name": "Epoch AI",
+      "status": "已检查／无72小时新结果",
+      "url": "https://epoch.ai/",
+      "note": "检查近24小时公开研究/评测；无针对本期中国模型的新结果。"
+    },
+    {
+      "name": "METR",
+      "status": "已检查／有相关背景",
+      "url": "https://metr.org/",
+      "note": "检查公开评测；近期Anthropic R&D生产率研究估计约1.9倍且不确定性较大，可作RSI背景，未作为今日新模型独立测评。"
+    },
+    {
+      "name": "last30days补充检索",
+      "status": "已执行／部分来源受限",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "note": "实查v3.28.1指定提交、Python 3.12.14与yt-dlp 2026.11.23；按计划仅搜Reddit/YouTube/Hacker News/GitHub、days=1、无浏览器Cookie。Reddit HTTP403认证失败；YouTube日期窗无结果；HN 5条、GitHub 6条但多为无关法律/依赖更新，未直接入库。"
+    },
+    {
+      "name": "The Information",
+      "status": "已检查／仅公开线索",
+      "url": "https://www.theinformation.com/",
+      "note": "读取11月30日公开标题/导语；订阅墙即止。订阅读者调查仅作为非代表性线索，未扩写或作为确认事实。"
+    },
+    {
+      "name": "FUNDA AI",
+      "status": "已检查／有公开段落",
+      "url": "https://fundaai.substack.com/p/weeklyintroducing-horizon-jensens",
+      "note": "检查Substack最新文章日期、免费段落及公开X线索；Horizon保险理赔估算形成投资人观点条目，付费内容未读。"
+    },
+    {
+      "name": "Elon Musk本人X",
+      "status": "已检查／原帖读取受限",
+      "url": "https://x.com/elonmusk",
+      "note": "独立检查近24小时科技/宏观相关原帖线索；完整原帖读取受限，未以索引摘要入库，无可核实新增。"
+    },
+    {
+      "name": "SpaceX官方X／官网",
+      "status": "已检查／无相关披露入库",
+      "url": "https://www.spacex.com/updates/",
+      "note": "与Elon分开检查。近24小时主要是发射活动线索；未发现新的季度财务或TMT基本面披露。X原帖受限部分仅记缺口。"
+    },
+    {
+      "name": "Sundar Pichai",
+      "status": "已检查／无新长访谈",
+      "url": "https://blog.google/inside-google/message-ceo/",
+      "note": "本人/Google、主持人与YouTube/播客近24小时及7天回查；未发现新的本人长访谈，未重复旧Big Technology内容。"
+    },
+    {
+      "name": "Andy Jassy",
+      "status": "已检查／无新长访谈",
+      "url": "https://www.aboutamazon.com/about-us/leadership/andy-jassy",
+      "note": "本人/Amazon、主持人与播客近24小时及7天回查；re:Invent CEO keynote在本期截点后，未提前写入。"
+    },
+    {
+      "name": "Ara Kharazian",
+      "status": "已检查／无可核实新增",
+      "url": "https://ramp.com/authors/ara-kharazian",
+      "note": "检查官方作者页、Econ Lab及公开X/LinkedIn/视频线索；未发现近24小时新研究或访谈。"
+    },
+    {
+      "name": "Ramp AI Index／Data",
+      "status": "已检查／无可核实新增",
+      "url": "https://ramp.com/data/ai-index",
+      "note": "检查AI Index、Data与公司社媒；最新公开研究不在近24小时，未重复旧样本。"
+    },
+    {
+      "name": "Coatue",
+      "status": "已检查／无可核实新增",
+      "url": "https://www.coatue.com/c/takes",
+      "note": "检查Takes、Public Markets Update及官方互链社媒近24小时/7天；无新的免费原文。"
+    },
+    {
+      "name": "Apollo",
+      "status": "已检查／有新增",
+      "url": "https://www.apollo.com/institutional/insights-news/insights/daily-spark",
+      "note": "11月30日Daily Spark公开图表形成投资人观点条目；明确PitchBook样本与Apollo解释。"
+    },
+    {
+      "name": "美国主要科技公司IR／SEC",
+      "status": "已检查／无当日已发布财报",
+      "url": "https://www.sec.gov/edgar/searchedgar/companysearch",
+      "note": "逐项检查Apple、Microsoft、Alphabet、Amazon、Meta、NVIDIA、Tesla、IBM、Oracle、Netflix、TI、Lam、AMD、Intel、Broadcom、Micron及重要云/软件公司IR/财报日历。CrowdStrike FY2027 Q3财报安排在12月1日美股收盘后，本期未提前写业绩。"
+    },
+    {
+      "name": "CrowdStrike",
+      "status": "已检查／有产品与ARR披露",
+      "url": "https://www.crowdstrike.com/en-us/press-releases/crowdstrike-cloud-security-surpasses-1-billion-ending-arr/",
+      "note": "11月30日re:Invent公告形成条目；公司ARR与未发布功能分开，财报尚未发布。"
+    },
+    {
+      "name": "Sandisk／SNDK",
+      "status": "已检查／无新公司公告",
+      "url": "https://investor.sandisk.com/",
+      "note": "检查IR与财报日历；11月30日股价异动纳入市场面，未把板块反弹写成公司披露。"
+    },
+    {
+      "name": "AXT／AXTI",
+      "status": "已检查／无新公司公告",
+      "url": "https://investor.axtholdings.com/",
+      "note": "检查IR、SEC与化合物半导体材料线索；近24小时无财报或重大公告。"
+    },
+    {
+      "name": "AWS re:Invent／产品文档",
+      "status": "已检查／截点后活动未纳入",
+      "url": "https://aws.amazon.com/events/reinvent/",
+      "note": "检查活动议程与产品页；12月1日拉斯维加斯关键主题演讲尚未发生于本期截点，未预写公告。"
+    },
+    {
+      "name": "NVIDIA GTC／开发者文档",
+      "status": "已检查／无新分项公告",
+      "url": "https://www.nvidia.com/gtc/",
+      "note": "检查官方主旨、技术文档与可用性页面；近24小时无新的欧洲GTC分项可核实发布。"
+    },
+    {
+      "name": "Claude Duet产品页",
+      "status": "已检查／无新版本",
+      "url": "https://www.anthropic.com/",
+      "note": "产品页与开发者文档均查，不只新闻页；近24小时无可核实新版本或价格变化。"
+    },
+    {
+      "name": "美伊／俄乌／中美与美国选举",
+      "status": "已检查／有有限进展",
+      "url": "https://apnews.com/",
+      "note": "美伊匿名消息、俄乌安全保证会谈和中美风险提示已分开标注；谈判不写成停火，匿名来源不写成官方决定。"
+    },
+    {
+      "name": "中国宏观政策",
+      "status": "已检查／措施已生效",
+      "url": "https://english.news.cn/20261127/46ba2dd88f5f4c448595f8ee8e841197/c.html",
+      "note": "检查央行、金融监管、证监会、财政与交易所公开材料；两融最低保证金比例11月30日生效，理论容量不写成实际投放。"
+    },
+    {
+      "name": "美国市场／SOX",
+      "status": "已检查／完整交易日",
+      "url": "https://indexes.nasdaqomx.com/Index/History/SOX",
+      "note": "核验11月30日纳指、标普、道指、SOX与财政部10Y；缺统一20日成交量、ETF申赎与期权净头寸，明确保留缺口。"
+    },
+    {
+      "name": "亚洲市场资金面",
+      "status": "已检查／完整交易日",
+      "url": "https://www.hkex.com.hk/Market-Data/Securities-Prices/Equities?sc_lang=en",
+      "note": "核验11月30日A股、港股、日本、韩国和台湾；韩国/台湾保留公开外资现货口径，日本不伪造日频外资，A股不写北向日频净流入。"
+    },
+    {
+      "name": "Wind／市场图表",
+      "status": "工具未暴露／历史趋势省略",
+      "url": "https://www.wind.com.cn/",
+      "note": "用户已安装Wind，但当前会话未暴露可调用工具；SOX、CSP等权、IGV、10Y四组对齐真实历史序列不足，按最高优先规则不输出trend字段、栏目标题或空图。保留已核验快照、当日涨跌图与异动精选。"
+    },
+    {
+      "name": "Cubox／AceCamp",
+      "status": "已连接并只读完成",
+      "url": "https://www.acecamptech.com/",
+      "note": "实时连接验证成功；11月30日普通/归档按AceCamp关键词与精确主机过滤并分页至nextCursor=null，普通31篇、归档0篇。只读4篇全文；未读取批注/平台AI insight，未改变任何状态。来源搜索受索引覆盖限制。"
+    }
+  ],
+  "updatedAt": "2026-12-01T08:45:48+08:00",
+  "marketDashboard": {
+    "tradeDate": "2026-11-30",
+    "snapshot": [
+      {
+        "label": "纳斯达克综合指数",
+        "displayValue": "24,479.21",
+        "change": 1.45,
+        "displayChange": "+1.45%",
+        "note": "11月30日16:00 ET常规收盘"
+      },
+      {
+        "label": "标普500",
+        "displayValue": "7,344.73",
+        "change": 0.65,
+        "displayChange": "+0.65%",
+        "note": "11月30日16:00 ET常规收盘"
+      },
+      {
+        "label": "道琼斯工业指数",
+        "displayValue": "50,823.73",
+        "change": 0.1,
+        "displayChange": "+0.10%",
+        "note": "11月30日16:00 ET常规收盘"
+      },
+      {
+        "label": "SOX",
+        "displayValue": "9,529.65",
+        "change": 3.73,
+        "displayChange": "+3.73%",
+        "note": "11月30日指数日终"
+      },
+      {
+        "label": "美国10年期国债收益率",
+        "displayValue": "4.93%",
+        "change": -1,
+        "displayChange": "-1 bp",
+        "note": "11月30日财政部日终，较前一交易日"
+      }
+    ],
+    "snapshotNote": "所有美股指数为11月30日完整常规交易日收盘；10Y变动使用美国财政部同一日终口径。未取得可统一核验的全市场20日量比、ETF申赎或期权净头寸。",
+    "performance": [
+      {
+        "name": "纳斯达克（11/30）",
+        "changePct": 1.45
+      },
+      {
+        "name": "标普500（11/30）",
+        "changePct": 0.65
+      },
+      {
+        "name": "道指（11/30）",
+        "changePct": 0.1
+      },
+      {
+        "name": "SOX（11/30）",
+        "changePct": 3.73
+      },
+      {
+        "name": "上证综指（11/30）",
+        "changePct": 1.89
+      },
+      {
+        "name": "沪深300（11/30）",
+        "changePct": 1.26
+      },
+      {
+        "name": "创业板（11/30）",
+        "changePct": 4.02
+      },
+      {
+        "name": "恒生指数（11/30）",
+        "changePct": 0.92
+      },
+      {
+        "name": "恒生科技（11/30）",
+        "changePct": 0.93
+      },
+      {
+        "name": "日经225（11/30）",
+        "changePct": 2.32
+      },
+      {
+        "name": "TOPIX（11/30）",
+        "changePct": 1.66
+      },
+      {
+        "name": "KOSPI（11/30）",
+        "changePct": 6.21
+      },
+      {
+        "name": "台湾加权（11/30）",
+        "changePct": 4.61
+      }
+    ],
+    "movers": [
+      {
+        "symbol": "CRWD",
+        "name": "CrowdStrike",
+        "session": "常规交易",
+        "asOf": "2026-11-30 16:00 ET",
+        "changePct": 8.21,
+        "relativeVolume20d": null,
+        "volumeNote": "成交约1757万股；未取得可核验20日均量，不写放量",
+        "catalyst": "云安全期末ARR超过10亿美元及re:Invent产品公告；ARR为公司口径，部分功能仍未发布。",
+        "url": "https://www.crowdstrike.com/en-us/press-releases/crowdstrike-cloud-security-surpasses-1-billion-ending-arr/"
+      },
+      {
+        "symbol": "GOOGL",
+        "name": "Alphabet A",
+        "session": "常规交易",
+        "asOf": "2026-11-30 16:00 ET",
+        "changePct": 7.24,
+        "relativeVolume20d": null,
+        "volumeNote": "成交约7043万股；未取得可核验20日均量，不写放量",
+        "catalyst": "未发现足以单独解释涨幅的当日公司重大公告；不把市场推测写成催化。",
+        "url": "https://abc.xyz/investor/"
+      },
+      {
+        "symbol": "MU",
+        "name": "Micron",
+        "session": "常规交易",
+        "asOf": "2026-11-30 16:00 ET",
+        "changePct": 6.72,
+        "relativeVolume20d": null,
+        "volumeNote": "成交约4162万股；未取得可核验20日均量，不写放量",
+        "catalyst": "存储与半导体板块反弹；无当日新财报，避免把行情等同公司基本面变化。",
+        "url": "https://investors.micron.com/"
+      },
+      {
+        "symbol": "SNDK",
+        "name": "Sandisk",
+        "session": "常规交易",
+        "asOf": "2026-11-30 16:00 ET",
+        "changePct": 5.18,
+        "relativeVolume20d": null,
+        "volumeNote": "成交约1.44亿股；未取得可核验20日均量，不写放量",
+        "catalyst": "NAND/AI存储链随SOX反弹；未发现当日新公司公告。",
+        "url": "https://investor.sandisk.com/"
+      }
+    ],
+    "selectionNote": "四家公司覆盖云/互联网、软件安全、DRAM/HBM与NAND供应链，均满足绝对涨幅≥5%。所有20日量比为null；成交量不等于净流入。Wind当前会话未暴露可调用工具，且SOX、CSP等权、IGV、10Y四组完整对齐历史不足，按规则省略trend字段及整个重点趋势栏目。",
+    "sources": [
+      {
+        "name": "美国指数日终",
+        "url": "https://finance.yahoo.com/markets/world-indices/"
+      },
+      {
+        "name": "SOX指数历史",
+        "url": "https://indexes.nasdaqomx.com/Index/History/SOX"
+      },
+      {
+        "name": "美国财政部收益率曲线",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026"
+      },
+      {
+        "name": "亚洲市场数据",
+        "url": "https://www.hkex.com.hk/Market-Data/Securities-Prices/Equities?sc_lang=en"
+      }
+    ]
+  }
+}
