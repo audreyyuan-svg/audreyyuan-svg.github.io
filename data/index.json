@@ -1,6 +1,11 @@
 {
-  "latest": "2026-11-30",
+  "latest": "2026-12-01",
   "archive": [
+    {
+      "date": "2026-12-01",
+      "updated_at": "2026-12-01T08:45:48+08:00",
+      "title": "OpenAI统一ChatGPT/Codex额度；Anthropic延后前沿训练；MiniMax安全事件补录；SOX涨3.73%，AceCamp精读4篇。"
+    },
     {
       "date": "2026-11-30",
       "updated_at": "2026-11-30T08:43:42+08:00",
