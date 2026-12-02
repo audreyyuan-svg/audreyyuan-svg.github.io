@@ -1,6 +1,11 @@
 {
-  "latest": "2026-12-01",
+  "latest": "2026-12-02",
   "archive": [
+    {
+      "date": "2026-12-02",
+      "updated_at": "2026-12-02T08:41:32+08:00",
+      "title": "Step 5正式发布并进入72小时独立测评；AWS推出Ergo、Trainium3SR并扩大OpenAI合作；SOX涨4.14%，AceCamp精读3篇。"
+    },
     {
       "date": "2026-12-01",
       "updated_at": "2026-12-01T08:45:48+08:00",
