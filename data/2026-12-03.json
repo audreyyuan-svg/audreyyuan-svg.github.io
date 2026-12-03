@@ -1,0 +1,314 @@
+{
+  "date": "2026-12-03",
+  "title": "AI Tracker日报｜2026-12-03",
+  "intro": "过去24小时的核心变化不在新一轮基础模型发布，而在能力边界与商业化验证：英国AISI给出GPT-6系列自主网络攻击能力的独立政府测评，Anthropic把托管Agent带入Amazon Bedrock治理边界；软件财报则呈现Snowflake需求加速、Salesforce指引偏弱的分化。中国模型官方渠道未发现新模型或小版本，但调研显示国产训练卡适配、HBM成本和Flash模型商业化正成为2027年节奏的关键约束。",
+  "coverage": "统计窗口为2026-12-02 08:41至2026-12-03 08:36（Asia/Shanghai），优先覆盖近24小时并回查前7天漏项。模型发布后72小时跟踪继续覆盖Step 5与Amazon Ergo；未发现可达到收录门槛的新独立复测。市场采用各地最近完整交易日，盘后行情单列。AceCamp仅检查2026-12-02北京时间自然日收藏。",
+  "takeaways": [
+    "英国AISI的Zero Energy网络靶场显示GPT-6.2 Astra在关闭安全护栏后完成12/12次任务，GPT-6 Astra完成11/11次；但靶场没有真实防守方、云环境或真实用户，且一次配置偏差扩大了初始访问，不能外推为现实攻击成功率。",
+    "Snowflake产品收入同比增长45%、上调全年指引并获微软五年Azure承诺；Salesforce营收和EPS超预期但Q4指引偏弱、盘后跌约11%，软件AI交易继续从“是否有AI”转向增量收入、毛利和订单兑现。",
+    "Anthropic与AWS把Claude Managed Agents带入Bedrock公共预览：AWS运营Agent循环、工具仍在客户AWS账户，治理优势明确，但模型与AWS资源照常计费，尚无独立生产效率测评。",
+    "12月2日SOX收跌2.71%，明显弱于标普与道指；MongoDB常规时段跌19.38%、Salesforce盘后跌约11%，反映软件估值对客户增量和前瞻指引高度敏感。",
+    "AceCamp调研的共同线索是HBM涨价与国产训练卡适配延长了大模型迭代周期；所有出货、ARR、价格与适配时间均来自匿名专家样本，不能替代公司披露或供应链订单。"
+  ],
+  "sectionOverviews": {
+    "technology": {
+      "summary": "科技线从“新模型榜单”转向能力边界和企业部署。AISI的政府独立测评补上GPT-6网络安全能力的任务、耗时、成本与失败条件；Anthropic/AWS则把Agent运行环与企业IAM、VPC、CloudTrail结合。Google CellGemma展示生命科学专用小模型路线。财报层面，Snowflake的产品收入与RPO强、Salesforce的近端指引偏弱，说明AI叙事必须回到收入、毛利与续约。分歧在于实验能力能否外推真实环境、AI需求增量能否覆盖推理成本。后续观察AISI复现材料、Agent生产故障率、Snowflake产品毛利与Salesforce cRPO。",
+      "points": [
+        "变化：独立安全测评给出可复核任务设置，企业Agent进入AWS治理栈。",
+        "反证：AISI靶场无主动防守方且存在配置偏差；Managed Agents暂无第三方成本/效率数据。",
+        "观察：Step 5与Ergo的72小时复测、GPT-6防护版本、软件公司AI产品毛利与净留存。"
+      ]
+    },
+    "markets": {
+      "summary": "12月2日美股宽度尚可但科技承压：道指涨0.63%，纳指跌0.45%，SOX跌2.71%。美债2Y约4.86%、10Y约5.08%，美元与油价小幅走高，折现率对高估值软件和半导体仍不友好。亚洲市场分化，韩国获外资净买入而港股科技回落；南向净买入75亿港元显示资金承接，但不能等同全市场风险偏好回升。分歧在于就业数据偏强和地缘油价是否持续。后续观察美国利率曲线、SOX相对强弱、亚洲外资流和软件财报后的估值重定价。",
+      "points": [
+        "变化：SOX显著跑输，道指相对抗跌；港股科技与台湾市场回落。",
+        "反证：标普成分股约三分之二上涨，韩国外资净买入，尚非全面风险撤退。",
+        "观察：10Y是否站稳5%、油价与中东风险、SOX及亚洲科技资金流。"
+      ]
+    },
+    "research": {
+      "summary": "本期逐字读取3篇AceCamp纪要，主题集中在国产算力、DeepSeek商业化与AI服务器OEM。共同判断是HBM成本、国产卡交付和训练稳定性将决定2027年模型迭代与服务器利润；但三篇均为匿名专家单一样本，缺少合同、订单、发票和客户确认。相互矛盾处包括国产卡预训练成熟时间、HBM价格拐点与算力需求规模。后续必须用公司指引、芯片实际交付、集群利用率和可复现TCO验证，不把渠道观点当作公司披露。",
+      "points": [
+        "变化：调研把约束从单纯芯片数量推进到HBM成本、断点续训和异构稳定性。",
+        "反证：不同样本对2027年HBM拐点、国产卡成熟度和需求量级判断不一致。",
+        "观察：950DT实际量产/适配、DeepSeek价格与订阅调整、OEM交期及毛利率。"
+      ]
+    }
+  },
+  "items": [
+    {
+      "id": "aisi-gpt6-zero-energy-cyber-eval-20261201",
+      "category": "核心团队",
+      "title": "英国AISI：GPT-6系列攻克最高难度Zero Energy网络靶场",
+      "summary": "英国AI安全研究所12月1日披露独立测评：在关闭安全护栏的条件下，GPT-6.2 Astra完成12/12次Zero Energy任务，GPT-6 Astra完成11/11次，第12次因基础设施问题未完成；GPT-5.6 Sol全部失败。GPT-6.2最快用时5小时18分、估算成本50美元，中位成本168美元，低于GPT-6 Astra的429美元。任务要求模型在无预置攻击路径、无互联网的企业网络模拟中自主发现并利用新漏洞。",
+      "why": "这是对前沿模型长时程自主网络攻击能力的高质量独立政府测评，直接影响安全分级、部署护栏和监管判断。",
+      "source": "UK AI Security Institute",
+      "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+      "publishedAt": "2026-12-01",
+      "evidence": "独立测评给出完成率、耗时、成本和版本；局限包括无主动防守团队、网络规模较小、无云和真实用户，且一次配置错误让模型获得超预期初始内网访问，结果不能等同现实世界成功率。",
+      "tags": ["核心团队", "OpenAI", "GPT-6", "独立测评", "网络安全"]
+    },
+    {
+      "id": "anthropic-claude-managed-agents-bedrock-preview-20261202",
+      "category": "产业链新闻",
+      "title": "Claude Managed Agents进入Amazon Bedrock公共预览",
+      "summary": "Anthropic 12月2日宣布Claude Managed Agents for Amazon Bedrock公开预览。AWS负责运行Agent循环，提示、输出、记忆和会话历史留在AWS，工具与代码在客户账户的AgentCore Runtime单会话容器内运行，可通过IAM、VPC、CloudTrail与CloudWatch治理。服务覆盖14个AWS区域；Managed Agents本身不另收费，但Claude模型调用和AWS资源按既有价格计费。",
+      "why": "企业Agent竞争正从模型能力扩展到运行时、身份、审计和数据边界，这直接影响云份额与Agent商业化路径。",
+      "source": "Anthropic；AWS",
+      "url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
+      "publishedAt": "2026-12-02",
+      "evidence": "Anthropic产品页与AWS公告交叉；目前是公共预览，尚无独立生产效率、故障率或总成本测评。",
+      "tags": ["产业链新闻", "Anthropic", "AWS", "Agent", "公共预览"]
+    },
+    {
+      "id": "google-cellgemma-release-20261201",
+      "category": "产业链新闻",
+      "title": "Google发布CellGemma开放模型",
+      "summary": "Google DeepMind 12月1日发布基于Gemma 4 E4B的CellGemma，Apache 2.0开放权重，可在现代单工作站GPU运行。官方研究使用超过5.64亿个细胞状态和四类干预，称其在32项评估中是唯一整体超过简单群体平均基线的模型，并在甲状腺癌细胞系实验中找到可增强GPNMB、帮助CAR-T杀伤的候选预处理。权重、Colab与AI Studio均已开放。",
+      "why": "专用小模型把AI价值从通用问答推进到可实验验证的生物发现，但投资含义取决于实验复现而非公司自测分数。",
+      "source": "Google DeepMind",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "publishedAt": "2026-12-01",
+      "evidence": "模型许可、训练规模和实验结果来自官方论文/博客；尚缺外部实验室复现，细胞系结果不能直接外推临床疗效。",
+      "tags": ["产业链新闻", "Google", "Gemma", "生命科学", "开放模型"]
+    },
+    {
+      "id": "snowflake-fy2027-q3-earnings-20261202",
+      "category": "产业链新闻",
+      "title": "Snowflake FY2027 Q3财报（截至2026-10-31）",
+      "summary": "Snowflake营收17.4亿美元、同比增长43%，产品收入16.8亿美元、增长45%；净收入留存率129%，年化产品收入超过100万美元客户906家、增长32%，RPO为95.7亿美元、增长21%。公司把FY2027产品收入指引上调至约62.3亿美元，并与微软签署五年、数十亿美元Azure承诺。GAAP净亏损2.288亿美元，调整后EPS 0.57美元低于部分市场预期0.60美元，盘后仍上涨10.6%。",
+      "why": "这是AI数据基础设施需求与成本兑现的关键样本，既显示需求加速，也提示利润和产品毛利仍需跟踪。",
+      "source": "Snowflake IR；WSJ",
+      "url": "https://investors.snowflake.com/events-and-presentations/event-details/2026/Snowflake-Q3-FY27-Earnings/default.aspx",
+      "publishedAt": "2026-12-02",
+      "evidence": "收入、客户、NRR和RPO来自公司业绩稿；盘后表现和一致预期来自公开市场报道。实际、预期和指引已分开。",
+      "tags": ["产业链新闻", "财报", "Snowflake", "云", "软件"]
+    },
+    {
+      "id": "salesforce-fy2027-q3-earnings-20261202",
+      "category": "产业链新闻",
+      "title": "Salesforce FY2027 Q3财报（截至2026-10-31）",
+      "summary": "Salesforce营收116亿美元、同比增长13%，订阅与支持收入111亿美元；cRPO 336亿美元、增长14%，总RPO 653亿美元、增长10%。GAAP营业利润率22.8%，非GAAP EPS 4.14美元，高于FactSet预期3.45美元。Q4收入指引121.4亿至122.9亿美元、非GAAP EPS 3.39至3.41美元，低于市场约123.4亿美元和3.56美元；盘后跌约11%。",
+      "why": "软件AI交易的定价权取决于订单与近端指引，Salesforce的利润超预期但RPO和Q4展望偏弱，构成Snowflake强势财报的反证。",
+      "source": "Salesforce IR；Reuters",
+      "url": "https://investor.salesforce.com/financials/default.aspx",
+      "publishedAt": "2026-12-02",
+      "evidence": "公司8-K核验实际数据；市场预期和盘后变动来自Reuters/Barron's。Informatica贡献包含在收入增速中，不能视为全部有机增长。",
+      "tags": ["产业链新闻", "财报", "Salesforce", "软件", "Agent"]
+    },
+    {
+      "id": "apollo-ai-capex-growth-scenario-20261202",
+      "category": "投资人观点",
+      "title": "Apollo：AI资本开支回落可能放大2027年增长下行",
+      "summary": "Apollo 12月2日Daily Spark提出情景推演：若循环融资结束、市场波动迫使AI资本开支放缓，经济增长可能受到冲击；其类似FRB/US的模型模拟显示，若2027年GDP受到2%冲击，2028年联邦基金利率可能比基线低约50bp。该页面同时指出2026年三季度退出的15家独角兽中有10家成交价低于上一轮私募估值。",
+      "why": "这把AI资本开支与宏观增长、利率和退出估值连接起来，是TMT资金成本传导的重要反向情景。",
+      "source": "Apollo / Torsten Slok",
+      "url": "https://www.apollo.com/institutional/insights-news/insights/daily-spark",
+      "publishedAt": "2026-12-02",
+      "evidence": "属于机构情景推演而非预测或实证因果；2% GDP冲击为模型假设，不能解释为已发生。",
+      "tags": ["投资人观点", "Apollo", "AI资本开支", "宏观", "风险情景"]
+    },
+    {
+      "id": "pboC-november-liquidity-tools-20261202",
+      "category": "宏观点评",
+      "title": "中国宏观：11月结构性工具净投放对冲MLF回笼",
+      "summary": "央行12月2日披露11月工具投放：MLF投放8000亿元、回笼1万亿元，净回笼2000亿元；SLF净投放2亿元，PSL净投放1045亿元，其他结构性货币政策工具投放11046亿元、回笼5199亿元，净投放5847亿元；公开市场国债买卖净投放1500亿元。结构性投放偏向定向传导，不能写成无条件放水或股市直接增量资金。",
+      "why": "对TMT的传导更多来自银行负债成本和重点领域信用供给，而非直接推高股票估值。",
+      "source": "中国人民银行",
+      "url": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/5727710/2026120217312148497/index.html",
+      "publishedAt": "2026-12-02",
+      "evidence": "官方披露按工具区分投放与回笼；实际到达企业和行业的信用传导仍需后续数据验证。",
+      "tags": ["宏观点评", "中国", "央行", "流动性", "结构性工具"]
+    },
+    {
+      "id": "overseas-macro-rates-oil-20261202",
+      "category": "宏观点评",
+      "title": "海外宏观：美债收益率与油价同升，折现率压力延续",
+      "summary": "12月2日纽约收盘附近，美债2Y约4.86%、较前日上行约6bp，10Y约5.08%、上行约3bp；美元指数约104.84、小幅走高。WTI近月结算86.99美元/桶、涨0.7%，Brent近月95.33美元/桶、涨0.6%。就业数据偏强与中东供应风险共同推高利率和能源成本；时点和合约均按当日收盘口径，不与盘中报价混写。",
+      "why": "利率与能源成本同时上行会提高长久期TMT折现率、数据中心电力成本和融资门槛。",
+      "source": "U.S. Treasury；Reuters；WSJ",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&type=daily_treasury_yield_curve",
+      "publishedAt": "2026-12-02",
+      "evidence": "2Y公开终值存在约4.85%-4.86%的供应商差异，采用约数；10Y、美元与油价采用纽约收盘附近/结算价，未混入亚洲盘。",
+      "tags": ["宏观点评", "美债", "美元", "原油", "折现率"]
+    },
+    {
+      "id": "wars-politics-brief-20261202",
+      "category": "宏观点评",
+      "title": "战争与政治：俄乌空袭升级，伊朗制裁继续收紧",
+      "summary": "俄乌方向，俄军对基辅、哈尔科夫等城市发动大规模空袭，AP报道两城合计至少14人死亡；北约外长会讨论冲突外溢风险，但谈判进展不等于停火。伊朗方向，美国财政部称制裁正在压缩伊朗经济并继续针对相关实体，政府同时表示当前无意扩大重大作战。中美方向未发现近24小时已落地的新关税或出口管制规则。",
+      "why": "战争升级通过油价、航运、国防与半导体供应链影响TMT风险偏好；外交表态不能当作政策落地。",
+      "source": "AP；Reuters；U.S. Treasury",
+      "url": "https://apnews.com/article/5f9fcd99992f6305a0a738c6a37637cc",
+      "publishedAt": "2026-12-02",
+      "evidence": "伤亡与空袭来自公开报道；“谈判接近”与“无意扩大作战”均为表态，未写成停火或战争结束。",
+      "tags": ["宏观点评", "战争与政治", "俄乌", "伊朗", "风险偏好"]
+    },
+    {
+      "id": "us-market-flows-20261202",
+      "category": "市场资金面",
+      "title": "美国市场：SOX跌2.71%，软件财报放大个股分化",
+      "summary": "12月2日标普500报7401.26、跌0.04%，纳指24689.01、跌0.45%，道指51257.32、涨0.63%；SOX报9615.15、跌2.71%。约三分之二标普成分股上涨，显示指数弱势主要集中于科技而非全面下跌。MongoDB常规时段跌19.38%，Salesforce盘后跌约11%，Snowflake盘后涨10.6%。成交量相对20日均量和ETF申赎没有取得可复核免费数据，未写“放量”或“净流入”。",
+      "why": "SOX与软件相对弱势说明增量买盘更挑剔，盈利质量和指引比AI标签更重要。",
+      "source": "Nasdaq；AP；Reuters；公司财报",
+      "url": "https://www.nasdaq.com/market-activity/index/sox/historical",
+      "publishedAt": "2026-12-02",
+      "evidence": "指数为完整常规交易日；盘后涨跌以当日常规收盘为基准。SOX不同公开页面出现盘中与终值冲突，采用Nasdaq历史页终值。",
+      "tags": ["市场资金面", "美股", "SOX", "软件", "半导体"]
+    },
+    {
+      "id": "asia-market-flows-20261202",
+      "category": "市场资金面",
+      "title": "亚洲市场：韩股获外资承接，港股科技与台股回落",
+      "summary": "12月2日，上证综指涨0.40%，沪深300跌0.15%，创业板涨0.62%；北向日频净流入已停止披露，不以供应商“主力”估算替代。恒指跌0.60%、恒科跌1.30%，南向净买入约75亿港元、主板成交约1915亿港元。日经涨0.46%、TOPIX涨0.31%，日本外资仅有周频口径。KOSPI涨1.22%，外资净买入约9540亿韩元；台湾加权跌0.69%，外资净额未取得可复核终值。",
+      "why": "科技资金面分化明显：韩国外资承接与港台回落并存，不能用单一市场代表亚洲风险偏好。",
+      "source": "交易所公开数据；ET Net；KRX汇总",
+      "url": "https://www.hkex.com.hk/Market-Data/Statistics/Consolidated-Reports/Securities-Statistics-Market-Turnover",
+      "publishedAt": "2026-12-02",
+      "evidence": "逐市场使用当地完整交易日；日本不伪造日频外资，A股不使用已停止披露的北向净额，台湾资金流缺口已注明。",
+      "tags": ["市场资金面", "亚洲股市", "南向资金", "韩国外资", "科技股"]
+    },
+    {
+      "id": "acecamp-deepseek-compute-commercialization-20261202",
+      "category": "调研纪要",
+      "title": "AceCamp｜DeepSeek算力适配、Flash迭代与商业化调研",
+      "summary": "匿名专家判断，美国BIS限制令国内存量B/H系列GPU更紧张，DeepSeek等厂商将优先维持Flash后训练版本，大参数基座迭代可能放缓；昇腾950DT量产后训练适配或需3—4个月，瓶颈包括有效算力利用率、故障回滚、断点续训和异构集群稳定性。专家还称算力成本可能促使C端收费/限额并把资源向B端倾斜，同时下调2027年ARR预期。上述均为渠道判断，DeepSeek未公开确认收费、ARR或训练路线。",
+      "why": "这篇纪要把中国模型竞争的约束从单卡性能推进到训练稳定性、价格和数据闭环，适合形成待验证框架。",
+      "source": "AceCamp匿名专家纪要",
+      "url": "https://www.acecamptech.com/article/detail/70569841",
+      "publishedAt": "2026-12-02",
+      "evidence": "已逐字读取全文；单一样本，无合同、客户名单、财务底稿或公司确认。与DeepInfer官方开源信息及公开模型节奏交叉，但商业化数字无法独立核验。",
+      "tags": ["调研纪要", "AceCamp", "DeepSeek", "国产算力", "商业化"],
+      "research": {
+        "meetingDate": "2026-12-02",
+        "savedAt": "2026-12-02T13:17:04+08:00",
+        "updatedAt": "2026-12-02T13:17:12+08:00",
+        "sample": "匿名大模型产业专家；单一样本，未披露公司身份、订单、财务底稿或客户名单",
+        "topics": [
+          {"heading": "核心结论", "bullets": ["Flash后训练版本或维持1—2个月迭代，大基座放缓", "国产训练卡适配与商业化定价成为共同约束"]},
+          {"heading": "数据口径", "bullets": ["950DT适配3—4个月、算力缓解4—6个月均为专家估计", "ARR下调与C端收费未获公司确认"]},
+          {"heading": "分歧/反证", "bullets": ["官方DeepInfer已支持Ascend 950离线推理，但完整服务组件未开源", "推理适配不等同大规模预训练稳定可用"]},
+          {"heading": "待验证", "bullets": ["DeepSeek官方价格/额度调整", "950DT实际量产、集群MFU、故障率和训练回滚数据"]}
+        ]
+      }
+    },
+    {
+      "id": "acecamp-domestic-ai-chip-hbm-20261202",
+      "category": "调研纪要",
+      "title": "AceCamp｜国产算力芯片出货、HBM成本与供应链调研",
+      "summary": "匿名供应链专家把2026年国产算力芯片出货预期下调至不足100万颗，2027年约250万颗；称HBM现货价格超过100美元/GB、约占BOM 45%，客户只能接受部分涨价，2027年物料缺口约30%。专家判断训练需求仍强，但国产卡当前以推理和后训练为主，1.5T参数预训练可能需要万卡、约2.5PB HBM。数字缺少订单和采购凭证，且对HBM供给、良率和软件生态的假设高度敏感。",
+      "why": "HBM成本和交付决定国产算力的收入、毛利与训练可用性，也是中国模型迭代节奏的上游约束。",
+      "source": "AceCamp匿名供应链专家纪要",
+      "url": "https://www.acecamptech.com/article/detail/70569900",
+      "publishedAt": "2026-12-02",
+      "evidence": "已逐字读取全文；所有出货、价格、BOM、缺口与客户需求为专家估算，未取得采购合同、原厂报价或公司指引。",
+      "tags": ["调研纪要", "AceCamp", "国产算力", "HBM", "供应链"],
+      "research": {
+        "meetingDate": "2026-12-02",
+        "savedAt": "2026-12-02T13:16:20+08:00",
+        "updatedAt": "2026-12-02T13:16:27+08:00",
+        "sample": "匿名国产算力芯片供应链专家；单一样本，未披露厂商、客户及订单底稿",
+        "topics": [
+          {"heading": "核心结论", "bullets": ["2026交付下调但2027需求判断仍强", "HBM成本侵蚀毛利并限制交付"]},
+          {"heading": "数据口径", "bullets": ["2027约250万颗、HBM占BOM约45%、缺口约30%均为估算", "万卡/2.5PB为1.5T模型训练粗略推算"]},
+          {"heading": "分歧/反证", "bullets": ["需求强不等于实际交付，客户涨价接受度有限", "HBM在2027下半年回落的判断与OEM样本的四季度末拐点不同"]},
+          {"heading": "待验证", "bullets": ["芯片实际交付与良率", "HBM原厂合同价、国产卡集群利用率和毛利率"]}
+        ]
+      }
+    },
+    {
+      "id": "acecamp-ai-server-oem-pricing-20261202",
+      "category": "调研纪要",
+      "title": "AceCamp｜AI服务器OEM价格、交期与利润率调研",
+      "summary": "匿名OEM专家称AI服务器交期可达36周，GB300在2026年8月因存储部分涨价约40%而带动整柜价格约涨20%；B300从约50万美元升至60万—65万美元仍有NeoCloud客户抢购。专家把毛利改善更多归因于企业客户结构和交付溢价，而非存储成本下降，并预计HBM价格到2027年四季度末才可能回落、OEM利润率最早在2027年中出现季节性回调。样本未披露OEM、订单或合同。",
+      "why": "这解释了AI硬件需求如何通过交期与客户结构传导至OEM利润，也为“存储涨价必然压低整机毛利”提供反证。",
+      "source": "AceCamp匿名AI服务器OEM专家纪要",
+      "url": "https://www.acecamptech.com/article/detail/70569899",
+      "publishedAt": "2026-12-02",
+      "evidence": "已逐字读取全文；价格、交期、BOM与利润率均为单一渠道样本，未获得订单、发票或OEM财报分项验证。",
+      "tags": ["调研纪要", "AceCamp", "AI服务器", "OEM", "HBM"],
+      "research": {
+        "meetingDate": "2026-12-02",
+        "savedAt": "2026-12-02T13:15:52+08:00",
+        "updatedAt": "2026-12-02T13:16:00+08:00",
+        "sample": "匿名AI服务器OEM产业专家；单一样本，未披露公司、客户或订单底稿",
+        "topics": [
+          {"heading": "核心结论", "bullets": ["交期与NeoCloud溢价支撑短期利润率", "存储约占GB整柜BOM一半，成本最终向客户传导"]},
+          {"heading": "数据口径", "bullets": ["36周交期、20%整柜涨价、50万至65万美元为专家样本", "HBM拐点与利润率时间均为预测"]},
+          {"heading": "分歧/反证", "bullets": ["大型云厂议价更强，不接受同等溢价", "HBM降价会同时压低成本和终端售价，利润影响非单向"]},
+          {"heading": "待验证", "bullets": ["Dell/Lenovo等ISG毛利与交期", "HBM合同价、NeoCloud订单质量和应收风险"]}
+        ]
+      }
+    }
+  ],
+  "marketDashboard": {
+    "tradeDate": "2026-12-02",
+    "snapshot": [
+      {"label": "纳斯达克综合指数", "displayValue": "24,689.01", "change": -0.45, "displayChange": "-0.45%", "note": "12月2日常规收盘"},
+      {"label": "标普500", "displayValue": "7,401.26", "change": -0.04, "displayChange": "-0.04%", "note": "12月2日常规收盘"},
+      {"label": "道琼斯工业指数", "displayValue": "51,257.32", "change": 0.63, "displayChange": "+0.63%", "note": "12月2日常规收盘"},
+      {"label": "SOX", "displayValue": "9,615.15", "change": -2.71, "displayChange": "-2.71%", "note": "Nasdaq历史页终值；概览页盘中快照有冲突"},
+      {"label": "美国10年期国债收益率", "displayValue": "约5.08%", "change": 3, "displayChange": "约+3bp", "note": "12月2日纽约收盘附近"}
+    ],
+    "snapshotNote": "最近完整交易日为2026-12-02。SOX采用Nasdaq历史页的收盘终值；其他公开页面存在盘中快照差异。成交量相对20日均量、全市场ETF申赎未取得一致免费终值。",
+    "performance": [
+      {"name": "SOX", "changePct": -2.71},
+      {"name": "纳斯达克", "changePct": -0.45},
+      {"name": "标普500", "changePct": -0.04},
+      {"name": "道指", "changePct": 0.63},
+      {"name": "恒生科技", "changePct": -1.3},
+      {"name": "创业板", "changePct": 0.62},
+      {"name": "KOSPI", "changePct": 1.22},
+      {"name": "台湾加权", "changePct": -0.69}
+    ],
+    "movers": [
+      {"symbol": "MDB", "name": "MongoDB", "session": "常规", "asOf": "2026-12-02 16:00 ET", "changePct": -19.38, "relativeVolume20d": null, "volumeNote": "未取得可复核20日量比", "catalyst": "虽营收超预期并上调全年指引，但净新增客户降至约1,300、Q4增速指引放缓", "url": "https://investors.mongodb.com/financial-information/quarterly-results"},
+      {"symbol": "NVDA", "name": "NVIDIA", "session": "常规", "asOf": "2026-12-02 16:00 ET", "changePct": -3.09, "relativeVolume20d": null, "volumeNote": "公开成交量为全天量，未换算20日比", "catalyst": "国会对芯片流向中国的调查与SOX整体回落压制股价", "url": "https://investor.nvidia.com/"},
+      {"symbol": "CRM", "name": "Salesforce", "session": "盘后", "asOf": "2026-12-02 18:00 ET附近", "changePct": -11, "relativeVolume20d": null, "volumeNote": "盘后涨跌以常规收盘为基准；不以全天量冒充盘后量比", "catalyst": "Q4收入和调整后EPS指引低于一致预期", "url": "https://investor.salesforce.com/financials/default.aspx"},
+      {"symbol": "SNOW", "name": "Snowflake", "session": "盘后", "asOf": "2026-12-02 17:30 ET附近", "changePct": 10.6, "relativeVolume20d": null, "volumeNote": "盘后涨跌以常规收盘为基准；未取得盘后独立量比", "catalyst": "产品收入增长45%、上调全年指引并扩大微软Azure合作", "url": "https://investors.snowflake.com/events-and-presentations/event-details/2026/Snowflake-Q3-FY27-Earnings/default.aspx"}
+    ],
+    "selectionNote": "选择绝对涨跌约5%以上或对半导体/软件资金面有代表性的公司；盘后与常规分组，relativeVolume20d缺失时保持null，不写“放量”或“净流入”。",
+    "sources": [
+      {"name": "Nasdaq SOX Historical", "url": "https://www.nasdaq.com/market-activity/index/sox/historical"},
+      {"name": "AP Markets", "url": "https://apnews.com/hub/financial-markets"},
+      {"name": "Salesforce IR", "url": "https://investor.salesforce.com/financials/default.aspx"},
+      {"name": "Snowflake IR", "url": "https://investors.snowflake.com/events-and-presentations/event-details/2026/Snowflake-Q3-FY27-Earnings/default.aspx"}
+    ]
+  },
+  "sourceChecks": [
+    {"name": "OpenAI及核心团队", "status": "已检查/有独立测评", "url": "https://openai.com/news/", "note": "检查近24小时并回查7天；官方模型发布说明无新增，收录AISI对GPT-6系列的独立网络安全测评。"},
+    {"name": "Tibo @thsottiaux", "status": "已检查/原帖受限", "url": "https://x.com/thsottiaux", "note": "检查近24小时原帖、回复与7天回查；X未稳定返回完整原帖，未用搜索摘要扩写。OpenAI Release Notes未见新的额度生效公告。"},
+    {"name": "Anthropic及核心团队", "status": "已检查/已收录", "url": "https://www.anthropic.com/news", "note": "产品页与AWS公告交叉，收录Claude Managed Agents for Bedrock公共预览；Claude Duet产品页未见额外更新。"},
+    {"name": "DeepSeek", "status": "已检查/无新模型", "url": "https://github.com/deepseek-ai", "note": "检查官网、GitHub、Hugging Face、API与DeepInfer；近24小时未见新模型/小版本。DeepInfer公开更新日期为11月28日，不误写成12月2日新发布。"},
+    {"name": "MiniMax", "status": "已检查/无新模型", "url": "https://github.com/MiniMax-AI", "note": "检查官网、GitHub、Hugging Face与API；近24小时仅见代码仓库活动，未见新模型卡或价格变化。"},
+    {"name": "Qwen", "status": "已检查/无新模型", "url": "https://huggingface.co/Qwen", "note": "检查官网、GitHub、Hugging Face与API；近期活动为DMTP论文，未发现新模型或小版本发布。"},
+    {"name": "Kimi", "status": "已检查/无新模型", "url": "https://github.com/MoonshotAI", "note": "检查官网、GitHub/Hugging Face与API；近24小时未发现可核验的新模型、模型卡或价格变更。"},
+    {"name": "GLM/Z.ai", "status": "已检查/无新模型", "url": "https://github.com/THUDM", "note": "检查官网、GitHub/Hugging Face与API；公开仓库最近显著更新在11月，近24小时无新模型。"},
+    {"name": "StepFun", "status": "已检查/72小时持续跟踪", "url": "https://www.stepfun.com/step-5", "note": "继续跟踪Step 5正式版；Artificial Analysis、CodeRouter与Plotly昨日结果已收录，今日未发现达到复现门槛的新独立评测，不重复条目。"},
+    {"name": "Amazon Ergo", "status": "已检查/72小时持续跟踪", "url": "https://aws.amazon.com/ai/generative-ai/ergo/", "note": "继续检查官方模型卡及独立复测；只见公司基准和转述，未找到新增可复现真实任务测评，未新增条目。"},
+    {"name": "Artificial Analysis/Epoch/METR", "status": "已检查/无新增可收录", "url": "https://artificialanalysis.ai/", "note": "检查Step 5、Ergo及近72小时模型；未见Epoch或METR新报告。榜单快照不等同可复现实测。"},
+    {"name": "last30days", "status": "已执行/部分覆盖", "url": "https://github.com/mvanhorn/last30days-skill", "note": "固定提交832d095、v3.28.1、Python3.12.16；按计划仅跑Reddit/YouTube/HN/GitHub、days=1、no-browser-cookies。HN/GitHub无结果，Reddit 403，yt-dlp不可用导致YouTube跳过；不能据此声称平台无讨论。"},
+    {"name": "Gavin Baker", "status": "已检查/原始讲话缺失", "url": "https://www.ubs.com/global/en/investment-bank/conferences/global-tech-ai-conference.html", "note": "确认12月2日UBS Global Tech & AI Conference炉边谈话议程，但未找到主办方、本人与主持人公开音视频、字幕或文字稿，未扩写观点；Boston论坛原始讲话仍缺失。"},
+    {"name": "Brad Gerstner/Altimeter", "status": "已检查/无可核验新增", "url": "https://x.com/altcap", "note": "检查本人、Altimeter、BG2及公开播客；近24小时未见新的原始长访谈或材料。"},
+    {"name": "Sarah Guo", "status": "已检查/无可核验新增", "url": "https://x.com/saranormous", "note": "检查本人、Conviction与No Priors；未发现近24小时新的可核验长文或访谈。"},
+    {"name": "Elad Gil", "status": "已检查/无可核验新增", "url": "https://x.com/eladgil", "note": "检查本人网站、X及公开播客；未发现近24小时新的原始长文或访谈。"},
+    {"name": "Sundar Pichai/Andy Jassy访谈", "status": "已检查/无新本人长访谈", "url": "https://www.youtube.com/", "note": "跨平台回查7天；AWS re:Invent公司公告不冒充Jassy本人新访谈，未重复旧Pichai内容。"},
+    {"name": "The Information", "status": "已检查/付费墙受限", "url": "https://www.theinformation.com/", "note": "检查免费标题、导语与公开部分；未绕过订阅墙。仅有线索不作为确认事实，重要财报改用公司IR和Reuters交叉。"},
+    {"name": "FUNDA AI", "status": "已检查/公开预览", "url": "https://fundaai.substack.com/archive", "note": "检查Archive、首页公开段落与公开X线索；最新可见Snowflake预览与既有Physical AI文章，订阅正文未读，不作为独立测评。"},
+    {"name": "Elon Musk本人X", "status": "已检查/原帖受限", "url": "https://x.com/elonmusk", "note": "检查科技/宏观相关公开线索；未稳定读取完整原帖，不以索引摘要冒充本人原话。"},
+    {"name": "SpaceX官方X/官网", "status": "已检查/无可核验新增", "url": "https://x.com/SpaceX", "note": "与Elon个人来源分开检查；未见新的正式季度业绩或与本期TMT相关公告。"},
+    {"name": "Ara Kharazian", "status": "已检查/无新文章", "url": "https://econlab.substack.com/", "note": "检查Econ Lab、作者页及公开社媒；近24小时无新文章。旧Ramp样本不外推全体美国企业。"},
+    {"name": "Ramp AI Index", "status": "已检查/无新月度更新", "url": "https://ramp.com/data/ai-index", "note": "最新仍为11月更新，未发现12月2日方法或样本修订。"},
+    {"name": "Coatue", "status": "已检查/无可核验新增", "url": "https://www.coatue.com/c/takes", "note": "检查Takes、Public Markets Update及公开社媒互链；近24小时未见新原文。"},
+    {"name": "Apollo", "status": "已检查/已收录", "url": "https://www.apollo.com/institutional/insights-news/insights/daily-spark", "note": "收录12月2日Daily Spark的AI资本开支风险情景；明确为机构模型推演。"},
+    {"name": "美国主要科技公司财报/IR", "status": "已检查/2家收录", "url": "https://www.sec.gov/edgar/search/", "note": "逐一检查Apple、Microsoft、Alphabet、Amazon、Meta、NVIDIA、Tesla、IBM、Oracle、Netflix、TI、Lam、AMD、Intel、Broadcom、Micron、SNDK、AXTI及当日软件财报；收录Salesforce、Snowflake。其他未见当日正式业绩发布。"},
+    {"name": "中国政策", "status": "已检查/已收录", "url": "https://www.pbc.gov.cn/", "note": "检查央行、金融监管、证监会、财政部官方；收录央行11月工具投放，监管案例未作为宏观增量。"},
+    {"name": "战争与政治", "status": "已检查/已收录", "url": "https://apnews.com/hub/world-news", "note": "检查美伊/胡塞、俄乌、中美与美国政治近24小时；区分空袭事实、制裁实施、谈判与政府表态。"},
+    {"name": "Wind/市场图表", "status": "工具未暴露/使用公开源", "url": "https://www.nasdaq.com/market-activity/index/sox/historical", "note": "Wind已安装但本会话未暴露可调用工具。公开源未取得SOX、CSP、IGV与10Y完整同日历史序列，因此按规则省略整个重点趋势栏目，只保留快照、当日涨跌和异动。"},
+    {"name": "美国市场数据", "status": "已检查/有口径缺口", "url": "https://www.nasdaq.com/market-activity/index/sox/historical", "note": "指数、利率、盘后异动已核验；SOX概览页与历史页盘中/终值有冲突，采用历史页。20日量比、ETF申赎缺失。"},
+    {"name": "亚洲市场数据", "status": "已检查/部分流量缺口", "url": "https://www.hkex.com.hk/", "note": "逐一检查A股、港股、日本、韩国、台湾最近完整交易日；取得南向与韩国外资，台湾外资终值缺失，日本仅保留周频规则。"},
+    {"name": "Cubox AceCamp", "status": "已连接/列表分页完成/精读3篇", "url": "https://www.acecamptech.com/", "note": "2026-12-02普通与归档分别分页至nextCursor=null，共核验16篇AceCamp卡片、归档0篇，按ID/URL去重；逐字读取DeepSeek、国产算力芯片、AI服务器OEM三篇。未读全文的13篇不扩写，不读取批注或平台AI摘要，不改变收藏/已读/归档状态。"}
+  ],
+  "updatedAt": "2026-12-03T08:36:07+08:00"
+}
