@@ -1,6 +1,11 @@
 {
-  "latest": "2026-12-02",
+  "latest": "2026-12-03",
   "archive": [
+    {
+      "date": "2026-12-03",
+      "updated_at": "2026-12-03T08:36:07+08:00",
+      "title": "AISI独立评测GPT-6网络攻击能力；Claude Managed Agents进入Bedrock；Snowflake强、Salesforce指引弱，SOX跌2.71%，AceCamp精读3篇。"
+    },
     {
       "date": "2026-12-02",
       "updated_at": "2026-12-02T08:41:32+08:00",
