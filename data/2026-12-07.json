@@ -1,0 +1,741 @@
+{
+  "date": "2026-12-07",
+  "title": "AI Tracker日报｜MiniMax M4与Qwen4首轮复核；密码迁移提前；SOX跌6.40%",
+  "reportType": "daily",
+  "intro": "过去一个周末，模型竞争同时出现“前沿能力上行”和“可靠性/部署约束暴露”：MiniMax M4在独立榜单进入高位但延迟、冗长和权重可得性仍是短板；Qwen4以低激活参数换取高吞吐，却在小样本真实审计任务中出现明显幻觉。安全侧，OpenAI与Anthropic将后量子迁移提前。市场侧，弱就业压低长端利率但未阻止半导体集中去风险。",
+  "coverage": "覆盖2026-12-04 08:25至2026-12-07 08:30（Asia/Shanghai），优先最近24小时并回查7天漏项；市场使用12月4日各地最近完整交易日。AceCamp仅对12月4—6日限定来源列表只读检查并分页到底。",
+  "takeaways": [
+    "MiniMax M4在Artificial Analysis得47分，但max档首token约63秒、单任务16.6分钟且权重尚未开放；能力、成本与可复现性须分开判断。",
+    "Qwen4-35B-A3B开放权重后体现高吞吐和低价优势；独立银行流水审计小样本却出现多条虚构结论，构成重要反证。",
+    "OpenAI与Anthropic因未公开模型发现底层数学弱点，将内部后量子迁移目标提前至2027年上半年；官方明确并非NIST算法被攻破。",
+    "12月4日SOX跌6.40%、纳指跌2.37%，冲击集中于大型科技与半导体；10年美债虽降6bp至约5.02%，折现率压力仍高。"
+  ],
+  "sectionOverviews": {
+    "technology": {
+      "summary": "本期技术主线是新模型发布后的首轮“能力—成本—可靠性”拆解。MiniMax M4凭独立综合分进入前沿梯队，但其首包延迟、输出冗长和权重未开放限制私有化验证；Qwen4-35B-A3B以3B激活参数提供高吞吐和低价，却在一个公开审计任务中表现出明显幻觉。OpenAI与Anthropic的密码学联合声明则提示，AI能力外溢正在把安全基础设施迁移提前。",
+      "points": [
+        "变化：M4与Qwen4进入发布后72小时独立评测阶段，官方自测、AA统一基准和开发者失败案例已分栏标注。",
+        "分歧/反证：M4尚缺公开权重和Epoch/METR交叉验证；Qwen4失败案例只有三次、单任务和量化模型，不能外推通用能力。",
+        "观察：M4权重与API稳定性、Qwen4更多真实任务复现、密码学声明的后续技术说明、NVIDIA年报和内控整改。"
+      ]
+    },
+    "markets": {
+      "summary": "弱就业数据压低美国长端收益率并推动原油回落，但科技股并未受益：SOX单日跌6.40%，纳指跌2.37%，而标普上涨家数仍多于下跌家数，显示风险释放集中在大型科技和半导体。亚洲日韩台同步大跌，全球AI硬件风险重定价向供应链传导。中国周末未核验到新增总量政策，关键仍是既有政策实际投放与融资成本。",
+      "points": [
+        "变化：10年美债约5.02%、日降6bp，WTI与Brent均跌约1.4%，但SOX重挫。",
+        "分歧/反证：市场宽度好于指数；缺少统一可靠的20日成交量比、ETF申赎和亚洲日频外资数据，不能把价格下跌直接写成特定资金净流出。",
+        "观察：NVIDIA 10-K、就业后美联储定价、亚洲半导体成交持续性、中国社融与科技融资利率。"
+      ]
+    },
+    "research": {
+      "summary": "限定AceCamp列表对12月4—6日普通与归档收藏均已分页到底，普通端分别返回11、9、3篇，归档端为0；本期从刚核验ID中实读6篇、精选3篇。渠道材料共同指向AI基础设施约束从GPU扩展到电力、并网和光器件，同时远程访问监管可能增加海外数据中心交付不确定性。所有结论均来自匿名单一样本，未被公司合同或公告充分验证。",
+      "points": [
+        "变化：Neocloud瓶颈更多转向电力/设备配套；800G相干光需求向跨数据中心场景扩展。",
+        "分歧/反证：需求增速、供应商份额、订单金额和合同归责均为专家估计，缺少公司原始材料；远程访问政策范围尚未独立核验。",
+        "观察：2027年算力长约价格、并网周期、1.6T相干光量产、国产光模块认证、远程访问规则正式解释。"
+      ]
+    }
+  },
+  "items": [
+    {
+      "id": "minimax-m4-72h-aa-20261207",
+      "category": "独立测评",
+      "title": "MiniMax M4发布后72小时复核：AA 47分，但高延迟、冗长与权重未开放仍是约束",
+      "summary": "MiniMax官方仓库显示M4为2.74T总参数、66B激活、1M上下文的多模态模型，并称权重“即将发布”；截至12月7日尚无公开权重。Artificial Analysis在默认max档测得综合指数47、首token约63.32秒、输出约150 token/s、单任务约16.6分钟、成本约1.74美元；总输出约1.43亿token，显著高于其中位数。",
+      "why": "模型能力已进入前沿梯队，但真实部署的首包时延、输出冗长度与权重可得性会直接影响代理任务成本、私有化验证与商业转化。",
+      "source": "MiniMax官方GitHub；Artificial Analysis独立测评",
+      "url": "https://artificialanalysis.ai/models/minimax-m4",
+      "publishedAt": "2026-12-05",
+      "evidence": "官方规格与独立测评分开记录；AA的分数、时延和成本来自其统一口径，尚未获得Epoch/METR或可复现开源权重测试交叉验证。",
+      "tags": [
+        "独立测评",
+        "MiniMax",
+        "中国模型",
+        "72小时跟踪",
+        "成本",
+        "局限"
+      ],
+      "archiveSummary": "M4独立指数47，但max档首token约63秒且输出冗长；权重仍未开放，私有化和可复现实测暂缺。"
+    },
+    {
+      "id": "qwen4-35b-a3b-aa-20261207",
+      "category": "模型发布",
+      "title": "Qwen4-35B-A3B开放权重：小激活参数换取高吞吐，AA综合25分",
+      "summary": "Qwen于12月4日开放Qwen4-35B-A3B权重，采用Apache 2.0许可、35B总参数/3B激活，并支持约1M上下文。Artificial Analysis以Xhigh档测得综合指数25、首token约19.54秒、输出约232 token/s、单任务约14.7分钟、成本约0.55美元；其API报价口径为输入0.06美元、输出0.36美元/百万token。",
+      "why": "3B激活使本地和低成本推理更具吸引力，但能力上限、长链任务可靠性与极长上下文真实性仍需按任务而非只看吞吐判断。",
+      "source": "Qwen官方GitHub/Hugging Face；Artificial Analysis",
+      "url": "https://github.com/QwenLM/Qwen4",
+      "publishedAt": "2026-12-04",
+      "evidence": "官方开放方式与AA独立测评可核验；AA页面将测试档标为Xhigh，而模型规格页默认档为high，比较时保留该档位差异。",
+      "tags": [
+        "模型发布",
+        "Qwen",
+        "中国模型",
+        "开源权重",
+        "独立测评",
+        "72小时跟踪"
+      ],
+      "archiveSummary": "Qwen4-35B-A3B以3B激活实现高吞吐和低API价，但AA综合仅25分，能力与部署优势需分开看。"
+    },
+    {
+      "id": "qwen4-bank-statement-failure-20261206",
+      "category": "独立测评",
+      "title": "Qwen4独立失败案例：小样本银行流水审计出现大量虚构结论",
+      "summary": "一名开发者在RTX 5060 Ti 16GB上，以同一提示词、CSV、temperature 0.7、high reasoning和Python/pandas工具，对Qwen4-35B-A3B NVFP4进行3次银行流水审计。其报告称信任分8/20、总额仅1/3次正确、13个陷阱平均识别8个，并且每次出现4—6条虚构判断；单次约33秒、约3,500输出token。",
+      "why": "该结果提供了“高吞吐不等于可靠审计”的反证，对企业自动化尤其重要；但不能从单一任务、三次运行和量化模型外推通用能力。",
+      "source": "Reddit r/LocalLLM开发者可复现实测",
+      "url": "https://www.reddit.com/r/LocalLLM/comments/1yem5rq/qwen4_35b_a3b_is_fast_its_also_wrong_most_of_the/",
+      "publishedAt": "2026-12-06",
+      "evidence": "公开帖给出硬件、量化、温度、推理档与任务设置；未提供完整独立复现，且仅3次运行，结果与AA通用基准不可直接合并。",
+      "tags": [
+        "独立测评",
+        "Qwen",
+        "失败案例",
+        "开发者体验",
+        "局限"
+      ],
+      "archiveSummary": "开发者三次量化模型审计测试均出现虚构结论；任务与样本很窄，但构成对高吞吐叙事的重要反证。"
+    },
+    {
+      "id": "openai-anthropic-cryptography-20261205",
+      "category": "产业链新闻",
+      "title": "OpenAI与Anthropic联合提示密码学风险，将后量子迁移目标提前至2027年上半年",
+      "summary": "OpenAI与Anthropic在12月5日分别发布联合声明：双方未公开的模型在独立工作中发现了底层数学弱点，因而加速内部后量子密码迁移，目标为2027年上半年完成、关键系统更早。两家公司同时明确，这并非对NIST后量子算法的突破，也不代表现有公钥体系已出现即时、可利用的普遍威胁。",
+      "why": "安全能力外溢会把证书、密钥管理、身份和软件供应链改造从长期规划拉向近期预算，但不应把风险沟通写成“现有加密已被破解”。",
+      "source": "OpenAI与Anthropic官方联合声明",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "publishedAt": "2026-12-05",
+      "evidence": "两家公司官方原文相互印证；方法、具体弱点和模型细节因安全限制未披露，外部无法独立复现。",
+      "tags": [
+        "产业链新闻",
+        "OpenAI",
+        "Anthropic",
+        "网络安全",
+        "后量子密码"
+      ],
+      "archiveSummary": "两家公司因未公开模型发现底层数学弱点而提前后量子迁移，但明确未攻破NIST标准或形成即时普遍威胁。"
+    },
+    {
+      "id": "nvidia-10k-extension-controls-20261204",
+      "category": "产业链新闻",
+      "title": "NVIDIA申请延后提交年报，披露财务报告内部控制重大缺陷",
+      "summary": "NVIDIA于12月4日提交Form 12b-25，申请将年报提交期限延长5个日历日，并披露财务报告内部控制存在重大缺陷。公司尚未表示历史财务报表需要重述；市场当日股价下跌约7.81%，但价格反应不能替代对缺陷范围与整改进度的核验。",
+      "why": "内部控制问题提高财报可见度折价，也会影响AI硬件供应链的风险偏好；真正关键是后续10-K、审计意见和是否出现历史更正。",
+      "source": "NVIDIA监管文件",
+      "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/d6bec06a-7276-4e4e-bd57-e81cd41ea637.pdf",
+      "publishedAt": "2026-12-04",
+      "evidence": "监管文件可核验延期和重大缺陷；尚无文件支持“已发现财务错报”或“需要重述”的结论。",
+      "tags": [
+        "产业链新闻",
+        "NVIDIA",
+        "半导体",
+        "公司治理",
+        "监管文件"
+      ],
+      "archiveSummary": "NVIDIA申请年报延期并披露内控重大缺陷；目前未确认历史错报，后续10-K与审计意见是核心观察点。"
+    },
+    {
+      "id": "samsara-fy2027q3-20261203",
+      "category": "产业链新闻",
+      "title": "Samsara FY2027 Q3财报（截至2026-10-31）",
+      "summary": "季度收入5.412亿美元、同比增长30%，ARR 22.631亿美元、同比增长30%，净新增ARR 1.383亿美元、同比增长32%。GAAP经营利润4,520万美元、经营利润率8%，自由现金流5,700万美元、利润率11%。公司指引Q4收入5.47亿—5.49亿美元、全年20.75亿—20.77亿美元。",
+      "why": "收入、ARR与利润率同步改善支持工业物联网和AI软件商业化，但“Agent Studio使用量环比13倍”属于公司披露的产品采用指标，不能等同收入贡献。",
+      "source": "Samsara官方财报/SEC",
+      "url": "https://www.sec.gov/Archives/edgar/data/1642896/000162828026077098/samsaraepr-q32027.htm",
+      "publishedAt": "2026-12-03",
+      "evidence": "实际业绩和公司指引来自官方文件；本次未获得一致预期的统一免费口径，因此不写“超预期”。",
+      "tags": [
+        "产业链新闻",
+        "财报",
+        "软件",
+        "Samsara",
+        "AI商业化"
+      ],
+      "archiveSummary": "Samsara收入与ARR均增30%、GAAP经营利润转强；产品使用量增速仍需转换为可验证的收入贡献。"
+    },
+    {
+      "id": "guidewire-fy2027q1-20261203",
+      "category": "产业链新闻",
+      "title": "Guidewire FY2027 Q1财报（截至2026-10-31）",
+      "summary": "季度收入3.814亿美元、同比增长15%，订阅与支持收入2.877亿美元、增长29%，许可收入下降28%；ARR为12.62亿美元。GAAP经营利润3,170万美元、稀释EPS 0.42美元。Q2收入指引4.03亿—4.09亿美元，全年收入16.98亿—17.18亿美元。待完成的hyperexponential并购影响与独立口径分列。",
+      "why": "保险核心系统向订阅迁移继续兑现，但许可业务下滑和并购后的ARR、利润、现金流口径变化会影响增长质量判断。",
+      "source": "Guidewire官方财报",
+      "url": "https://www.guidewire.com/about/press-center/press-releases/20261203/guidewire-announces-first-quarter-fiscal-year-2027-financial-results",
+      "publishedAt": "2026-12-03",
+      "evidence": "官方实际业绩、指引和并购初步影响可核验；并购尚待完成，不能把预估贡献写进已实现业绩。",
+      "tags": [
+        "产业链新闻",
+        "财报",
+        "软件",
+        "Guidewire",
+        "云"
+      ],
+      "archiveSummary": "Guidewire订阅支持收入增29%，许可收入下滑；并购预估贡献尚未实现，需与独立经营指引分开看。"
+    },
+    {
+      "id": "servicetitan-fy2027q3-20261203",
+      "category": "产业链新闻",
+      "title": "ServiceTitan FY2027 Q3财报（截至2026-10-31）",
+      "summary": "季度GTV 253亿美元、同比增长17%，收入2.96亿美元、增长19%，平台收入2.892亿美元、增长21%；GAAP经营亏损3,510万美元、利润率-11.9%，非GAAP经营利润3,990万美元、利润率13.5%，自由现金流5,460万美元。Q4收入指引2.94亿—2.96亿美元，全年11.52亿—11.54亿美元。",
+      "why": "垂直SaaS增长和现金生成改善，但GAAP仍亏损；Max产品采用量是领先指标，不能替代净收入留存和真实付费扩张。",
+      "source": "ServiceTitan官方财报",
+      "url": "https://investors.servicetitan.com/news-releases/news-release-details/servicetitan-announces-fiscal-third-quarter-financial-results-0",
+      "publishedAt": "2026-12-03",
+      "evidence": "实际、非GAAP和公司指引均来自官方财报；公司称Max季度末约500家、全年近800家，尚缺独立留存与ARPU验证。",
+      "tags": [
+        "产业链新闻",
+        "财报",
+        "软件",
+        "ServiceTitan",
+        "AI商业化"
+      ],
+      "archiveSummary": "ServiceTitan收入增19%、现金流改善但GAAP仍亏损；Max采用扩张需由留存和付费数据进一步验证。"
+    },
+    {
+      "id": "global-macro-20261204",
+      "category": "宏观点评",
+      "title": "海外宏观：就业降温压低长端利率，油价回落但科技折现率仍高",
+      "summary": "美国11月非农减少0.6万人、失业率4.0%，平均时薪环比增长0.2%；12月4日收盘附近2年期美债约4.86%、日变动接近0bp，10年期约5.02%、下降约6bp。WTI 2027年1月合约约83.15美元、Brent约91.63美元，分别跌约1.43%和1.41%；DXY约104.94、跌约0.10%。",
+      "why": "就业走弱缓和长端利率压力，但10年期仍在5%附近，TMT估值与融资成本尚未获得持续性宽松；油价回落仅提供边际缓冲。",
+      "source": "美国劳工统计局；公开市场收盘数据",
+      "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+      "publishedAt": "2026-12-04",
+      "evidence": "就业为BLS官方数据；利率、美元和原油使用同一收盘时段附近报价，并明确期货合约，未把盘中与收盘混写。",
+      "tags": [
+        "宏观点评",
+        "美债",
+        "就业",
+        "美元",
+        "原油"
+      ],
+      "archiveSummary": "美国非农转负、10Y降至约5.02%，但高实际融资成本仍压制TMT估值；油价回落只是边际缓冲。"
+    },
+    {
+      "id": "china-macro-20261207",
+      "category": "宏观点评",
+      "title": "中国宏观：周末未核验到新增总量工具，重点转向既有政策实际投放",
+      "summary": "截至12月7日08:30对央行、金融监管总局、证监会和财政部公开页面及索引回查，未核验到周末新增的重大总量工具。此前宣布的流动性后盾仍需区分“宣布、实施、额度与实际投放”，不能把债市风险处置安排写成无条件放水或股市直接增量资金。",
+      "why": "对TMT的传导取决于信用扩张和实际融资利率，而不是政策口号；后续应观察公开市场操作、社融结构和科技企业融资条件。",
+      "source": "中国人民银行等官方公开渠道",
+      "url": "https://www.pbc.gov.cn/",
+      "publishedAt": "2026-12-07",
+      "evidence": "官方公开页面与索引检查未发现可核验新工具；部分栏目抓取受限，因此表述为“未核验到”，而非断言没有政策更新。",
+      "tags": [
+        "宏观点评",
+        "中国政策",
+        "流动性",
+        "金融监管"
+      ],
+      "archiveSummary": "周末未核验到新增总量工具；既有流动性安排须按实施和投放判断，不能直接等同股市增量资金。"
+    },
+    {
+      "id": "us-market-20261204",
+      "category": "市场资金面",
+      "title": "美国市场：纳指跌2.37%、SOX跌6.40%，半导体遭集中去风险",
+      "summary": "12月4日标普500收7,297.07点、跌1.47%，纳指24,186.78点、跌2.37%，道指50,760.79点、跌0.77%，SOX 9,362.48点、跌6.40%。标普上涨家数仍多于下跌家数，显示冲击集中于大型科技与半导体；公开免费来源不足以可靠确认全市场20日成交量比、ETF申赎或期权净流。",
+      "why": "宽度好于指数但SOX重挫，说明并非全市场流动性枯竭，而是AI硬件风险溢价与个股事件共同触发的集中减仓。",
+      "source": "AP；Nasdaq SOX官方历史",
+      "url": "https://apnews.com/article/3bc4ddd96bd53fd0f3b81dafae86ad06",
+      "publishedAt": "2026-12-04",
+      "evidence": "指数收盘和SOX官方点位可核验；成交量、ETF流和融资数据缺乏一致免费口径，未用估算替代。",
+      "tags": [
+        "市场资金面",
+        "美股",
+        "SOX",
+        "半导体",
+        "科技股"
+      ],
+      "archiveSummary": "纳指跌2.37%、SOX跌6.40%，但标普上涨家数仍占优，风险减仓主要集中在大型科技与半导体。"
+    },
+    {
+      "id": "asia-market-20261204",
+      "category": "市场资金面",
+      "title": "亚洲市场：日韩台科技链同步下挫，A股与港股亦承压",
+      "summary": "12月4日上证综指约3,619.98点、跌1.20%，沪深300约4,005.79点、跌1.33%；恒指22,272.52点、跌1.17%；日经225报59,944.73点、跌2.70%；韩国KOSPI报5,241.55点、跌5.01%；台湾加权指数报40,963.46点、跌2.57%。各地均为当地最近完整交易日。",
+      "why": "韩国、台湾和日本跌幅更大，反映全球半导体风险重定价向亚洲供应链传导；但缺少统一可核验的日频外资与ETF流，不能直接断言资金净流出规模。",
+      "source": "亚洲交易所收盘汇总/公共广播",
+      "url": "https://newsonair.gov.in/most-asian-markets-end-low-european-indices-trading-up/",
+      "publishedAt": "2026-12-04",
+      "evidence": "指数点位与涨跌幅可交叉核对；未使用已停止披露的北向日频净流入，也未把供应商“主力流入”当全市场资金。",
+      "tags": [
+        "市场资金面",
+        "A股",
+        "港股",
+        "日本",
+        "韩国",
+        "台湾",
+        "半导体"
+      ],
+      "archiveSummary": "日韩台科技链跌幅显著高于A股港股，显示半导体风险重定价外溢；日频跨境资金口径仍有缺口。"
+    },
+    {
+      "id": "acecamp-neocloud-20261204",
+      "category": "调研纪要",
+      "title": "北美Neocloud渠道纪要：需求仍强，但电力与配套设施取代GPU成为首要瓶颈",
+      "summary": "一名匿名行业专家估计，当前训练/推理需求约40%/60%，2027年需求或增长50%—60%；头部客户长约价格相对稳定，小客户普通长约和现货价分别承压约10%和20%。专家称H系列利用率约90%、B系列约82%—83%，但判断2027年上半年仍紧、2028年资本开支可能回落。以上均为单一样本渠道判断。",
+      "why": "Neocloud的核心约束正从单纯GPU转向电力、并网、备用发电机、网络和HBM，决定扩产速度、资本强度与租价持续性。",
+      "source": "AceCamp授权收藏（匿名专家访谈）",
+      "url": "https://www.acecamptech.com/article/detail/70570019",
+      "publishedAt": "2026-12-04",
+      "evidence": "正文已从限定AceCamp列表实读；样本仅一名匿名专家，未见合同、客户订单或公司财务数据交叉验证。",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "Neocloud",
+        "GPU",
+        "数据中心"
+      ],
+      "archiveSummary": "单一专家称北美Neocloud需求仍强，但电力、并网和设备交付成为首要瓶颈，2028年资本开支或回落。",
+      "research": {
+        "meetingDate": "2026-12-04",
+        "savedAt": "2026-12-05T19:51:00+08:00",
+        "updatedAt": "2026-12-05T19:52:00+08:00",
+        "sample": "1名匿名北美Neocloud行业专家；非公司披露",
+        "topics": [
+          {
+            "heading": "需求与价格",
+            "bullets": [
+              "专家估计2027年需求增长50%—60%，推理占比已高于训练",
+              "头部客户长约稳定，小客户长约及现货价承压"
+            ]
+          },
+          {
+            "heading": "供给瓶颈与反证",
+            "bullets": [
+              "并网、电力审批和备用发电机周期长于GPU获取",
+              "利用率与需求增速均为专家估计，缺少合同与客户数据验证"
+            ]
+          },
+          {
+            "heading": "后续观察",
+            "bullets": [
+              "2027年上半年交付、B/Rubin利用率、长约续签价、2028年资本开支"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "acecamp-coherent-optics-20261205",
+      "category": "调研纪要",
+      "title": "海外相干光渠道纪要：800G增长集中于跨数据中心，供应短板仍在激光器与隔离器",
+      "summary": "一名匿名专家称800G相干光在2026年加速，Google与Meta需求较强，微软更多直接规划1.6T；应用以跨数据中心互联为主。专家估计Cisco与Ciena在800G市场占比较高，并认为激光器、隔离器短缺使系统交付较模块再滞后1—1.5年。中国厂商仍以送样为主，短期份额和量产时点不确定。",
+      "why": "相干光需求把AI集群扩张从机内/园区网络延伸到跨数据中心，但供应链价值量、认证周期和监管风险会决定国产厂商兑现节奏。",
+      "source": "AceCamp授权收藏（匿名专家访谈）",
+      "url": "https://www.acecamptech.com/article/detail/70570035",
+      "publishedAt": "2026-12-05",
+      "evidence": "正文已实读；订单金额、出货量和份额均为专家口径，未获Google、Meta、微软或供应商公告交叉确认。",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "光通信",
+        "800G",
+        "数据中心"
+      ],
+      "archiveSummary": "匿名专家称800G相干光以跨数据中心为主，激光器和隔离器限制系统交付；国产厂商仍在验证阶段。",
+      "research": {
+        "meetingDate": "2026-12-05",
+        "savedAt": "2026-12-06T11:26:00+08:00",
+        "updatedAt": "2026-12-06T11:27:00+08:00",
+        "sample": "1名匿名相干光行业专家；非公司披露",
+        "topics": [
+          {
+            "heading": "产品与客户",
+            "bullets": [
+              "800G在2026年加速，跨数据中心互联是主要场景",
+              "专家称Google、Meta需求较强，微软更多规划1.6T"
+            ]
+          },
+          {
+            "heading": "供应与分歧",
+            "bullets": [
+              "激光器、隔离器短缺可能延长系统交付",
+              "客户订单、份额和出货量均未获公司原始材料确认"
+            ]
+          },
+          {
+            "heading": "后续观察",
+            "bullets": [
+              "1.6T量产、lite coherent批量订单、国产厂商认证、监管限制"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "acecamp-us-remote-access-20261204",
+      "category": "调研纪要",
+      "title": "东南亚数据中心渠道纪要：美国远程访问规则或延长设备交付，合同损失归属仍待核验",
+      "summary": "一名匿名专家讨论美国11月下旬远程访问规则对东南亚数据中心的潜在影响，称部分设备可能面临更长交付周期，GDS当时尚未调整项目计划；专家判断多数合同按验收计费，设备限制导致的损失可能更多由云客户承担。该判断未获规则全文、公司合同或GDS公告验证，不能视作已落实影响。",
+      "why": "若远程运维和受控设备规则实质落地，可能影响海外数据中心建设周期与资本回报，但渠道推测必须与正式规则和合同条款分开。",
+      "source": "AceCamp授权收藏（匿名专家访谈）",
+      "url": "https://www.acecamptech.com/article/detail/70570015",
+      "publishedAt": "2026-12-04",
+      "evidence": "正文已实读；政策范围、实施时间和损失归属均缺少官方/合同证据，仅作为待核验风险线索。",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "数据中心",
+        "科技监管",
+        "东南亚"
+      ],
+      "archiveSummary": "渠道称美国远程访问规则可能延长东南亚设备交付，但政策范围、合同归责和公司实际调整均未获验证。",
+      "research": {
+        "meetingDate": "2026-12-04",
+        "savedAt": "2026-12-05T19:51:00+08:00",
+        "updatedAt": "2026-12-05T19:52:00+08:00",
+        "sample": "1名匿名数据中心行业专家；非公司披露",
+        "topics": [
+          {
+            "heading": "潜在影响",
+            "bullets": [
+              "部分受控设备或面临更长交付周期",
+              "专家称GDS当时尚未调整建设计划"
+            ]
+          },
+          {
+            "heading": "分歧与反证",
+            "bullets": [
+              "政策全文和适用范围未在纪要中充分验证",
+              "损失由云客户承担的判断缺少合同原文"
+            ]
+          },
+          {
+            "heading": "后续观察",
+            "bullets": [
+              "正式规则解释、设备清单、项目延误、云客户与IDC合同责任"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "marketDashboard": {
+    "tradeDate": "2026-12-04",
+    "snapshot": [
+      {
+        "label": "纳斯达克",
+        "displayValue": "24,186.78",
+        "change": -2.37,
+        "displayChange": "-2.37%",
+        "note": "美国常规交易收盘"
+      },
+      {
+        "label": "标普500",
+        "displayValue": "7,297.07",
+        "change": -1.47,
+        "displayChange": "-1.47%",
+        "note": "美国常规交易收盘"
+      },
+      {
+        "label": "道琼斯",
+        "displayValue": "50,760.79",
+        "change": -0.77,
+        "displayChange": "-0.77%",
+        "note": "美国常规交易收盘"
+      },
+      {
+        "label": "SOX",
+        "displayValue": "9,362.48",
+        "change": -6.4,
+        "displayChange": "-6.40%",
+        "note": "费城半导体指数官方收盘"
+      },
+      {
+        "label": "美国10年期国债",
+        "displayValue": "5.02%",
+        "change": -6,
+        "displayChange": "-6 bp",
+        "note": "12月4日收盘附近"
+      }
+    ],
+    "snapshotNote": "均为2026-12-04当地最近完整交易日/收盘附近口径；10年期收益率变动以基点表示，未与盘中报价混写。",
+    "performance": [
+      {
+        "name": "纳斯达克",
+        "changePct": -2.37
+      },
+      {
+        "name": "标普500",
+        "changePct": -1.47
+      },
+      {
+        "name": "道琼斯",
+        "changePct": -0.77
+      },
+      {
+        "name": "SOX",
+        "changePct": -6.4
+      },
+      {
+        "name": "上证综指",
+        "changePct": -1.2
+      },
+      {
+        "name": "恒生指数",
+        "changePct": -1.17
+      },
+      {
+        "name": "日经225",
+        "changePct": -2.7
+      },
+      {
+        "name": "KOSPI",
+        "changePct": -5.01
+      },
+      {
+        "name": "台湾加权",
+        "changePct": -2.57
+      }
+    ],
+    "movers": [
+      {
+        "symbol": "NVDA",
+        "name": "NVIDIA",
+        "session": "常规交易",
+        "asOf": "2026-12-04 16:00 ET",
+        "changePct": -7.81,
+        "relativeVolume20d": null,
+        "volumeNote": "未取得可靠20日量比；不写放量",
+        "catalyst": "申请延后提交年报并披露财务报告内部控制重大缺陷；尚未确认历史报表需要重述。",
+        "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/d6bec06a-7276-4e4e-bd57-e81cd41ea637.pdf"
+      },
+      {
+        "symbol": "S",
+        "name": "SentinelOne",
+        "session": "常规交易",
+        "asOf": "2026-12-04 16:00 ET",
+        "changePct": 19.98,
+        "relativeVolume20d": 3.8,
+        "volumeNote": "公开行情源估算约3.8倍20日均量",
+        "catalyst": "财报及300百万美元回购计划推动重估；公司口径与市场反应分开记录。",
+        "url": "https://s28.q4cdn.com/399982429/files/content_files/S-Q3-FY27-EPR-FINAL.pdf"
+      },
+      {
+        "symbol": "DOCU",
+        "name": "DocuSign",
+        "session": "常规交易",
+        "asOf": "2026-12-04 16:00 ET",
+        "changePct": 15.07,
+        "relativeVolume20d": 4,
+        "volumeNote": "公开行情源估算约4.0倍20日均量",
+        "catalyst": "季度结果与全年收入、ARR和IAM占比指引上调。",
+        "url": "https://investor.docusign.com/news-and-events/press-releases/news-details/2026/Docusign-Announces-Third-Quarter-Fiscal-2027-Financial-Results-Company-Increases-Fiscal-Year-2027-Guidance-for-Revenue-ARR-and-IAMs-Percentage-of-Total-ARR/default.aspx"
+      }
+    ],
+    "selectionNote": "动态选择绝对涨跌幅≥5%或量比≥1.5倍且有基本面催化的3家公司；量比仅在公开来源可核验时填写，成交量不等于净流入。",
+    "sources": [
+      {
+        "name": "AP美股收盘",
+        "url": "https://apnews.com/article/3bc4ddd96bd53fd0f3b81dafae86ad06"
+      },
+      {
+        "name": "Nasdaq SOX历史",
+        "url": "https://indexes.nasdaqomx.com/Index/History/SOX"
+      },
+      {
+        "name": "美国就业报告",
+        "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      },
+      {
+        "name": "亚洲市场汇总",
+        "url": "https://newsonair.gov.in/most-asian-markets-end-low-european-indices-trading-up/"
+      }
+    ]
+  },
+  "sourceChecks": [
+    {
+      "name": "OpenAI",
+      "status": "已检查",
+      "url": "https://openai.com/news/",
+      "note": "回查近24小时及7天；新增可核验内容为12月5日与Anthropic的密码学联合声明，未核验到新模型发布。"
+    },
+    {
+      "name": "Anthropic",
+      "status": "已检查",
+      "url": "https://www.anthropic.com/news",
+      "note": "官方声明与OpenAI交叉核验；未披露方法和具体弱点，未将安全限制内容外推。"
+    },
+    {
+      "name": "Tibo @thsottiaux",
+      "status": "访问受限",
+      "url": "https://x.com/thsottiaux",
+      "note": "独立检查公开原帖、回复和线程近24小时并回查7天；X原帖读取受限，官方Release Notes/定价页未交叉核验到新的套餐事实，未以索引摘要代替全文。"
+    },
+    {
+      "name": "DeepSeek",
+      "status": "已检查",
+      "url": "https://github.com/deepseek-ai",
+      "note": "官网、GitHub、Hugging Face公开索引回查7天；本窗口未核验到新模型或小版本，部分官网栏目抓取不稳定。"
+    },
+    {
+      "name": "MiniMax",
+      "status": "已检查",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "note": "持续跟踪M4发布后72小时；官方仓库仍称权重即将发布，AA已更新独立口径，Epoch/METR与开源可复现实测仍缺。"
+    },
+    {
+      "name": "Qwen",
+      "status": "已检查",
+      "url": "https://github.com/QwenLM/Qwen4",
+      "note": "核验Qwen4-35B-A3B官方权重、许可和框架支持；跟踪AA与开发者失败案例，保留推理档、量化和任务限制。"
+    },
+    {
+      "name": "Kimi",
+      "status": "已检查",
+      "url": "https://www.kimi.com/code/docs/en/kimi-code-desktop/changelog.html",
+      "note": "官网产品页、Code Desktop/CLI和Kimi Work更新记录回查7天；未核验到12月7日新模型发布。"
+    },
+    {
+      "name": "GLM / Z.ai",
+      "status": "已检查",
+      "url": "https://z.ai/blog",
+      "note": "官网、开发文档、GitHub/Hugging Face及AA公开页回查；未核验到本窗口新模型，GLM-5.4后续独立实测仍不足。"
+    },
+    {
+      "name": "StepFun",
+      "status": "已检查",
+      "url": "https://github.com/stepfun-ai",
+      "note": "官网、GitHub/Hugging Face与公开测评回查；未核验到新版本，继续跟踪Step 5独立复测。"
+    },
+    {
+      "name": "其他中国模型公司",
+      "status": "已检查",
+      "url": "https://huggingface.co/models",
+      "note": "回查主要官方账号、模型页与开放平台；未核验到足以单列的新发布，未用媒体传闻补数。"
+    },
+    {
+      "name": "Artificial Analysis / Epoch / METR",
+      "status": "部分完成",
+      "url": "https://artificialanalysis.ai/",
+      "note": "AA已核验M4与Qwen4具体版本、推理档、时延、成本和输出量；Epoch/METR未发现对应新报告，不能写作已完成交叉验证。"
+    },
+    {
+      "name": "last30days",
+      "status": "已执行（部分覆盖）",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "note": "固定提交832d095实际运行，检索1天reddit/youtube/hackernews/github；Reddit主路径403后由公开补充源返回16帖，GitHub无令牌限流口径返回5项，HN无干净结果，YouTube因yt-dlp缺失标为skipped-unconfigured。"
+    },
+    {
+      "name": "Gavin Baker",
+      "status": "部分完成",
+      "url": "https://x.com/GavinSBaker",
+      "note": "回查本人、Boston Investment Conference主办方与主持人Ted Seides公开渠道；10月29日讲话仍未找到原始音视频/字幕/文字稿，未用旧节目冒充。"
+    },
+    {
+      "name": "Brad Gerstner / Altimeter",
+      "status": "已检查",
+      "url": "https://www.altimeter.com/",
+      "note": "官网、BG2及公开X索引近24小时与7天回查；未核验到新的完整长文/访谈，X原帖访问存在限制。"
+    },
+    {
+      "name": "Sarah Guo",
+      "status": "已检查",
+      "url": "https://x.com/saranormous",
+      "note": "本人、Conviction、播客与公开视频回查；未核验到本窗口足以单列的新原始材料，X全文访问受限。"
+    },
+    {
+      "name": "Elad Gil",
+      "status": "已检查",
+      "url": "https://blog.eladgil.com/",
+      "note": "博客、播客与公开X索引回查7天；未核验到新长文或长访谈。"
+    },
+    {
+      "name": "Sundar Pichai",
+      "status": "已检查",
+      "url": "https://blog.google/inside-google/message-ceo/",
+      "note": "本人/Google、主持方、YouTube和播客公开检索近24小时及7天；未核验到新的原始长访谈。"
+    },
+    {
+      "name": "Andy Jassy",
+      "status": "已检查",
+      "url": "https://www.aboutamazon.com/news/company-news/ceo-andy-jassy",
+      "note": "本人/Amazon、活动方和播客/视频回查；未把第三方转述当作本人新访谈。"
+    },
+    {
+      "name": "The Information",
+      "status": "受限检查",
+      "url": "https://www.theinformation.com/",
+      "note": "仅查看免费公开标题、导语和可合法读取部分；遇订阅墙即止，未把线索作为已确认事实。"
+    },
+    {
+      "name": "FUNDA AI",
+      "status": "部分完成",
+      "url": "https://fundaai.substack.com/",
+      "note": "检查最新文章日期与公开段落并回查公开X索引；X原帖受限，未发现可经原始材料交叉验证的新条目。"
+    },
+    {
+      "name": "Elon Musk",
+      "status": "访问受限",
+      "url": "https://x.com/elonmusk",
+      "note": "独立检查科技/宏观相关公开原帖索引；X全文读取受限，未把搜索摘要写成原帖内容。"
+    },
+    {
+      "name": "SpaceX",
+      "status": "访问受限",
+      "url": "https://x.com/SpaceX",
+      "note": "与Elon个人来源分开检查，并回查官网公告；未核验到本窗口新的正式业绩披露，X原帖受限。"
+    },
+    {
+      "name": "Ara Kharazian",
+      "status": "部分完成",
+      "url": "https://econlab.substack.com/",
+      "note": "作者页、Substack、公开X/LinkedIn/视频索引回查；未核验到新研究全文，社交平台存在登录墙。"
+    },
+    {
+      "name": "Ramp AI",
+      "status": "已检查",
+      "url": "https://ramp.com/data/ai-index",
+      "note": "AI Index、Economics Lab和公司公开数据页回查；未发现本窗口新增统计期或方法更新，未将Ramp客户样本外推全市场。"
+    },
+    {
+      "name": "Coatue",
+      "status": "已检查",
+      "url": "https://www.coatue.com/c/takes",
+      "note": "Takes、Public Markets Update及官方社交/视频互链回查7天；未核验到新原文。"
+    },
+    {
+      "name": "Apollo",
+      "status": "已检查",
+      "url": "https://www.apollo.com/insights-news/insights",
+      "note": "Daily Spark、官方研究和Torsten Slok/Marc Rowan公开渠道回查；未收录缺乏新数据的观点重复。"
+    },
+    {
+      "name": "美国主要科技公司IR/SEC",
+      "status": "已检查并补录",
+      "url": "https://www.sec.gov/edgar/search/",
+      "note": "逐项回查Apple、Microsoft、Alphabet、Amazon、Meta、NVIDIA、Tesla、IBM、Oracle、Netflix、TI、Lam、AMD、Intel、Broadcom、Micron、SNDK与AXTI；周末无新定期业绩，补录12月3日Samsara、Guidewire、ServiceTitan，并单列NVIDIA延期文件。"
+    },
+    {
+      "name": "美伊/俄乌/中美与美国选举",
+      "status": "部分完成",
+      "url": "https://apnews.com/hub/politics",
+      "note": "检索近24小时官方与主流公开材料；未收集到足以改变TMT能源、供应链或风险偏好判断且可独立核验的已落实重大变化，部分战场与X原帖仍受限。"
+    },
+    {
+      "name": "市场行情",
+      "status": "已核验（资金流有缺口）",
+      "url": "https://indexes.nasdaqomx.com/Index/History/SOX",
+      "note": "核验12月4日美股、SOX、10Y、美元、近月WTI/Brent及亚洲各市场最近完整交易日；20日量比、ETF申赎和部分日频外资无一致免费口径，未估造。"
+    },
+    {
+      "name": "Wind / 重点趋势",
+      "status": "工具未暴露",
+      "url": "https://www.wind.com.cn/",
+      "note": "用户已安装Wind，但本会话未暴露可调用工具；四组历史序列未能完整同日对齐，按规则省略整个重点趋势栏目，不显示空图。"
+    },
+    {
+      "name": "Cubox AceCamp",
+      "status": "已完成限定只读检查",
+      "url": "https://www.acecamptech.com/",
+      "note": "按北京时间12月4、5、6日分别检查普通/归档并分页到null；普通收藏11/9/3篇、归档均0。仅从刚核验的AceCamp ID实读6篇，未扫描私人全库、未读批注/AI insight、未改变状态；本期精选3篇。"
+    },
+    {
+      "name": "信息采集缺口",
+      "status": "已记录",
+      "url": "https://audreyyuan-svg.github.io/",
+      "note": "X/LinkedIn登录墙、The Information订阅墙、YouTube工具缺失、部分市场资金流与Epoch/METR对应测评缺失均保留为缺口；无法核验内容未收录。"
+    }
+  ],
+  "updatedAt": "2026-12-07T08:37:53+08:00"
+}
