@@ -1,0 +1,718 @@
+{
+  "date": "2026-12-08",
+  "title": "AI Tracker日报｜全球暂停AI分歧升温；MiniMax开源MFlashKV；SOX再跌4.55%",
+  "reportType": "daily",
+  "intro": "过去24小时，AI主线从单一模型跑分转向“治理条件、基础设施效率与资本约束”三重验证：Anthropic CEO Dario Amodei明确反对美国单边暂停前沿AI；MiniMax在官方演讲中给M4仅“50分”的内部评价，并开源GPU/SSD直连组件MFlashKV。产业侧，Tesla与SpaceX合并谈判终止，CoreWeave以复杂股权工具融资30亿美元。市场继续对AI硬件去风险，SOX单日再跌4.55%。",
+  "coverage": "覆盖2026-12-07 08:30至2026-12-08 08:30（Asia/Shanghai），优先最近24小时并回查7天漏项；市场采用2026-12-07各地最近完整交易日。AceCamp只读检查前一北京时间自然日限定来源，普通/归档均分页至nextCursor=null，15条元数据去重为14篇，实读5篇并精选3篇。",
+  "takeaways": [
+    "Anthropic CEO Dario Amodei认为美国不应单边暂停AI，除非包括中国在内的全球安排可执行；他同时主张以安全、出口管制等更现实工具约束风险。这是个人政策判断，不是新监管决定。",
+    "MiniMax CEO在官方演讲中将M4内部评价定为“50分”，承认仍有较大改进空间；同期MFlashKV开源打通CUDA/昇腾与NVMe SSD的4KiB块直读，但部署需要专用硬件、网络和磁盘隔离。",
+    "Tesla官方8-K确认与SpaceX潜在合并谈判因估值等条款未能达成而终止；同日TSLA跌10.36%，资本市场不再交易短期合并落地。",
+    "12月7日SOX官方收盘跌4.55%，纳指跌1.49%；亚洲台湾加权跌5.07%，显示AI硬件风险释放仍在跨市场传导。"
+  ],
+  "sectionOverviews": {
+    "technology": {
+      "summary": "技术主线出现两类值得区分的信号。治理上，Dario Amodei把“全球暂停”限定为需中国参与的多边安排，否定美国单边停手的可行性；这是个人政策主张，不等于Anthropic公司政策或政府决定。工程上，MiniMax一面公开承认M4仍只有内部“50分”，一面开源MFlashKV，以GPU/加速器直接访问NVMe的方式降低KV缓存搬运开销，但其专用SSD、RoCE/DOCA或昇腾CANN前置条件意味着它还不是开箱即用的通用优化。",
+      "points": [
+        "变化：模型竞争的验证重点从新发布跑分延伸到存储I/O、异构集群和治理条件；MiniMax官方自评与开源工程组件提供了可核验增量。",
+        "分歧/反证：Dario的全球暂停设想被其本人认为很难获得中国参与；MFlashKV的性能收益尚缺跨硬件独立复现，且错误操作可能破坏磁盘文件系统。",
+        "观察：M4公开权重与更多真实任务复现、MFlashKV在生产集群的稳定性/总成本、Anthropic治理主张是否进入具体政策文本。"
+      ]
+    },
+    "markets": {
+      "summary": "风险偏好继续收缩且集中打击AI硬件与高资本强度公司。12月7日纳指跌1.49%、SOX官方口径跌4.55%，Tesla在合并谈判终止后跌10.36%，CoreWeave在30亿美元融资后走弱。10年美债约5.01%，较前日仅小幅回落，未形成足以抵消盈利和融资担忧的估值缓冲；Brent与WTI近月均跌约1.9%，供应预期压过地缘扰动。亚洲以台湾加权跌5.07%最弱，半导体链条压力继续外溢。",
+      "points": [
+        "变化：美国长端利率仅小幅回落，SOX连续大跌；台湾市场同步重挫，风险释放并非只发生在单一公司。",
+        "分歧/反证：QQQ成交量仅约20日均量0.69倍，不能把下跌直接写成全面放量抛售；SOX公开行情源存在收盘值差异，本期采用Nasdaq官方指数口径。",
+        "观察：半导体指数能否止跌、AI基础设施股再融资成本、FOMC路径、亚洲外资卖压是否持续及中国科技融资传导。"
+      ]
+    },
+    "research": {
+      "summary": "前一日AceCamp限定列表共15条元数据，按ID/原URL去重后14篇，归档端为0；本期实读5篇、精选3篇。纪要集中揭示三类约束：GCP/TPU需求并非所有客户层级同步强劲，v8i交付仍受封装测试和数据中心落位限制；GLM Loop Transformer以更深循环换取token效率，却带来用户可感知延迟；国产AI芯片训练能力仍受HBM、先进封装、晶圆代工和软件生态共同制约。所有量化判断均来自匿名单一样本，未当作公司披露。",
+      "points": [
+        "变化：算力瓶颈从单卡性能扩展到封装、存储、集群运维与数据中心交付；模型端开始明确在速度和token效率之间取舍。",
+        "分歧/反证：GCP动态需求、GLM路线图和国产芯片份额/供需均为渠道判断；部分参数、出货量与未来型号未获公司官方交叉验证。",
+        "观察：TPU v8i真实交付、GLM延迟优化和公开基准、国产训练卡故障率/精度、HBM与先进封装有效供给。"
+      ]
+    }
+  },
+  "items": [
+    {
+      "id": "dario-amodei-global-ai-pause-20261207",
+      "category": "核心团队",
+      "title": "Dario Amodei：美国不应单边暂停AI，全球暂停须包括中国",
+      "summary": "Anthropic CEO Dario Amodei在12月7日公开表示，美国只有在包括中国在内的全球安排下才应考虑暂停前沿AI；他认为中国参与的概率很低，因此更现实的路径是由先进民主国家强化模型安全、信息安全及出口管制。他称全球暂停若能实现，可为对齐与安全争取一至两年。",
+      "why": "该表态把“暂停AI”的政策边界从美国国内倡议推向多边协调，也凸显技术竞争与安全治理之间的不可分割性。",
+      "source": "Reuters对Dario Amodei公开表态的核验",
+      "url": "https://www.reuters.com/world/china/anthropic-ceo-says-us-should-only-pause-ai-development-if-china-does-too-2026-12-07/",
+      "publishedAt": "2026-12-07",
+      "evidence": "属于CEO个人政策判断，不是Anthropic产品披露、政府政策或已达成国际协议；原始X页面读取受限，以Reuters公开报道核验语境。",
+      "tags": [
+        "核心团队",
+        "Anthropic",
+        "Dario Amodei",
+        "AI治理",
+        "中国"
+      ],
+      "archiveSummary": "Dario反对美国单边暂停AI，全球暂停需中国参与；其判断可行性低，更现实的是安全与出口管制。"
+    },
+    {
+      "id": "minimax-dare-to-dream-m4-self-assessment-20261207",
+      "category": "核心团队",
+      "title": "MiniMax CEO官方演讲：M4内部只评“50分”，基础设施重构仍在继续",
+      "summary": "MiniMax联合创始人兼CEO闫俊杰在官方全文演讲中称，团队对M4的内部评价约为50/100，并希望很快推出更强版本；他将H3到M4的进步归因于AI原生基础设施重构，包括异构集群、存储与数据迭代能力。该分数为公司内部自评，不是外部基准。",
+      "why": "官方主动降低对单次模型发布的宣传预期，有助于把M4的独立高分与延迟、权重开放和持续迭代约束放在同一框架判断。",
+      "source": "MiniMax官方",
+      "url": "https://www.minimax.io/news/dare-to-dream",
+      "publishedAt": "2026-12-07",
+      "evidence": "全文可公开读取；“50分”是CEO内部评价，未给出统一测试集、推理档位或成本口径，不能替代Artificial Analysis等独立测评。",
+      "tags": [
+        "核心团队",
+        "MiniMax",
+        "M4",
+        "官方自测",
+        "中国模型"
+      ],
+      "archiveSummary": "MiniMax CEO称M4内部仅50分，强调异构集群与数据基础设施重构；该分数并非独立基准。"
+    },
+    {
+      "id": "minimax-mflashkv-open-source-20261207",
+      "category": "产业链新闻",
+      "title": "MiniMax开源MFlashKV：CUDA与昇腾路径直连NVMe，但部署门槛高",
+      "summary": "MiniMax以MIT许可开源MFlashKV，让加速器内核直接对NVMe SSD进行4KiB块读写。CUDA路径要求Hopper及以上GPU、RoCEv2、DOCA GPUNetIO和GPUDirect RDMA；昇腾路径要求Ascend 950 AIV、UDMA与CANN 9.2。仓库同时警告目标SSD控制器将被独占，误写可能破坏文件系统元数据。",
+      "why": "若能稳定落地，存储直连可缓解长上下文和代理负载的KV缓存搬运压力；但硬件、网络与磁盘隔离条件会显著影响真实TCO和可复制性。",
+      "source": "MiniMax官方GitHub",
+      "url": "https://github.com/MiniMax-AI/MFlashKV",
+      "publishedAt": "2026-12-07",
+      "evidence": "代码与硬件前置条件可核验；截至采集时尚未找到跨厂商、跨集群的独立性能复现，未把官方设计目标写成已实现的生产收益。",
+      "tags": [
+        "产业链新闻",
+        "MiniMax",
+        "开源",
+        "KV Cache",
+        "NVMe",
+        "昇腾"
+      ],
+      "archiveSummary": "MFlashKV开源加速器直连NVMe路径，兼容CUDA与昇腾；专用网络、SSD独占与数据安全门槛不低。"
+    },
+    {
+      "id": "tesla-spacex-merger-talks-ended-20261207",
+      "category": "产业链新闻",
+      "title": "Tesla终止与SpaceX潜在合并谈判",
+      "summary": "Tesla在12月7日8-K中披露，双方特别委员会未能就估值等关键条款达成一致，潜在业务合并谈判终止；Tesla特别委员会随即解散并终止顾问安排。该文件没有披露SpaceX财务数据、交换比例或后续重启时间表。",
+      "why": "合并预期消退会重新分离Tesla与SpaceX的资本结构、现金流和治理风险；对Tesla估值中隐含的航天/AI协同溢价构成直接检验。",
+      "source": "Tesla提交美国SEC的8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm?embed=true",
+      "publishedAt": "2026-12-07",
+      "evidence": "公司正式披露可核验；与Elon Musk个人帖及SpaceX官方披露分开，未从市场传闻推断未披露条款。",
+      "tags": [
+        "产业链新闻",
+        "Tesla",
+        "SpaceX",
+        "公司披露",
+        "资本结构"
+      ],
+      "archiveSummary": "Tesla 8-K确认与SpaceX合并谈判因估值等条款未达成而终止，未披露交换比例或重启安排。"
+    },
+    {
+      "id": "coreweave-3b-equity-offering-20261207",
+      "category": "产业链新闻",
+      "title": "CoreWeave定价30亿美元股权融资：以预融资权证降低即期股本压力",
+      "summary": "CoreWeave宣布以每份60美元定价约700万股A类股及约4300万份预融资权证，并附带5000万份执行价95美元的可分离权证，预计募资30亿美元。公司称资金将支持积压订单交付至2027年；复杂工具同时带来潜在稀释和未来融资成本。",
+      "why": "AI云商的需求并未自动转化为低成本资本，融资结构与股权稀释正在成为扩张速度和客户履约能力的关键变量。",
+      "source": "CoreWeave投资者关系",
+      "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Announces-the-Pricing-of-a-3-0-Billion-Equity-Offering/default.aspx",
+      "publishedAt": "2026-12-07",
+      "evidence": "发行规模、价格和权证条款来自公司公告；资金用途为公司表述，未将积压订单等同于已确认收入或现金流。",
+      "tags": [
+        "产业链新闻",
+        "CoreWeave",
+        "AI云",
+        "融资",
+        "数据中心"
+      ],
+      "archiveSummary": "CoreWeave以股票、预融资权证和可分离权证筹资30亿美元，扩张资金到位但潜在稀释与资本成本上升。"
+    },
+    {
+      "id": "funda-ai-pqc-budget-view-20261207",
+      "category": "投资人观点",
+      "title": "FUNDA AI：量子传闻未获证实，但密码敏捷性可能提前进入2027预算",
+      "summary": "FUNDA AI公开周报认为，近期“RSA-2048已被AI攻破”传闻缺乏证据；其引用Anthropic相关研究时强调，实验仅触及远大于实际部署密钥尺寸的格基问题。文章据此把机会落在密码资产盘点、迁移编排和后量子密码，而不是“现有加密已失效”。",
+      "why": "若企业将密码迁移提前，网络安全软件与专业服务预算可能先于真正的量子威胁兑现；但投资判断不能替代密码学验证。",
+      "source": "FUNDA AI Substack公开文章",
+      "url": "https://fundaai.substack.com/p/weeklycybersecurity-as-an-potential",
+      "publishedAt": "2026-12-07",
+      "evidence": "公开段落可读；属于投资人观点和主题框架，不是独立安全测评、公司披露或已发生的客户采购数据。",
+      "tags": [
+        "投资人观点",
+        "FUNDA AI",
+        "网络安全",
+        "后量子密码",
+        "预算"
+      ],
+      "archiveSummary": "FUNDA AI否定无证据的RSA-2048传闻，认为密码资产盘点与PQC迁移或提前进入2027企业预算。"
+    },
+    {
+      "id": "global-macro-rates-oil-20261208",
+      "category": "宏观点评",
+      "title": "海外宏观：长端利率高位微降，油价下跌未能修复科技风险偏好",
+      "summary": "12月7日美国2年期国债收益率约4.79%，10年期约5.01%，较前日分别约-1bp和-1bp；美元指数约104.64、日跌0.24%。Brent近月89.89美元、WTI近月81.59美元，均跌约1.9%，供应预期压过油轮遇袭等地缘扰动。对TMT而言，5%以上长端利率仍抬高折现率，油价回落不足以抵消AI资本开支与再融资担忧。",
+      "why": "融资成本仍是高久期科技资产的主要约束，能源回落只有在持续并转化为通胀预期下降后才可能形成更强估值缓冲。",
+      "source": "Federal Reserve H.15；U.S. Treasury；Reuters能源市场",
+      "url": "https://www.reuters.com/business/energy/oil-slips-third-session-concerns-about-rising-supplies-us-economy-2026-12-07/",
+      "publishedAt": "2026-12-07",
+      "evidence": "利率采用12月7日收盘附近、油价采用同日近月合约；未混用盘中和收盘，也未把油轮遇袭等同于已中断供应。",
+      "tags": [
+        "宏观点评",
+        "美债",
+        "美元",
+        "原油",
+        "融资成本"
+      ],
+      "archiveSummary": "2Y/10Y约4.79%/5.01%，Brent与WTI近月均跌约1.9%；高长端利率仍压制TMT估值与融资。"
+    },
+    {
+      "id": "china-macro-policy-check-20261208",
+      "category": "宏观点评",
+      "title": "中国宏观：未见新增总量工具，关注既有科技金融政策实际投放",
+      "summary": "截至12月8日08:30，人民银行、金融监管总局、证监会和财政部公开渠道未核验到新的总量宽松工具或已实施的大额投放。本期仍需区分政策表态、工具设立、额度和实际使用；此前科技金融与流动性支持安排不能直接等同于股市增量资金。点评：若无可验证的信用投放和融资利率下降，政策信号对科技估值的传导仍偏间接。",
+      "why": "中国科技企业的资金成本取决于政策工具是否转化为银行、债券和股权融资，而非只看会议措辞。",
+      "source": "中国人民银行、金融监管总局、证监会、财政部公开渠道",
+      "url": "https://www.pbc.gov.cn/",
+      "publishedAt": "2026-12-08",
+      "evidence": "截至采集时点的公开检查结果；不将尚未披露规模的政策讨论写成实施或实际投放。",
+      "tags": [
+        "宏观点评",
+        "中国政策",
+        "流动性",
+        "科技金融"
+      ],
+      "archiveSummary": "截至早间未核验到新增总量宽松或大额投放；科技金融信号仍需用实际投放与融资利率验证。"
+    },
+    {
+      "id": "us-market-review-20261207",
+      "category": "市场资金面",
+      "title": "美国市场：SOX再跌4.55%，QQQ缩量显示集中去风险而非全面放量",
+      "summary": "12月7日标普500跌1.02%、纳指跌1.49%、道指跌0.67%；Nasdaq官方SOX收于8,936.80、跌4.55%。公开宽度统计显示约1,450只上涨、4,148只下跌，市场广度偏弱；QQQ成交量约为20日均量0.69倍，因此不能把下跌概括为全市场放量抛售。半导体与高资本强度AI标的仍是主要压力源。",
+      "why": "指数下跌叠加广度恶化确认风险偏好收缩，但缩量特征提示增量卖盘强度仍需后续成交与ETF申赎验证。",
+      "source": "AP；Nasdaq官方指数；公开市场宽度与ETF成交统计",
+      "url": "https://indexes.nasdaq.com/index/overview/sox",
+      "publishedAt": "2026-12-07",
+      "evidence": "SOX采用Nasdaq官方收盘；其他公开行情源出现不同收盘值，未硬混。QQQ量比不代表全市场成交或资金净流出。",
+      "tags": [
+        "市场资金面",
+        "美股",
+        "SOX",
+        "半导体",
+        "市场宽度"
+      ],
+      "archiveSummary": "标普、纳指、SOX分别跌1.02%、1.49%、4.55%；广度偏弱但QQQ仅0.69倍均量，非全面放量。"
+    },
+    {
+      "id": "asia-market-review-20261207",
+      "category": "市场资金面",
+      "title": "亚洲市场：台湾加权跌5.07%，中日韩港亦承压或分化",
+      "summary": "12月7日上证综指跌0.50%；恒生指数涨0.36%；日经225跌0.54%；KOSPI跌0.34%；台湾加权跌5.07%。台湾公开机构数据指向外资净卖出约新台币107亿元；韩国公开报道指外资净卖出约5,863亿韩元，但并非交易所直接下载口径。A股北向日频净流入已停止披露，本期不以供应商“主力净流入”替代；港股南向和日本周频外资未取得同日可靠数据。",
+      "why": "台湾的剧烈下跌显示AI硬件风险向亚洲供应链传导，但各市场资金口径不完整，不能从价格变化反推出统一外资流向。",
+      "source": "亚洲交易所/公开市场汇总；台湾机构数据；韩国公开报道",
+      "url": "https://www.bnrsecurities.com/ajaxPages/HomeNewsPopGlobal.aspx?NewsID=&SecId=4&SubSecID=27",
+      "publishedAt": "2026-12-07",
+      "evidence": "逐市场使用当地最近完整交易日；韩国外资数据为公开媒体转述，台湾数据按交易所口径汇总，缺口已保留。",
+      "tags": [
+        "市场资金面",
+        "A股",
+        "港股",
+        "日本",
+        "韩国",
+        "台湾"
+      ],
+      "archiveSummary": "台湾加权重挫5.07%，上证、日经、KOSPI下跌而恒指小涨；跨市场资金数据口径仍不完整。"
+    },
+    {
+      "id": "acecamp-gcp-tpu-demand-20261207",
+      "category": "调研纪要",
+      "title": "GCP/TPU渠道纪要：长约稳、动态需求分化，v8i交付仍受基础设施约束",
+      "summary": "一名匿名云基础设施专家称，GCP长期合约需求相对稳定，按需需求缓慢增长，但中小客户和vibe coding类动态需求因ROI承压而偏弱。专家估计TPU v7按需价约10—15美元/小时，并称v8i计划在2027年1月进入大规模交付，但封装测试问题和数据中心落位仍是约束。开源模型在美国大型企业应用仍有限，初创企业更看重成本。",
+      "why": "算力需求并非单向上行：大客户锁定长约与中小客户ROI压力并存，交付瓶颈也从芯片扩展到封装和数据中心。",
+      "source": "AceCamp授权收藏（匿名专家访谈）",
+      "url": "https://www.acecamptech.com/article/detail/70570066",
+      "publishedAt": "2026-12-07",
+      "evidence": "正文已从限定列表实读；价格、交付时间和客户需求均为单一样本渠道判断，未获Google官方价格表、订单或交付公告交叉验证。",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "GCP",
+        "TPU",
+        "云计算"
+      ],
+      "archiveSummary": "单一专家称GCP长约稳但动态需求分化，TPU v8i仍受封装测试和数据中心落位约束。",
+      "research": {
+        "meetingDate": "2026-12-07",
+        "savedAt": "2026-12-07T14:36:16+08:00",
+        "updatedAt": "2026-12-07T14:36:28+08:00",
+        "sample": "1名匿名云基础设施专家；非Google公司披露",
+        "topics": [
+          {
+            "heading": "需求与价格",
+            "bullets": [
+              "长期合约相对稳定，按需需求缓慢增长",
+              "中小客户及动态编程需求更受ROI约束"
+            ]
+          },
+          {
+            "heading": "交付与反证",
+            "bullets": [
+              "专家称v8i计划2027年1月规模交付",
+              "封装测试、机房落位与样本单一限制结论强度"
+            ]
+          },
+          {
+            "heading": "后续观察",
+            "bullets": [
+              "Google官方价格与可用区、v8i交付、开源模型企业采用率"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "acecamp-glm-loop-transformer-20261207",
+      "category": "调研纪要",
+      "title": "GLM渠道纪要：Loop Transformer以延迟换token效率，路线图仍待官方验证",
+      "summary": "一名匿名专家将GLM-5.4响应偏慢归因于Loop Transformer的共享权重循环：更深计算可能减少显式思维token，但增加墙钟时间。其称团队计划通过缓存共享、稀疏注意力索引复用和门控渐进更新优化；同时判断后训练边际收益放缓，下一阶段转向更大规模预训练。纪要还涉及5.5/6系列时间线和国产卡性能，均未获智谱官方材料交叉验证。",
+      "why": "模型商业化不仅看benchmark，还要同时衡量首包延迟、总任务时间、token消耗和国产集群供给；Loop路线正好暴露这些权衡。",
+      "source": "AceCamp授权收藏（匿名专家访谈）",
+      "url": "https://www.acecamptech.com/article/detail/70570071",
+      "publishedAt": "2026-12-07",
+      "evidence": "正文已实读；速度问题与用户体验可作为渠道信号，但模型参数、未来发布时间、昇腾/海光等效性能均为单一样本说法，未作为公司事实。",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "GLM",
+        "Loop Transformer",
+        "国产算力"
+      ],
+      "archiveSummary": "渠道称GLM Loop架构减少显式思维token但拉长时间，后续转向预训练；路线图和芯片数据待官方验证。",
+      "research": {
+        "meetingDate": "2026-12-07",
+        "savedAt": "2026-12-07T14:35:39+08:00",
+        "updatedAt": "2026-12-07T14:35:52+08:00",
+        "sample": "1名匿名模型行业专家；非智谱官方披露",
+        "topics": [
+          {
+            "heading": "速度与效率",
+            "bullets": [
+              "共享权重循环增加深度与延迟",
+              "纪要称部分基准输出长度下降10%—14%，但无公开复现"
+            ]
+          },
+          {
+            "heading": "路线与反证",
+            "bullets": [
+              "后训练边际收益放缓，拟加大预训练投入",
+              "5.5/6系列时间线和国产卡性能均未获官方确认"
+            ]
+          },
+          {
+            "heading": "后续观察",
+            "bullets": [
+              "公开模型卡、首包/总任务时延、成本、国产集群稳定性"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "acecamp-china-ai-chips-20261206",
+      "category": "调研纪要",
+      "title": "国产AI芯片渠道纪要：训练可用性仅是供给的一部分，HBM与生态仍是硬约束",
+      "summary": "一名匿名产业专家估计，2026年国内数据中心AI芯片总量略高于2025年的400万片，国产份额升至40%以上；但其判断只有约30%的国产芯片能承担完整训练任务，其余受效率、故障率或精度影响。专家称在HBM充足的理想情况下，国内晶圆产能也仅能满足需求的70%—80%，先进封装和HBM会进一步压低有效供给。",
+      "why": "国产替代不能只看芯片出货量，训练稳定性、HBM、封装、软件栈和集群运维共同决定可用算力与真实单位成本。",
+      "source": "AceCamp授权收藏（匿名专家访谈）",
+      "url": "https://www.acecamptech.com/article/detail/70569911",
+      "publishedAt": "2026-12-06",
+      "evidence": "正文已实读；份额、出货、供需缺口、训练可用比例和CUDA依赖均为单一样本估计，未获厂商出货或官方统计交叉验证。",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "国产AI芯片",
+        "HBM",
+        "先进封装"
+      ],
+      "archiveSummary": "单一专家称国产份额提升但完整训练可用性有限，HBM、封装、晶圆代工和软件生态共同约束有效供给。",
+      "research": {
+        "meetingDate": "2026-12-06",
+        "savedAt": "2026-12-07T09:41:09+08:00",
+        "updatedAt": "2026-12-07T09:41:22+08:00",
+        "sample": "1名匿名国产AI芯片产业专家；非公司或行业官方统计",
+        "topics": [
+          {
+            "heading": "供需与训练",
+            "bullets": [
+              "专家估计国产份额升至40%以上",
+              "约30%可承担完整训练为渠道判断，需厂商与用户验证"
+            ]
+          },
+          {
+            "heading": "瓶颈与反证",
+            "bullets": [
+              "HBM、先进封装、晶圆代工共同限制有效供给",
+              "出货量不等于训练可用算力，样本无法覆盖全部厂商"
+            ]
+          },
+          {
+            "heading": "后续观察",
+            "bullets": [
+              "公开出货、HBM交付、训练故障率/精度、国产软件栈迁移成本"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "marketDashboard": {
+    "tradeDate": "2026-12-07",
+    "snapshot": [
+      {
+        "label": "纳斯达克",
+        "displayValue": "23,826.04",
+        "change": -1.49,
+        "displayChange": "-1.49%",
+        "note": "美国常规交易收盘"
+      },
+      {
+        "label": "标普500",
+        "displayValue": "7,222.54",
+        "change": -1.02,
+        "displayChange": "-1.02%",
+        "note": "美国常规交易收盘"
+      },
+      {
+        "label": "道琼斯",
+        "displayValue": "50,420.61",
+        "change": -0.67,
+        "displayChange": "-0.67%",
+        "note": "美国常规交易收盘"
+      },
+      {
+        "label": "SOX",
+        "displayValue": "8,936.80",
+        "change": -4.55,
+        "displayChange": "-4.55%",
+        "note": "Nasdaq官方指数收盘"
+      },
+      {
+        "label": "美国10年期国债",
+        "displayValue": "5.01%",
+        "change": -1,
+        "displayChange": "-1 bp",
+        "note": "12月7日收盘附近，四舍五入口径"
+      }
+    ],
+    "snapshotNote": "均为2026-12-07当地最近完整交易日/收盘附近口径；SOX采用Nasdaq官方数值，10年期收益率变动以基点表示。公开行情源对SOX存在差异，未混合使用。",
+    "performance": [
+      {
+        "name": "纳斯达克",
+        "changePct": -1.49
+      },
+      {
+        "name": "标普500",
+        "changePct": -1.02
+      },
+      {
+        "name": "道琼斯",
+        "changePct": -0.67
+      },
+      {
+        "name": "SOX",
+        "changePct": -4.55
+      },
+      {
+        "name": "上证综指",
+        "changePct": -0.5
+      },
+      {
+        "name": "恒生指数",
+        "changePct": 0.36
+      },
+      {
+        "name": "日经225",
+        "changePct": -0.54
+      },
+      {
+        "name": "KOSPI",
+        "changePct": -0.34
+      },
+      {
+        "name": "台湾加权",
+        "changePct": -5.07
+      }
+    ],
+    "movers": [
+      {
+        "symbol": "TSLA",
+        "name": "Tesla",
+        "session": "常规交易",
+        "asOf": "2026-12-07 16:00 ET",
+        "changePct": -10.36,
+        "relativeVolume20d": null,
+        "volumeNote": "未取得可靠20日量比；不写放量",
+        "catalyst": "公司8-K确认与SpaceX潜在合并谈判终止。",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm?embed=true"
+      },
+      {
+        "symbol": "MU",
+        "name": "Micron",
+        "session": "常规交易",
+        "asOf": "2026-12-07 16:00 ET",
+        "changePct": -6.73,
+        "relativeVolume20d": null,
+        "volumeNote": "未取得可靠20日量比；不写放量",
+        "catalyst": "半导体板块整体去风险；未核验到同日公司特定公告。",
+        "url": "https://indexes.nasdaq.com/index/overview/sox"
+      },
+      {
+        "symbol": "NVDA",
+        "name": "NVIDIA",
+        "session": "常规交易",
+        "asOf": "2026-12-07 16:00 ET",
+        "changePct": -5.72,
+        "relativeVolume20d": null,
+        "volumeNote": "未取得可靠20日量比；不写放量",
+        "catalyst": "年报延迟与内控担忧延续，并叠加半导体板块下跌；非同日新增公司披露。",
+        "url": "https://apnews.com/article/d6b55f296c12d0c2611bacf28426635b"
+      },
+      {
+        "symbol": "CRWV",
+        "name": "CoreWeave",
+        "session": "常规交易",
+        "asOf": "2026-12-07 16:00 ET",
+        "changePct": -5.7,
+        "relativeVolume20d": null,
+        "volumeNote": "未取得可靠20日量比；不写放量",
+        "catalyst": "公司定价30亿美元股权及权证融资，市场重新评估稀释与资本成本。",
+        "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Announces-the-Pricing-of-a-3-0-Billion-Equity-Offering/default.aspx"
+      }
+    ],
+    "selectionNote": "动态选择绝对涨跌幅≥5%且具行业/公司催化的4家公司；所有相对20日量比因缺乏可靠同口径数据均留空，成交量不等于净流入。",
+    "sources": [
+      {
+        "name": "AP美股收盘",
+        "url": "https://apnews.com/article/d6b55f296c12d0c2611bacf28426635b"
+      },
+      {
+        "name": "Nasdaq SOX官方指数",
+        "url": "https://indexes.nasdaq.com/index/overview/sox"
+      },
+      {
+        "name": "Reuters原油市场",
+        "url": "https://www.reuters.com/business/energy/oil-slips-third-session-concerns-about-rising-supplies-us-economy-2026-12-07/"
+      },
+      {
+        "name": "亚洲市场汇总",
+        "url": "https://www.bnrsecurities.com/ajaxPages/HomeNewsPopGlobal.aspx?NewsID=&SecId=4&SubSecID=27"
+      }
+    ]
+  },
+  "sourceChecks": [
+    {
+      "name": "OpenAI",
+      "status": "已检查",
+      "url": "https://openai.com/news/",
+      "note": "检查近24小时并回查7天；未核验到新的模型、定价或正式套餐变化。"
+    },
+    {
+      "name": "Anthropic",
+      "status": "已检查",
+      "url": "https://www.anthropic.com/news",
+      "note": "Dario Amodei关于全球暂停的公开表态经Reuters核验；已明确为个人政策判断，未当成公司产品披露。"
+    },
+    {
+      "name": "Tibo @thsottiaux",
+      "status": "访问受限",
+      "url": "https://x.com/thsottiaux",
+      "note": "独立检查近24小时原帖、回复并回查7天；X原帖读取受限，官方Release Notes/定价页未交叉核验到新的套餐事实，未以搜索摘要代替全文。"
+    },
+    {
+      "name": "DeepSeek",
+      "status": "已检查",
+      "url": "https://huggingface.co/deepseek-ai",
+      "note": "检查官网、GitHub/Hugging Face、API开放与价格；未核验到近24小时新模型。DeepSeek-V4.1-Flash-1017名称含1017，第三方页面的12月日期不作为新发布证据。"
+    },
+    {
+      "name": "MiniMax",
+      "status": "已检查",
+      "url": "https://www.minimax.io/news/dare-to-dream",
+      "note": "核验CEO官方演讲与MFlashKV官方仓库；M4继续72小时后跟踪，未把内部50分当独立测评。"
+    },
+    {
+      "name": "Qwen",
+      "status": "已检查",
+      "url": "https://github.com/QwenLM",
+      "note": "检查官网、GitHub/Hugging Face和API；未见近24小时新模型或小版本，继续跟踪Qwen4真实任务复现。"
+    },
+    {
+      "name": "Kimi / Moonshot",
+      "status": "已检查",
+      "url": "https://platform.moonshot.cn/docs",
+      "note": "检查官方发布、模型/API文档与公开仓库；未核验到近24小时新模型或价格变化。"
+    },
+    {
+      "name": "GLM / Z.ai",
+      "status": "已检查",
+      "url": "https://docs.z.ai/",
+      "note": "检查官方模型/API渠道；无可核验的新发布。AceCamp GLM路线纪要仅按匿名渠道材料入调研纪要。"
+    },
+    {
+      "name": "StepFun",
+      "status": "已检查",
+      "url": "https://github.com/stepfun-ai",
+      "note": "检查官网、GitHub/Hugging Face与开放方式；未核验到近24小时新模型或小版本。"
+    },
+    {
+      "name": "其他中国模型公司",
+      "status": "已检查",
+      "url": "https://huggingface.co/models",
+      "note": "回查主要官方发布与公开仓库；本期新增可核验工程发布为MiniMax MFlashKV，未发现需建立新模型专题的其他发布。"
+    },
+    {
+      "name": "Artificial Analysis",
+      "status": "已检查",
+      "url": "https://artificialanalysis.ai/",
+      "note": "继续复核M4/Qwen4页面；本期未见足以改变昨日结论的新版本/档位结果。"
+    },
+    {
+      "name": "Epoch AI",
+      "status": "已检查",
+      "url": "https://epoch.ai/",
+      "note": "检查近24小时及7天；未找到针对M4/Qwen4的新独立评测。"
+    },
+    {
+      "name": "METR",
+      "status": "已检查",
+      "url": "https://metr.org/",
+      "note": "检查近24小时及7天；未找到针对M4/Qwen4的新任务级评测。"
+    },
+    {
+      "name": "last30days",
+      "status": "部分完成",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "note": "已实际运行cookie-free免费检索：Reddit 10条（主路径403，ArcticShift补充）、HN 1条、GitHub 10条；YouTube未配置而跳过。主要有效线索为MFlashKV，已回到官方仓库核验。"
+    },
+    {
+      "name": "Gavin Baker",
+      "status": "已检查",
+      "url": "https://x.com/GavinSBaker",
+      "note": "检查近24小时并回查7天；Boston Investment Conference讲话仍未找到新的原始音视频、字幕或文字稿，未以旧节目冒充。"
+    },
+    {
+      "name": "Brad Gerstner / Altimeter",
+      "status": "已检查",
+      "url": "https://www.altimeter.com/",
+      "note": "检查官网、公开节目与X线索；未核验到近24小时新的可完整读取长文或访谈。"
+    },
+    {
+      "name": "Sarah Guo",
+      "status": "已检查",
+      "url": "https://x.com/saranormous",
+      "note": "检查公开渠道近24小时并回查7天；未核验到需单列的完整新材料。"
+    },
+    {
+      "name": "Elad Gil",
+      "status": "已检查",
+      "url": "https://blog.eladgil.com/",
+      "note": "检查博客、公开节目与社媒线索；未核验到近24小时新的完整原文。"
+    },
+    {
+      "name": "Sundar Pichai",
+      "status": "已检查",
+      "url": "https://blog.google/inside-google/message-ceo/",
+      "note": "跨平台检查本人/Google/活动方及公开节目，未核验到新的本人长访谈；未重复旧Big Technology访谈。"
+    },
+    {
+      "name": "Andy Jassy",
+      "status": "已检查",
+      "url": "https://www.aboutamazon.com/about-us/leadership-principles/andy-jassy",
+      "note": "跨平台检查本人/Amazon/活动方及公开节目，未核验到新的本人长访谈；未把第三方转述冒充本人材料。"
+    },
+    {
+      "name": "The Information",
+      "status": "访问受限",
+      "url": "https://www.theinformation.com/",
+      "note": "检查12月7日公开标题与导语；订阅墙后停止，线索未作为已确认事实或未读正文结论。"
+    },
+    {
+      "name": "FUNDA AI",
+      "status": "已检查",
+      "url": "https://fundaai.substack.com/p/weeklycybersecurity-as-an-potential",
+      "note": "读取12月7日公开文章段落并检查公开X线索；按投资人观点收录，未当作独立安全测评。"
+    },
+    {
+      "name": "Elon Musk本人X",
+      "status": "访问受限",
+      "url": "https://x.com/elonmusk",
+      "note": "独立检查科技/宏观相关原帖；原帖读取受限，未用索引摘要扩写。Tesla 8-K为公司正式披露，与个人观点分开。"
+    },
+    {
+      "name": "SpaceX官方X/官网",
+      "status": "部分完成",
+      "url": "https://x.com/SpaceX",
+      "note": "官方X读取受限；未见SpaceX独立发布新的合并条款。Tesla 8-K仅证明Tesla方面谈判终止。"
+    },
+    {
+      "name": "Ara Kharazian",
+      "status": "部分完成",
+      "url": "https://econlab.substack.com/",
+      "note": "检查作者公开页面、Substack与社媒线索；X/LinkedIn受限，未核验到近24小时可完整读取的新研究。"
+    },
+    {
+      "name": "Ramp AI Index / Economics Lab",
+      "status": "已检查",
+      "url": "https://ramp.com/data/ai-index",
+      "note": "检查AI Index与/data公开页面；未见12月7日新增统计期、样本或方法修订，未外推旧数据。"
+    },
+    {
+      "name": "Coatue",
+      "status": "已检查",
+      "url": "https://www.coatue.com/c/takes",
+      "note": "检查Takes、Public Markets Update及公开社媒；未见近24小时新的完整投资人原文。"
+    },
+    {
+      "name": "Apollo",
+      "status": "已检查",
+      "url": "https://www.apollo.com/insights-news/insights",
+      "note": "检查Daily Spark与2027 Outlook公开页面；AI资本开支与higher-for-longer为机构情景判断，本期证据不足以单列新条目。"
+    },
+    {
+      "name": "美国主要科技公司IR/SEC",
+      "status": "已检查",
+      "url": "https://www.sec.gov/edgar/search/",
+      "note": "逐项检查Apple、Microsoft、Alphabet、Amazon、Meta、NVIDIA、Tesla、IBM、Oracle、Netflix、TI、Lam、AMD、Intel、Broadcom、Micron、SNDK、AXTI等当日财报/重大公告；新增可核验为Tesla 8-K与CoreWeave融资，无新财报。"
+    },
+    {
+      "name": "战争与政治",
+      "status": "已检查",
+      "url": "https://www.reuters.com/world/",
+      "note": "检查美伊/中东、俄乌、中美与美国选举近24小时；油轮遇袭属于已报道地缘扰动，但未核验到停火、重大政策落地或供应中断，未编造日更。"
+    },
+    {
+      "name": "市场行情与资金面",
+      "status": "部分完成",
+      "url": "https://indexes.nasdaq.com/index/overview/sox",
+      "note": "完成美股、SOX、利率、原油及中日韩港台最近完整交易日核验；ETF申赎、统一20日量比、港股南向及日本周频外资部分缺失。"
+    },
+    {
+      "name": "Wind/市场图表",
+      "status": "工具不可用",
+      "url": "https://www.wind.com.cn/",
+      "note": "用户已安装Wind，但本会话未暴露可调用工具；未声称未安装。四组对齐历史序列不完整，按规则省略重点趋势栏目，只保留已核验快照、当日涨跌与科技异动。"
+    },
+    {
+      "name": "AceCamp / Cubox只读",
+      "status": "已检查",
+      "url": "https://www.acecamptech.com/",
+      "note": "限定AceCamp关键词列表普通/归档均分页至null；普通15条去重14篇、归档0篇，实读5篇、精选3篇。仅读取刚核验ID，未读批注/AI insight，未改变收藏、归档或已读状态。"
+    }
+  ],
+  "updatedAt": "2026-12-08T08:30:00+08:00"
+}
