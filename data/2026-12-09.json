@@ -1,0 +1,721 @@
+{
+  "date": "2026-12-09",
+  "title": "AI Tracker日报｜AI安全从原则走向可执行边界；软件盈利改善，SOX仍落后大盘",
+  "reportType": "daily",
+  "intro": "过去24小时，AI治理开始从原则表态转向产品级限制和监管工具：Anthropic对Opus 5.5、Fable 5.2与Mythos 5.2上线密码分析防护，微软则公开建议政府拥有延迟或叫停危险前沿模型发布的权限。商业化方面，OpenAI与Millennium签署多年合作但未披露金额；Synopsys与Yext财报显示AI相关软件需求和盈利改善，但12月8日SOX仍逆势下跌。中国模型未见新的官方模型或小版本，72小时独立测评亦无可复核增量。",
+  "coverage": "覆盖2026-12-08 08:30至2026-12-09 08:30（Asia/Shanghai），优先最近24小时并回查7天漏项；市场采用2026-12-08各地最近完整交易日。AceCamp只读检查2026-12-08限定来源，普通/归档均分页至nextCursor=null，普通端20篇、归档端0篇；本期实读5篇并精选3篇。免费社区检索实际运行Reddit、Hacker News、GitHub，YouTube因yt-dlp不可用而未完成。",
+  "takeaways": [
+    "Anthropic已把密码分析风险控制落到产品层：新规则禁止用Claude改进破解广泛使用密码学的方法，防护覆盖Opus 5.5、Fable 5.2与Mythos 5.2；公司预计影响少于0.006%的Opus会话，但承认合法数学与密码学研究存在误拦风险。",
+    "微软公开提出五项AI安全立法建议，其中包括政府评测、云端KYC和对危险前沿模型发布的延迟/叫停权；这是公司政策主张，不是已经生效的美国法律。",
+    "Synopsys FY2026 Q4收入26.12亿美元、非GAAP EPS 4.42美元，并给出FY2027收入111亿至112亿美元指引；Yext收入基本持平但调整后EBITDA率升至31.6%，软件盈利改善并不等于所有AI软件收入同步高增。",
+    "12月8日纳指涨0.84%、标普500涨0.48%，但Nasdaq官方SOX跌0.81%；10年美债约5.00%、美元指数104.73、Brent结算90.75美元，折现率与能源成本仍限制高久期TMT估值修复。",
+    "AceCamp渠道样本把算力约束进一步下沉到HBM、载板、液冷和软件生态；Qwen/平头哥、北美TPU与Agent Teams三篇均为匿名单一样本，量化结论未当作公司披露。"
+  ],
+  "sectionOverviews": {
+    "technology": {
+      "summary": "科技主线的新增信息集中在安全边界、企业商业化与软件盈利。Anthropic把密码分析风险控制直接嵌入三款现役模型，给出受影响会话比例，同时承认误拦风险；微软则把AI安全立法具体化到能力限制、政府评测、云端KYC、韧性和国际合作。OpenAI与Millennium的多年协议说明金融机构仍愿意为ChatGPT、Codex和驻场工程投入，但合同金额、席位和ROI均未披露。Synopsys、Yext财报显示软件盈利能力改善，不过前者受益于EDA/AI设计需求，后者总ARR仍基本持平，不能据此外推整个AI软件行业。",
+      "points": [
+        "变化：AI安全从CEO观点和自律原则转向产品级拦截及可立法的执行工具；企业AI合作继续向联合工程和垂直工作流深化。",
+        "分歧/反证：Anthropic承认合法研究可能被误拦；微软建议尚非法律；OpenAI-Millennium未披露合同经济性；Yext总ARR同比近乎持平且小客户ARR下降25%。",
+        "观察：密码分析防护的误报与申诉机制、美国AI安全法案是否形成跨党派文本、OpenAI金融行业合同的使用深度、Synopsys FY2027指引兑现和Yext企业ARR续增。"
+      ]
+    },
+    "markets": {
+      "summary": "12月8日美国大盘反弹，但结构仍偏软件而非半导体：标普500涨0.48%、纳指涨0.84%，SOX官方口径跌0.81%。10年美债收益率约4.996%，较前一日仅降0.9bp；2年期升至约4.811%，美元指数升至104.73，Brent与WTI分别结算90.75和82.29美元，表明FOMC前资金成本和地缘溢价仍高。亚洲主要指数普遍上涨，港股南向净买入98.31亿港元，但公开日频外资数据不完整，未把供应商“主力资金”估计当作全市场净流入。",
+      "points": [
+        "变化：美国科技股出现反弹，但SOX继续落后；亚洲韩股最强、港股获得可识别的南向增量买盘。",
+        "分歧/反证：SOX公开行情源存在收盘值与涨跌幅差异，本期采用Nasdaq官方当日口径；美国上涨家数仍少于下跌家数，反弹宽度有限。",
+        "观察：FOMC决定与2年期收益率、SOX能否重新跟随纳指、Brent供应扰动、南向资金持续性及台湾/韩国外资日频数据。"
+      ]
+    },
+    "research": {
+      "summary": "12月8日AceCamp限定列表普通端返回20篇、归档端0篇，本期只读5篇并精选3篇。Qwen渠道纪要称平头哥M890可承担中小模型训练和部分后训练，但旗舰预训练及Agent强化仍依赖英伟达，V900路线尚处软硬件磨合；北美CSP纪要把TPU交付瓶颈指向HBM、ABF载板、陶瓷基板与液冷；Agent Teams纪要则认为金融和高科技先行，医疗与公用事业受合规约束。三者均为匿名专家单一样本，未来订单、份额和性能差距缺少公司或客户交叉验证。",
+      "points": [
+        "变化：竞争焦点从单卡峰值转向端到端训练可用性、供应链穿透管理、数据治理与FDE交付。",
+        "分歧/反证：渠道对TPU订单、国产模型差距和2027产能的量化判断激进，且未获公司披露支持；新硬件的网络、故障率、断点续训仍可能推迟规模化。",
+        "观察：M890/V900公开规格与真实训练复现、TPU非存储物料认证、Agent Teams从POC到生产的转化率和可审计ROI。"
+      ]
+    }
+  },
+  "items": [
+    {
+      "id": "anthropic-cryptanalysis-safeguards-20261208",
+      "category": "产业链新闻",
+      "title": "Anthropic上线密码分析安全限制：覆盖三款模型，并承认误拦风险",
+      "summary": "Anthropic于12月8日更新Usage Policy并上线密码分析防护，禁止利用Claude开发新方法或改进现有方法以破解广泛使用的密码学，或解决其底层数学难题。防护覆盖Opus 5.5、Fable 5.2和Mythos 5.2，适用于所有客户，包括Cyber Verification Program。公司估计少于0.006%的Opus会话受影响，并明确承认合法密码学、数学研究可能出现误报。",
+      "why": "安全控制已从原则层进入模型运行时边界，可能影响科研机构、网络安全团队和高端模型采用；误报率与申诉机制将决定实际摩擦。",
+      "source": "Anthropic官方更新",
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "publishedAt": "2026-12-08",
+      "evidence": "官方披露；0.006%为公司估计，不是独立审计。允许加密实现、非密码学量子算法和密码代码漏洞研究，但会对相似提示触发额外限制。",
+      "tags": [
+        "Anthropic",
+        "AI安全",
+        "密码学",
+        "产业链新闻"
+      ],
+      "archiveSummary": "Anthropic对三款模型上线密码分析防护，预计影响少于0.006%会话，但承认合法研究误拦风险。"
+    },
+    {
+      "id": "microsoft-ai-safety-legislation-proposal-20261208",
+      "category": "产业链新闻",
+      "title": "微软提出五项AI安全立法建议：主张政府可延迟或叫停危险前沿模型",
+      "summary": "微软总裁Brad Smith于12月8日呼吁美国在2027年上半年通过跨党派AI安全立法，建议包括对危险能力设定法律边界、政府评测先进前沿模型、云服务KYC、事件响应与关键基础设施韧性、国际合作。微软同时主张监管聚焦最先进系统，避免对开放权重和较小模型施加过宽负担。",
+      "why": "若转化为法律，前沿模型的发布节奏、云端客户识别和合规成本都会变化，并影响大模型公司的资本开支与产品上线风险。",
+      "source": "Microsoft官方博客",
+      "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "publishedAt": "2026-12-08",
+      "evidence": "属于微软政策主张，不是已通过法案；政府评测和叫停权的适用阈值、程序与司法审查仍未形成正式文本。",
+      "tags": [
+        "Microsoft",
+        "AI监管",
+        "产业链新闻",
+        "科技政策"
+      ],
+      "archiveSummary": "微软提出五项AI安全立法建议，包括政府评测、云KYC及延迟或叫停危险前沿模型的权限。"
+    },
+    {
+      "id": "openai-millennium-multiyear-agreement-20261208",
+      "category": "产业链新闻",
+      "title": "OpenAI与Millennium扩大多年合作：ChatGPT、Codex与驻场工程并行",
+      "summary": "OpenAI宣布与资产管理机构Millennium签署多年协议，扩大ChatGPT、Codex和OpenAI专业支持的使用范围，并继续由应用AI工程师与Millennium业务及技术团队协作。公告强调金融工作流和定制落地，但未披露合同金额、席位、最低消费或生产率指标。",
+      "why": "金融机构采用正从单点工具扩展到模型、编码代理和联合工程，但缺少合同经济性与ROI数据，暂不能估算收入贡献。",
+      "source": "OpenAI官方",
+      "url": "https://openai.com/index/millennium-expands-openai-access/",
+      "publishedAt": "2026-12-08",
+      "evidence": "官方合作披露；未提供价格、席位、使用量和审计后的效率指标，不能写成已验证的显著收入增量。",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Codex",
+        "AI商业化",
+        "产业链新闻"
+      ],
+      "archiveSummary": "OpenAI与Millennium签署多年合作，扩大ChatGPT、Codex及联合工程使用，但未披露合同经济性。"
+    },
+    {
+      "id": "synopsys-fy2026-q4-earnings-20261208",
+      "category": "产业链新闻",
+      "title": "Synopsys FY2026 Q4财报（截至2026-10-31）",
+      "summary": "Synopsys第四财季收入26.12亿美元，同比增约15.8%；GAAP EPS 0.84美元，非GAAP EPS 4.42美元，非GAAP营业利润率43.6%。公司给出FY2027收入111亿至112亿美元、非GAAP EPS 19.04至19.12美元、自由现金流约31亿美元的指引；Q1收入指引28.25亿至28.75亿美元。",
+      "why": "EDA与IP需求是AI芯片资本开支向软件层传导的重要验证；高利润率和FY2027指引支持需求韧性，但GAAP与调整后利润差距需要继续审视。",
+      "source": "Synopsys官方IR",
+      "url": "https://investor.synopsys.com/news/news-details/2026/Synopsys-Posts-Financial-Results-for-Fourth-Quarter-and-Fiscal-Year-2026/default.aspx",
+      "publishedAt": "2026-12-08",
+      "evidence": "公司财报口径；GAAP EPS明显低于非GAAP EPS，调整项目与最终10-K仍需结合阅读。盘后涨幅不等于对全年指引的长期确认。",
+      "tags": [
+        "Synopsys",
+        "财报",
+        "半导体",
+        "EDA",
+        "产业链新闻"
+      ],
+      "archiveSummary": "Synopsys Q4收入26.12亿美元、非GAAP EPS 4.42美元，FY2027收入指引111亿至112亿美元。"
+    },
+    {
+      "id": "yext-fy2027-q3-earnings-20261208",
+      "category": "产业链新闻",
+      "title": "Yext FY2027 Q3财报（截至2026-10-31）",
+      "summary": "Yext第三财季收入1.1178亿美元，同比基本持平；GAAP摊薄EPS 0.11美元，非GAAP EPS 0.22美元，调整后EBITDA 3540万美元、利润率31.6%。ARR为4.424亿美元，企业客户ARR同比增2%，但5万美元以下客户ARR同比降25%；总客户净留存率96%。九个月经营现金流5220万美元。",
+      "why": "盈利改善和企业ARR增长支持AI营销工作流的商业化，但总ARR停滞、小客户收缩说明需求并非全面扩张。",
+      "source": "Yext提交SEC的8-K及财报附件",
+      "url": "https://www.sec.gov/Archives/edgar/data/1614178/000162828026077810/ex991q3fy27earningsrelease.htm",
+      "publishedAt": "2026-12-08",
+      "evidence": "SEC附件为公司披露；非GAAP EPS高于市场公开一致预期约0.19美元，收入约与预期持平。未在本附件核验到完整下一季度正式指引。",
+      "tags": [
+        "Yext",
+        "财报",
+        "软件",
+        "AI商业化",
+        "产业链新闻"
+      ],
+      "archiveSummary": "Yext收入基本持平但调整后EBITDA率31.6%；企业ARR增2%，小客户ARR降25%。"
+    },
+    {
+      "id": "global-macro-rates-oil-20261209",
+      "category": "宏观点评",
+      "title": "海外宏观：FOMC前短端上行、美元强，油价受中东供应扰动推升",
+      "summary": "12月8日收盘附近，10年美债收益率约4.996%、日变动-0.9bp，2年期约4.811%、+1.5bp；美元指数升0.08%至104.73。Brent近月结算90.75美元/桶、+1.0%，WTI近月82.29美元/桶、+0.9%，报价时点均为当日结算；中东设施遇袭带来供应溢价。",
+      "why": "短端和美元偏强意味着融资成本尚未缓解，油价上行又增加数据中心电力与通胀尾部风险，对高久期TMT估值形成双重约束。",
+      "source": "Reuters全球市场收盘",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-08/",
+      "publishedAt": "2026-12-08",
+      "evidence": "收益率、美元和油价来自同一收盘时点附近；未混用不同合约，Brent/WTI均为当日近月结算。FOMC决定尚未发生，不写成既成事实。",
+      "tags": [
+        "宏观点评",
+        "美债",
+        "美元",
+        "原油",
+        "地缘冲突"
+      ],
+      "archiveSummary": "FOMC前2年期收益率和美元上行，Brent/WTI因中东供应扰动上涨，TMT资金成本仍高。"
+    },
+    {
+      "id": "china-politburo-economic-policy-20261207-catchup",
+      "category": "宏观点评",
+      "title": "中国宏观补录：政治局部署2027年经济工作，强调积极财政与适度宽松货币",
+      "summary": "12月7日中央政治局会议提出2027年实施更加积极有效的财政政策和适度宽松的货币政策，把扩大内需与就业优先置于突出位置，并要求促进投资止跌回稳、稳住房地产、完善资本市场稳市机制。会议是政策方向部署，未披露新增工具额度、实施日期或实际投放。",
+      "why": "政策基调有利于风险偏好和科技投资预期，但从宣布到财政支出、信贷投放与资本市场资金仍有传导时滞，不能写成已形成直接增量资金。",
+      "source": "新华社通稿（工信部转载）",
+      "url": "https://scca.miit.gov.cn/xwdt/szyw/art/2026/art_933a7050fd924d05ac5dc6eff11ed94d.html",
+      "publishedAt": "2026-12-07",
+      "evidence": "本条为前日截点后的漏项补录；区分方向性部署与具体实施，未把稳市机制解读为无条件放水。",
+      "tags": [
+        "宏观点评",
+        "中国政策",
+        "财政政策",
+        "货币政策",
+        "资本市场"
+      ],
+      "archiveSummary": "政治局部署2027年积极财政和适度宽松货币政策，但未披露额度或实际投放。"
+    },
+    {
+      "id": "us-market-review-20261208",
+      "category": "市场资金面",
+      "title": "美国市场：软件反弹、SOX逆势跌0.81%，宽度仍有限",
+      "summary": "12月8日道指涨0.63%、标普500涨0.48%、纳指涨0.84%，科技板块领涨；Nasdaq官方SOX收于8,918.65点、跌0.81%，半导体未同步修复。公开宽度估计显示上涨1,575家、下跌1,827家，涨跌家数仍偏弱；未取得与20日均量同口径的全市场成交量数据。",
+      "why": "指数反弹主要由软件与部分大型科技驱动，而SOX和宽度未确认，尚不能判断为AI硬件获得全面增量买盘。",
+      "source": "Reuters与Nasdaq官方指数",
+      "url": "https://indexes.nasdaq.com/index/overview/sox",
+      "publishedAt": "2026-12-08",
+      "evidence": "大盘数值来自Reuters，SOX采用Nasdaq官方当日口径；其他公开源对SOX收盘值/涨跌幅存在差异，未混合使用。宽度为公开供应商估计，不等同交易所全市场净流入。",
+      "tags": [
+        "市场资金面",
+        "美股",
+        "SOX",
+        "科技股"
+      ],
+      "archiveSummary": "美股大盘反弹但SOX跌0.81%，上涨家数少于下跌家数，软件修复尚未扩散至半导体。"
+    },
+    {
+      "id": "asia-market-review-20261208",
+      "category": "市场资金面",
+      "title": "亚洲市场：主要指数普涨，港股南向净买入98.31亿港元",
+      "summary": "12月8日，上证综指涨1.08%；恒指涨0.90%、恒生科技涨1.33%，南向资金净买入98.31亿港元。日经225涨0.65%，KOSPI涨2.00%，台湾加权涨0.23%。韩国公开报道显示外资仍偏卖出，但未取得一致金额；日本外资仅有周频口径，未伪造日频数据。",
+      "why": "亚洲风险偏好回升，但可识别增量资金主要来自南向，其他市场的外资方向与指数涨幅并不完全一致。",
+      "source": "亚洲市场公开收盘汇总与证券时报南向数据",
+      "url": "https://www.stcn.com/article/detail/4371989.html",
+      "publishedAt": "2026-12-08",
+      "evidence": "港股资金为港股通买卖差额；A股未使用已停止披露的北向净买额，也未使用供应商“主力净流入”估计。韩国、台湾外资日频金额缺口保留。",
+      "tags": [
+        "市场资金面",
+        "A股",
+        "港股",
+        "日本",
+        "韩国",
+        "台湾"
+      ],
+      "archiveSummary": "亚洲主要指数普涨，港股南向净买入98.31亿港元；其他市场外资日频数据不完整。"
+    },
+    {
+      "id": "acecamp-qwen-pingtouge-m890-v900-20261208",
+      "category": "调研纪要",
+      "title": "Qwen/平头哥渠道纪要：M890覆盖中小模型，V900仍待训练栈验证",
+      "summary": "匿名专家称，M890可支持百亿参数级模型端到端训练及旗舰模型部分后训练，但Agent强化学习和更大规模预训练仍依赖英伟达；V900计划补齐后训练并尝试更大模型。该样本还称V900将以超节点和云上租赁为主。所有型号、产能与路线图均未获阿里官方交叉验证。",
+      "why": "这把国产算力约束从峰值算力进一步拆到显存带宽、网络、故障率、断点续训与软件生态，能解释模型路线与算力供给的实际耦合。",
+      "source": "AceCamp本营（授权只读全文）",
+      "url": "https://www.acecamptech.com/article/detail/70570111",
+      "publishedAt": "2026-12-08",
+      "evidence": "单一匿名专家观点，不是Qwen或平头哥官方披露；纪要中的未来型号、产能、收入占比与监管判断均待验证。",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "Qwen",
+        "平头哥",
+        "国产算力"
+      ],
+      "research": {
+        "meetingDate": "2026-12-08",
+        "savedAt": "2026-12-08T15:27:00+08:00",
+        "updatedAt": "2026-12-08T15:28:26+08:00",
+        "sample": "单一匿名专家；非公司管理层公开访谈",
+        "topics": [
+          {
+            "heading": "训练能力边界",
+            "bullets": [
+              "样本称M890可覆盖中小模型端到端训练",
+              "旗舰预训练和Agent强化仍受带宽与软件栈限制"
+            ],
+            "text": "受访者把可用性拆分为SFT、对齐、通用强化与Agent强化四阶段，并称M890目前可承担前三阶段，第四阶段仍依赖CUDA生态。该判断缺少公开训练日志和对照实验。"
+          },
+          {
+            "heading": "V900与超节点",
+            "bullets": [
+              "计划以64/128卡超节点和云上供给为主",
+              "新硬件仍需解决网络、故障率与断点续训"
+            ],
+            "text": "纪要称V900将优先用于内部核心训练，外部以定向租赁为主；软硬件Bug可能使扩容遵循数百卡到上千柜的渐进路径。具体卡数和时间表未获官方确认。"
+          },
+          {
+            "heading": "数据与商业化",
+            "bullets": [
+              "真实业务Trace被视为Agent训练的重要数据",
+              "中小模型服务私有化与混合云"
+            ],
+            "text": "样本认为阿里生态的数据回流可提供成功/失败轨迹，但任何客户数据用于训练都需要授权与脱敏。中小模型本地部署仍可能通过云资源和MaaS组件形成商业绑定。"
+          },
+          {
+            "heading": "分歧与待验证",
+            "bullets": [
+              "路线图、产能和HBM来源均为渠道预测",
+              "需官方规格、模型卡和可复现实测"
+            ],
+            "text": "不能由单一样本推断千问新模型的实际训练硬件。后续应核验V900公开规格、Qwen团队模型卡、端到端训练稳定性及不同硬件的总拥有成本。"
+          }
+        ]
+      },
+      "archiveSummary": "渠道样本称M890覆盖中小模型和部分后训练，V900拟补齐更大训练任务，但路线图和产能未获官方确认。"
+    },
+    {
+      "id": "acecamp-north-america-tpu-memory-20261207",
+      "category": "调研纪要",
+      "title": "北美CSP渠道纪要：TPU需求激进上修，但非存储物料或成主要瓶颈",
+      "summary": "匿名专家称，北美TPU相关存储预算上行由大客户订单、HBM预锁和DDR5价格共同驱动，但ABF材料、陶瓷基板、PCB、液冷与先进封装可能比HBM更先限制交付。样本给出的OpenAI、Anthropic订单和2027产量数字极大，未获相关公司确认，应作为供应链压力测试而非事实口径。",
+      "why": "资本开支能否转化为可用算力取决于多层物料、液冷基础设施和交付罚则，不能只看芯片或HBM名义订单。",
+      "source": "AceCamp本营（授权只读全文）",
+      "url": "https://www.acecamptech.com/article/detail/70570103",
+      "publishedAt": "2026-12-07",
+      "evidence": "单一匿名供应链专家；订单量、价格、客户名称和出货预测均未获Google、OpenAI、Anthropic、Broadcom或MediaTek交叉验证。",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "TPU",
+        "HBM",
+        "CSP",
+        "供应链"
+      ],
+      "research": {
+        "meetingDate": "2026-12-07",
+        "savedAt": "2026-12-08T15:33:19+08:00",
+        "updatedAt": "2026-12-08T15:33:31+08:00",
+        "sample": "单一匿名北美CSP供应链专家",
+        "topics": [
+          {
+            "heading": "需求与预算假设",
+            "bullets": [
+              "样本称2027存储采购预算显著上行",
+              "订单跨2027至2029年分批交付"
+            ],
+            "text": "受访者将预算增长归因于TPU订单、HBM预锁和DDR5/LPDDR5X价格数量双升，但大额订单数字未获客户或供应商公开确认，不能据此计算确定收入。"
+          },
+          {
+            "heading": "瓶颈从HBM外溢",
+            "bullets": [
+              "ABF材料、陶瓷基板、PCB与液冷被列为关键约束",
+              "存储备货与非存储短缺可能结构错配"
+            ],
+            "text": "样本认为即使HBM配额充足，载板、玻纤布、MLCC、冷板和CDU仍会压低可实现出货；这一框架比单纯比较HBM供给更接近整机交付，但各物料缺口需供应商验证。"
+          },
+          {
+            "heading": "客户迁移成本",
+            "bullets": [
+              "不同加速器液冷基础设施难以直接复用",
+              "延期罚则与预付款降低取消灵活性"
+            ],
+            "text": "纪要称TPU与英伟达方案在冷板、CDU及行级管路上存在差异，切换需要基础设施改造。合同罚则和长交期预付款可能锁定订单，却也把上游承诺风险留给供应链。"
+          },
+          {
+            "heading": "反证与观察",
+            "bullets": [
+              "激进订单不等于同年出货",
+              "关注实际封装、液冷和载板认证"
+            ],
+            "text": "后续需用Google Cloud、Broadcom、MediaTek、存储厂商与台积电公开信息交叉验证，并区分意向、锁产能、预付款、生产和最终交付。"
+          }
+        ]
+      },
+      "archiveSummary": "渠道样本认为TPU交付将受ABF、陶瓷基板、PCB和液冷等非存储物料约束，激进订单数字未获官方确认。"
+    },
+    {
+      "id": "acecamp-agent-teams-enterprise-adoption-20261208",
+      "category": "调研纪要",
+      "title": "北美Agent Teams渠道纪要：金融与高科技先行，FDE和数据治理成为成本中心",
+      "summary": "匿名专家对2027年Agent Teams持谨慎乐观判断：金融、法律和高科技流程更规范，较适合多智能体落地；制造业处于局部深化，医疗与公共事业仍受合规和社会约束。项目成本正从模型订阅扩展到数据治理、系统集成和FDE，模型厂商与交付商的分工仍未稳定。",
+      "why": "Agent商业化的瓶颈正在从模型能力转向数据、权限、审计与持续运维，决定企业AI预算能否从POC转为生产。",
+      "source": "AceCamp本营（授权只读全文）",
+      "url": "https://www.acecamptech.com/article/detail/70570104",
+      "publishedAt": "2026-12-08",
+      "evidence": "单一匿名专家观点；行业增速、合同结构和不同模型性能差距为渠道判断，未获客户样本、合同或独立基准交叉验证。",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "Agent Teams",
+        "企业AI",
+        "FDE"
+      ],
+      "research": {
+        "meetingDate": "2026-12-08",
+        "savedAt": "2026-12-08T15:29:07+08:00",
+        "updatedAt": "2026-12-08T15:30:51+08:00",
+        "sample": "单一匿名北美企业AI交付专家",
+        "topics": [
+          {
+            "heading": "行业落地梯度",
+            "bullets": [
+              "金融、高科技和专业服务最成熟",
+              "制造业局部深化，医疗与公用事业较慢"
+            ],
+            "text": "受访者认为结构化流程、清晰权限和可审计数据让金融/法律更适合Agent Teams；制造业需要调用成熟工程组件，医疗和公用事业的限制更多来自监管与社会责任，而非模型参数。"
+          },
+          {
+            "heading": "交付成本重构",
+            "bullets": [
+              "数据治理、清洗和系统集成由实施方承担",
+              "FDE成为POC转生产的核心瓶颈"
+            ],
+            "text": "模型厂商倾向聚焦参数定制、部署和订阅收入，把低毛利现场工作交给咨询与集成商。客户因此需要为前端工程单独预算，模型价格下降未必带来项目总成本等比例下降。"
+          },
+          {
+            "heading": "商业模式与黏性",
+            "bullets": [
+              "上线后仍需模型订阅与持续运维",
+              "交付商可能从总集成转为渠道与运维角色"
+            ],
+            "text": "纪要称合同前期规划和FDE占比较高，Token成本只是其中一部分。即使客户直接与模型厂商签订订阅合同，数据漂移、异常处理和模型微调仍提高运维黏性。"
+          },
+          {
+            "heading": "分歧与待验证",
+            "bullets": [
+              "国内外模型差距的倍数判断缺乏统一任务设置",
+              "需观察生产转化率、审计指标与真实ROI"
+            ],
+            "text": "样本对不同模型质量和行业增长的量化差距非常激进，未给出版本、推理档位、成本、任务集和样本量，不能当作独立测评。后续应寻找可复现实测和客户案例。"
+          }
+        ]
+      },
+      "archiveSummary": "渠道样本称Agent Teams先落地金融与高科技，数据治理、FDE和持续运维成为项目成本与瓶颈。"
+    }
+  ],
+  "marketDashboard": {
+    "tradeDate": "2026-12-08",
+    "snapshot": [
+      {
+        "label": "纳斯达克",
+        "displayValue": "24,026.11",
+        "change": 0.84,
+        "displayChange": "+0.84%",
+        "note": "美国常规交易收盘"
+      },
+      {
+        "label": "标普500",
+        "displayValue": "7,257.08",
+        "change": 0.48,
+        "displayChange": "+0.48%",
+        "note": "美国常规交易收盘"
+      },
+      {
+        "label": "道琼斯",
+        "displayValue": "50,738.80",
+        "change": 0.63,
+        "displayChange": "+0.63%",
+        "note": "美国常规交易收盘"
+      },
+      {
+        "label": "SOX",
+        "displayValue": "8,918.65",
+        "change": -0.81,
+        "displayChange": "-0.81%",
+        "note": "Nasdaq官方当日口径"
+      },
+      {
+        "label": "美国10年期国债",
+        "displayValue": "5.00%",
+        "change": -0.9,
+        "displayChange": "-0.9 bp",
+        "note": "收盘附近4.996%"
+      }
+    ],
+    "snapshotNote": "均为2026-12-08当地最近完整交易日/收盘附近口径；SOX采用Nasdaq官方当日数值，10年期收益率变动以基点表示。公开行情源对SOX值与涨跌幅存在差异，未混合使用。",
+    "performance": [
+      {
+        "name": "纳斯达克",
+        "changePct": 0.84
+      },
+      {
+        "name": "标普500",
+        "changePct": 0.48
+      },
+      {
+        "name": "道琼斯",
+        "changePct": 0.63
+      },
+      {
+        "name": "SOX",
+        "changePct": -0.81
+      },
+      {
+        "name": "上证综指",
+        "changePct": 1.08
+      },
+      {
+        "name": "恒生指数",
+        "changePct": 0.9
+      },
+      {
+        "name": "恒生科技",
+        "changePct": 1.33
+      },
+      {
+        "name": "日经225",
+        "changePct": 0.65
+      },
+      {
+        "name": "KOSPI",
+        "changePct": 2
+      },
+      {
+        "name": "台湾加权",
+        "changePct": 0.23
+      }
+    ],
+    "movers": [
+      {
+        "symbol": "YEXT",
+        "name": "Yext",
+        "session": "常规交易",
+        "asOf": "2026-12-08 16:00 ET",
+        "changePct": 15.02,
+        "relativeVolume20d": 4.1,
+        "volumeNote": "公开行情估计约为此前20个完整交易日均量4.1倍；供应商口径",
+        "catalyst": "FY2027 Q3非GAAP EPS高于一致预期，调整后EBITDA率升至31.6%。",
+        "url": "https://www.sec.gov/Archives/edgar/data/1614178/000162828026077810/ex991q3fy27earningsrelease.htm"
+      },
+      {
+        "symbol": "MSFT",
+        "name": "Microsoft",
+        "session": "常规交易",
+        "asOf": "2026-12-08 16:00 ET",
+        "changePct": 3.99,
+        "relativeVolume20d": null,
+        "volumeNote": "未取得可靠20日量比；不写放量",
+        "catalyst": "科技板块反弹；同日公司发布AI安全立法建议，但不把政策博客直接断言为股价因果。",
+        "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+      },
+      {
+        "symbol": "SNPS",
+        "name": "Synopsys",
+        "session": "盘后",
+        "asOf": "2026-12-08 19:13 ET",
+        "changePct": 5.22,
+        "relativeVolume20d": null,
+        "volumeNote": "盘后涨跌以当日常规收盘为基准；未用全天成交量冒充盘后量比",
+        "catalyst": "公司发布FY2026 Q4结果及FY2027指引。",
+        "url": "https://investor.synopsys.com/news/news-details/2026/Synopsys-Posts-Financial-Results-for-Fourth-Quarter-and-Fiscal-Year-2026/default.aspx"
+      }
+    ],
+    "selectionNote": "精选3家公司：Yext满足常规交易绝对涨幅≥5%且量能显著，Synopsys满足盘后绝对涨幅≥5%，Microsoft作为大型云/软件代表补充。常规、盘后已分组；成交量不等于净流入。",
+    "sources": [
+      {
+        "name": "Reuters全球市场收盘",
+        "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-08/"
+      },
+      {
+        "name": "Nasdaq SOX官方指数",
+        "url": "https://indexes.nasdaq.com/index/overview/sox"
+      },
+      {
+        "name": "证券时报南向资金",
+        "url": "https://www.stcn.com/article/detail/4371989.html"
+      },
+      {
+        "name": "Synopsys官方IR",
+        "url": "https://investor.synopsys.com/news/news-details/2026/Synopsys-Posts-Financial-Results-for-Fourth-Quarter-and-Fiscal-Year-2026/default.aspx"
+      }
+    ]
+  },
+  "sourceChecks": [
+    {
+      "name": "OpenAI",
+      "status": "已检查",
+      "url": "https://openai.com/news/",
+      "note": "检查近24小时并回查7天；核验Millennium多年合作，未见新的模型、模型卡或公开价格变化。"
+    },
+    {
+      "name": "Anthropic",
+      "status": "已检查",
+      "url": "https://www.anthropic.com/news",
+      "note": "核验12月8日密码分析Usage Policy与三款模型防护；AI and Science活动有官方页面但未取得可核验全文字幕。"
+    },
+    {
+      "name": "Tibo @thsottiaux",
+      "status": "访问受限",
+      "url": "https://x.com/thsottiaux",
+      "note": "独立检查近24小时原帖/回复并回查7天；公开索引显示12月8日有简短回应，但原帖全文受限，未发现可由Release Notes或定价页确认的新套餐事实，未收录。"
+    },
+    {
+      "name": "DeepSeek",
+      "status": "已检查",
+      "url": "https://huggingface.co/deepseek-ai",
+      "note": "检查官网、GitHub/Hugging Face、API价格与开放方式；未核验到近24小时新模型或小版本。"
+    },
+    {
+      "name": "MiniMax",
+      "status": "已检查",
+      "url": "https://www.minimax.io/news",
+      "note": "检查官网、官方仓库、Hugging Face与API；M4/MFlashKV继续72小时后跟踪，未发现新的可复核独立测评增量。"
+    },
+    {
+      "name": "Qwen",
+      "status": "已检查",
+      "url": "https://github.com/QwenLM",
+      "note": "检查官网、GitHub/Hugging Face、模型卡与API；未见近24小时新模型或小版本。AceCamp Qwen纪要按匿名渠道资料单列，不当作官方披露。"
+    },
+    {
+      "name": "Kimi / Moonshot",
+      "status": "已检查",
+      "url": "https://platform.moonshot.cn/docs",
+      "note": "检查官方发布、模型开放与价格；未核验到近24小时新模型或小版本。"
+    },
+    {
+      "name": "GLM / Z.ai",
+      "status": "已检查",
+      "url": "https://z.ai/blog",
+      "note": "检查官网、GitHub/Hugging Face、API与产品页；未核验到近24小时新模型或小版本。"
+    },
+    {
+      "name": "StepFun",
+      "status": "已检查",
+      "url": "https://github.com/stepfun-ai",
+      "note": "检查官网、GitHub/Hugging Face与开放方式；未核验到近24小时新模型或小版本。"
+    },
+    {
+      "name": "其他中国模型公司",
+      "status": "已检查",
+      "url": "https://huggingface.co/models",
+      "note": "补查百度、腾讯、字节等公开模型渠道及近7天漏项；未发现满足原文核验与独立复现要求的新条目。"
+    },
+    {
+      "name": "Artificial Analysis / Epoch / METR",
+      "status": "已检查",
+      "url": "https://artificialanalysis.ai/",
+      "note": "逐项检查新模型72小时窗口；未取得针对M4/Qwen4的新版本、推理档位、任务设置和成本均完整的可复核结果。Epoch/METR亦未见同窗口新评测。"
+    },
+    {
+      "name": "Gavin Baker",
+      "status": "已检查",
+      "url": "https://x.com/GavinSBaker",
+      "note": "检查本人、Atreides、论坛主办方及主持人近24小时并回查7天；Boston Investment Conference原始音视频/字幕/文字稿仍未公开。"
+    },
+    {
+      "name": "Brad Gerstner / Altimeter",
+      "status": "已检查",
+      "url": "https://x.com/altcap",
+      "note": "检查本人、Altimeter及节目渠道近24小时并回查7天；未核验到新长帖或访谈。"
+    },
+    {
+      "name": "Sarah Guo",
+      "status": "已检查",
+      "url": "https://x.com/saranormous",
+      "note": "检查本人、Conviction及播客公开渠道；未核验到近24小时可收录长帖或新访谈。"
+    },
+    {
+      "name": "Elad Gil",
+      "status": "已检查",
+      "url": "https://x.com/eladgil",
+      "note": "检查本人、博客与公开访谈渠道；未核验到近24小时可收录原文。"
+    },
+    {
+      "name": "Sundar Pichai",
+      "status": "已检查",
+      "url": "https://blog.google/inside-google/message-ceo/",
+      "note": "跨平台检查本人/Google、主持人与活动方、YouTube及播客并回查7天；未见新的本人长访谈。"
+    },
+    {
+      "name": "Andy Jassy",
+      "status": "已检查",
+      "url": "https://www.aboutamazon.com/about-us/leadership-principles",
+      "note": "跨平台检查本人/Amazon、活动方、YouTube及播客并回查7天；未见新的本人长访谈。"
+    },
+    {
+      "name": "The Information",
+      "status": "仅线索",
+      "url": "https://www.theinformation.com/",
+      "note": "实查12月8日公开标题、导语和可读部分；订阅墙处停止。相关OpenAI标题未用作事实，未绕过访问限制。"
+    },
+    {
+      "name": "FUNDA AI",
+      "status": "已检查",
+      "url": "https://fundaai.substack.com/",
+      "note": "检查Substack最新文章日期、公开段落及公开X索引；未见比12月7日已入库观点更晚且可核验的实质更新。"
+    },
+    {
+      "name": "Elon Musk本人X",
+      "status": "访问受限",
+      "url": "https://x.com/elonmusk",
+      "note": "独立检查近24小时科技相关帖子；原帖全文受限，第三方索引中的Starship预测未冒充已读原帖。"
+    },
+    {
+      "name": "SpaceX官方",
+      "status": "部分完成",
+      "url": "https://x.com/SpaceX",
+      "note": "独立检查官方X、官网与IR活动；官方X全文受限，12月8日Wells Fargo活动未取得公开文字稿，未据摘要扩写。"
+    },
+    {
+      "name": "Ara Kharazian",
+      "status": "部分完成",
+      "url": "https://econlab.substack.com/",
+      "note": "检查Ramp作者页、Econ Lab、X/LinkedIn及YouTube；X/LinkedIn公开全文受限，未核验到近24小时新研究正文。"
+    },
+    {
+      "name": "Ramp AI Index",
+      "status": "已检查",
+      "url": "https://ramp.com/data/ai-index",
+      "note": "检查AI Index、Economics Lab、公司社媒与方法页；最新可见数据仍未覆盖新的12月8日统计期，未外推Ramp客户样本。"
+    },
+    {
+      "name": "Coatue",
+      "status": "已检查",
+      "url": "https://www.coatue.com/c/takes",
+      "note": "检查Takes、Public Markets Update、X及互链YouTube/LinkedIn；未核验到近24小时新原文。"
+    },
+    {
+      "name": "Apollo",
+      "status": "已检查",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark",
+      "note": "检查Daily Spark、2027 Outlook、播客及Torsten Slok/Marc Rowan公开渠道；最新Outlook日期为12月7日，无需重复昨日已覆盖的宏观线索。"
+    },
+    {
+      "name": "美国主要科技公司IR/SEC",
+      "status": "已检查",
+      "url": "https://www.sec.gov/edgar/search/",
+      "note": "逐公司核对Apple、Microsoft、Alphabet、Amazon、Meta、NVIDIA、Tesla、IBM、Oracle、Netflix、TI、Lam、AMD、Intel、Broadcom、Micron、Sandisk、AXT及重要软件公司；本期收录Synopsys与Yext财报，未把未发布业绩当成财报。"
+    },
+    {
+      "name": "Claude Duet / NVIDIA活动 / SpaceX业绩",
+      "status": "部分完成",
+      "url": "https://www.anthropic.com/",
+      "note": "检查产品页、开发者文档、活动分项公告与SpaceX官网/IR；未取得Claude Duet、NVIDIA重大活动或SpaceX季度业绩的新增可核验原文。"
+    },
+    {
+      "name": "美伊 / 俄乌 / 中美 / 美国选举",
+      "status": "已检查",
+      "url": "https://www.reuters.com/world/",
+      "note": "检查近24小时公开原始与主流报道；伊朗称停止直接接触但仍对谈判开放、俄乌与美国财政争议仍在演变，未把表态写成停火或已落实政策。中东设施遇袭对油价的传导已并入海外宏观卡。"
+    },
+    {
+      "name": "last30days免费社区检索",
+      "status": "部分完成",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "note": "实际运行v3.28.1，窗口2026-12-08至12-09，仅启用Reddit、YouTube、Hacker News、GitHub且禁用浏览器Cookie/付费后端；得到Reddit 13、HN 13、GitHub 11条候选，但无候选通过相关性排序。YouTube因yt-dlp不可用为skipped-unconfigured，不能写成无讨论。"
+    },
+    {
+      "name": "AceCamp / Cubox",
+      "status": "已检查",
+      "url": "https://www.acecamptech.com/",
+      "note": "只读服务连接已验证。普通与归档分别分页至nextCursor=null；普通20篇、归档0篇，按限定列表实读5篇并精选3篇。不读批注/AI insight，不改变收藏状态。来源搜索受索引覆盖限制，不宣称全库穷尽。"
+    },
+    {
+      "name": "Wind / 市场图表",
+      "status": "部分完成",
+      "url": "https://audreyyuan-svg.github.io/",
+      "note": "Wind已由用户安装，但本会话未暴露可调用工具。行情速览、当日涨跌图和科技异动使用公开核验数据；SOX/CSP/IGV/10Y四组完整对齐历史序列不足，按规则省略整个重点趋势栏目。"
+    },
+    {
+      "name": "重大科技监管/宏观政策/美国SOX/中日韩台资金面/新增信源自检",
+      "status": "已完成",
+      "url": "https://audreyyuan-svg.github.io/",
+      "note": "发布前完成清单：微软/Anthropic监管增量、政治局政策补录、Nasdaq官方SOX、亚洲各市场及南向资金、The Information/FUNDA/Elon/SpaceX均已实查并标注缺口。"
+    }
+  ],
+  "updatedAt": "2026-12-09T08:30:00+08:00"
+}
