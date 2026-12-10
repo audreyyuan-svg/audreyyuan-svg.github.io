@@ -1,0 +1,655 @@
+{
+  "date": "2026-12-10",
+  "title": "AI Tracker日报｜AI治理进入可量化干预；Fed再加息，AI资本开支分化",
+  "intro": "过去24小时的主线不是单一模型发布，而是AI从能力竞赛转向治理、资源效率与商业回报的量化验证。OpenAI公开了暴力风险干预和真实请求能耗口径，Anthropic用50个代理实验比较多种治理机制；企业端，Ramp样本显示Anthropic支出继续上升而OpenAI回落。宏观端，美联储加息25bp并释放偏鹰路径，半导体仍由Broadcom、Micron等个股催化支撑。",
+  "coverage": "统计区间为2026-12-09 08:30至2026-12-10 08:30（Asia/Shanghai），优先近24小时并回查前7天漏项；市场使用各地最近完整交易日。",
+  "takeaways": [
+    "OpenAI首次披露暴力风险干预的队列结果：启用新机制后潜在伤害他人消息减少43%，但仍属内部测量，误报率与申诉体验待独立核验。",
+    "Anthropic的50代理实验显示，明确书面规则比模糊激励更能提升紧急修复与评审质量；治理机制本身正成为多代理系统的性能变量。",
+    "Ramp的8.5万余家美国企业样本显示，11月AI采用率升至57.8%，Anthropic支出环比增5.5%，OpenAI降6.2%；样本不能外推全市场收入。",
+    "美联储加息25bp至4.00%—4.25%，10年期美债收益率回落约7bp但仍接近4.94%；高资金成本继续约束AI项目的回报门槛。",
+    "Broadcom FY2026 Q4 AI芯片收入同比增245%，Adobe FY2027指引低于市场预期，AI基础设施与应用软件的收入兑现继续分化。"
+  ],
+  "sectionOverviews": {
+    "technology": {
+      "summary": "技术线的增量集中在可测量治理、资源效率和企业采购结构。OpenAI与Anthropic都给出内部实验数据，但尚缺独立复现；Ramp样本与Broadcom财报支持AI基础设施需求仍强，Adobe的偏弱指引则提示应用层收入兑现并非线性。中国模型公司未见可核验的新模型或小版本正式发布，相关官方渠道、模型卡、GitHub/Hugging Face、价格页均逐项检查并记录缺口。",
+      "points": [
+        "变化：安全干预、能耗和多代理治理开始用真实队列或受控实验量化。",
+        "分歧：企业采用率上升并不等于所有厂商收入同步增长；应用层指引仍承压。",
+        "观察：独立复现实验、误报与申诉数据、单位任务成本，以及中国模型后续72小时测评。"
+      ]
+    },
+    "markets": {
+      "summary": "美联储加息后，长端收益率回落但美元走强，油价因库存增加下跌。美股大盘近乎持平，SOX上涨2.65%，半导体的个股催化强于指数风险偏好；亚洲主要市场普遍回落，韩国与台湾外资净卖出。资金面更像高利率下的结构性配置，而非全面风险扩张。",
+      "points": [
+        "变化：Fed加息25bp；SOX显著跑赢大盘，Brent与WTI收低。",
+        "分歧：利率回落缓和折现压力，但美元走强、亚洲外资流出限制风险偏好。",
+        "观察：美国通胀与点阵路径、科技债利差、AI资本开支回报和亚洲外资连续性。"
+      ]
+    },
+    "research": {
+      "summary": "前一北京时间自然日通过只读限定检索核验21篇AceCamp元数据，并精读其中与本期主线直接相关的3篇：Gemini企业落地、豆包/Seed商业化与NAND供需。纪要均为单一受访者或渠道样本，不能替代公司披露；共同指向数据重力、主动式Agent接受度、推理成本与存储价格锁定仍是落地约束。",
+      "points": [
+        "变化：企业AI从个人助手向工作流代理迁移，但跨云数据成本仍是障碍。",
+        "反证：主动推送接受度低、开源竞争和库存结转削弱乐观预测。",
+        "观察：生产环境席位渗透、Seed真实单位成本、eSSD锁量与锁价差异。"
+      ]
+    }
+  },
+  "items": [
+    {
+      "id": "openai-violence-interventions-20261209",
+      "category": "产业链新闻",
+      "title": "OpenAI披露ChatGPT暴力风险干预结果",
+      "summary": "OpenAI称，新机制包括更早警示、结束对话以及最长24小时账户暂停。内部估算显示可提前约60%介入；在启用队列中，潜在伤害他人的消息减少43%。",
+      "why": "安全机制开始从政策表述进入队列级效果测量，但误报率、申诉流程和外部审计仍未披露，不能把内部结果视为独立验证。",
+      "source": "OpenAI官方",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt/",
+      "publishedAt": "2026-12-09",
+      "evidence": "官方内部测量；未见独立审计。",
+      "tags": [
+        "OpenAI",
+        "AI安全",
+        "官方披露"
+      ]
+    },
+    {
+      "id": "openai-energy-water-real-queries-20261209",
+      "category": "产业链新闻",
+      "title": "OpenAI公开真实请求能耗与用水口径",
+      "summary": "OpenAI基于2026年7月ChatGPT与Codex真实请求、覆盖超过四分之一推理容量的数据，披露中位请求耗电0.33Wh、平均2.9Wh；直接用水中位0.002mL、平均0.97mL，美国间接用水中位0.91mL。",
+      "why": "真实请求分布优于单一基准，但口径不含API、训练、芯片制造和数据中心建设，不能据此推算全生命周期足迹。",
+      "source": "OpenAI官方",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "publishedAt": "2026-12-09",
+      "evidence": "官方生产数据；边界条件已披露。",
+      "tags": [
+        "OpenAI",
+        "数据中心",
+        "能耗",
+        "官方披露"
+      ]
+    },
+    {
+      "id": "openai-mazda-astra-20261209",
+      "category": "产业链新闻",
+      "title": "Mazda与OpenAI展示汽车设计代理Astra",
+      "summary": "官方案例称，碰撞吸能罐在更低重量下接近翻倍吸能且峰值力相当；但局部车鼻压力下降12.8%的方案反而提高整车风阻。另一个2017 CX-5多代理仿真方案风阻下降9.3%。",
+      "why": "案例同时给出成功与失败，说明局部优化不能替代整车级验证；数据仍为合作方自测。",
+      "source": "OpenAI与Mazda官方",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+      "publishedAt": "2026-12-09",
+      "evidence": "官方案例；未见独立复现。",
+      "tags": [
+        "OpenAI",
+        "Agent",
+        "汽车",
+        "开发者体验"
+      ]
+    },
+    {
+      "id": "anthropic-multi-agent-governance-20261209",
+      "category": "模型测评",
+      "title": "Anthropic比较多代理系统的治理机制",
+      "summary": "在50个代理、每小时200个请求、持续8小时的实验中，默认机制紧急修复率20%、正确评审率33%；明确书面规则提升至100%和80%。配额/消息机制把修复率推至81%，但评审率仅41%/61%；每请求1美元的价格信号效果有限。",
+      "why": "治理规则会直接影响代理协作质量；实验来自模型厂商，场景与模型外推性仍需独立复现。",
+      "source": "Anthropic Research",
+      "url": "https://www.anthropic.com/research/multi-agent-governance",
+      "publishedAt": "2026-12-09",
+      "evidence": "官方受控实验；非第三方基准。",
+      "tags": [
+        "Anthropic",
+        "多代理",
+        "模型测评",
+        "官方自测"
+      ]
+    },
+    {
+      "id": "gavin-baker-morgan-stanley-interview-20261208",
+      "category": "投资人观点",
+      "title": "Gavin Baker：高利率与供给约束或降低AI泡沫风险",
+      "summary": "Baker在Morgan Stanley约40分钟访谈中称，利率、晶圆与电力约束有助于限制无纪律扩张；其熊市情景是超级智能经济回报与扩散速度未知、叠加政策错误。他还讨论开源生态对收入与算力需求的影响。",
+      "why": "这是原始完整访谈而非二手转述；观点属于投资人判断，不是公司披露或独立测评。",
+      "source": "Morgan Stanley YouTube",
+      "url": "https://www.youtube.com/watch?v=fdZFcKp4fpA",
+      "publishedAt": "2026-12-08",
+      "evidence": "已核验原视频与字幕；约38:24讨论开放权重。",
+      "tags": [
+        "Gavin Baker",
+        "投资人观点",
+        "AI资本开支"
+      ]
+    },
+    {
+      "id": "ramp-ai-index-december-2026",
+      "category": "产业链新闻",
+      "title": "Ramp：11月企业AI采用率升至57.8%",
+      "summary": "Ramp基于8.5万余家美国企业样本称，11月AI采用率环比升1个百分点至57.8%；OpenAI支出环比降6.2%，Anthropic增5.5%。截至12月4日当周，Anthropic token支出份额60.7%，OpenAI为34.2%。",
+      "why": "企业交易数据能观察付费行为，但仅覆盖Ramp客户与其可见支付渠道，不等于全市场收入或token份额。",
+      "source": "Ramp AI Index",
+      "url": "https://ramp.com/data/ai-index-dec-2026",
+      "publishedAt": "2026-12-09",
+      "evidence": "Ramp自有交易样本；非全市场统计。",
+      "tags": [
+        "Ramp",
+        "Ara Kharazian",
+        "AI商业化",
+        "企业采用"
+      ]
+    },
+    {
+      "id": "apollo-fed-wrong-battle-20261209",
+      "category": "投资人观点",
+      "title": "Apollo：高利率未必显著冷却AI数据中心建设",
+      "summary": "Torsten Slok认为，当前利率水平对AI数据中心扩张的约束有限，真正风险包括高估值、选举、超大规模云厂商信用利差、开源竞争、投资回报和电网瓶颈。",
+      "why": "这是机构情景判断，提示资金成本传导可能慢于传统周期；不应当作项目回报的实证结论。",
+      "source": "Apollo Daily Spark",
+      "url": "https://www.apollo.com/institutional/insights-news/insights/daily-spark/the-fed-is-fighting-the-wrong-battle",
+      "publishedAt": "2026-12-09",
+      "evidence": "机构观点；非公司指引。",
+      "tags": [
+        "Apollo",
+        "Torsten Slok",
+        "投资人观点",
+        "数据中心"
+      ]
+    },
+    {
+      "id": "broadcom-fy2026-q4-earnings-20261209",
+      "category": "产业链新闻",
+      "title": "Broadcom FY2026 Q4财报（截至2026-11-01）",
+      "summary": "季度营收354亿美元、同比增97%，GAAP EPS 3.22美元、调整后EPS 3.91美元；经营现金流143亿美元、资本开支9亿美元、自由现金流133亿美元。AI芯片收入223亿美元、同比增245%；公司指引FY2027 Q1营收387亿美元、调整后营业利润率66%。",
+      "why": "AI芯片收入增速验证定制加速器需求，但高基数、客户集中与供电约束仍是后续观察重点。",
+      "source": "Broadcom业绩公告",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-inc-announces-fourth-quarter-211500261.html",
+      "publishedAt": "2026-12-09",
+      "evidence": "公司实际业绩与指引；市场一致预期营收约349亿美元、调整后EPS约3.83美元。",
+      "tags": [
+        "Broadcom",
+        "财报",
+        "半导体",
+        "AI芯片"
+      ]
+    },
+    {
+      "id": "adobe-fy2026-q4-earnings-20261209",
+      "category": "产业链新闻",
+      "title": "Adobe FY2026 Q4财报（截至2026-11-27）",
+      "summary": "季度营收68.7亿美元、同比增11%，GAAP EPS 4.80美元、调整后EPS 6.38美元，ARR 281亿美元，经营现金流28亿美元。AI-first收入超过4.5亿美元且同比增逾两倍；FY2027营收指引279亿—281亿美元，低于公开一致预期约290.5亿美元。",
+      "why": "AI产品收入增长快，但全年指引显示成熟创意软件的价格、席位和竞争压力仍在。",
+      "source": "Adobe官方",
+      "url": "https://news.adobe.com/news/2026/12/adobe-q4fy26-financial-results",
+      "publishedAt": "2026-12-09",
+      "evidence": "公司实际业绩与指引；一致预期来自公开市场报道。",
+      "tags": [
+        "Adobe",
+        "财报",
+        "软件",
+        "AI商业化"
+      ]
+    },
+    {
+      "id": "funda-ai-deepmeta-microdrama-20261209",
+      "category": "投资人观点",
+      "title": "FUNDA AI：AI微短剧降本未必改善工作室利润",
+      "summary": "公开文章称红果用户超过2亿、日均使用接近3小时；其渠道调研估计，写实AI微短剧成本约为真人制作的10%—15%，横店真人制作产出下降约四分之三，但工作室利润仍受平台分成与供给增加挤压。",
+      "why": "文章提供产业线索与反证，但数据来自投资人渠道样本，不能当作平台披露或独立行业统计。",
+      "source": "FUNDA AI Substack",
+      "url": "https://fundaai.substack.com/p/deepmeta-microdramas-are-a-tailwind",
+      "publishedAt": "2026-12-09",
+      "evidence": "免费公开段落；渠道调研归属已保留。",
+      "tags": [
+        "FUNDA AI",
+        "投资人观点",
+        "AI视频",
+        "中国互联网"
+      ]
+    },
+    {
+      "id": "fed-rate-hike-december-2026",
+      "category": "宏观点评",
+      "title": "海外宏观：Fed加息25bp，长端利率回落、美元走强",
+      "summary": "美联储一致决定将联邦基金目标区间上调25bp至4.00%—4.25%，并释放2027年仍可能加息的偏鹰信号。美债2Y约4.79%、日降约3bp，10Y约4.94%、降约7bp；DXY约105.12、升0.4%。Brent近月89.70美元、跌1.16%，WTI近月82.01美元、跌0.34%。",
+      "why": "长端回落暂时缓和估值压力，但政策利率抬升和美元走强提高融资门槛，AI基础设施项目更依赖可验证现金回报。",
+      "source": "Federal Reserve；Reuters",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm?v=2",
+      "publishedAt": "2026-12-09",
+      "evidence": "利率为12月9日美国市场报价；油价为同日近月合约收盘口径。",
+      "tags": [
+        "宏观点评",
+        "美联储",
+        "美债",
+        "原油"
+      ]
+    },
+    {
+      "id": "china-cpi-ppi-november-2026",
+      "category": "宏观点评",
+      "title": "中国宏观：11月CPI温和回升，PPI仍处高位",
+      "summary": "国家统计局公布11月CPI同比升0.6%、环比降0.2%，核心CPI同比升0.8%；食品价格同比降3.7%，服务价格升1.0%。PPI同比升5.3%、环比降0.3%，工业生产者购进价格同比升8.4%。",
+      "why": "消费端通胀温和而上游成本仍高，货币与财政传导需兼顾需求修复和企业利润挤压；本期未见新增正式流动性工具实施或实际投放公告。",
+      "source": "国家统计局",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1965487.html",
+      "publishedAt": "2026-12-09",
+      "evidence": "官方统计；区分同比与环比。",
+      "tags": [
+        "宏观点评",
+        "中国",
+        "CPI",
+        "PPI"
+      ]
+    },
+    {
+      "id": "us-market-recap-20261209",
+      "category": "市场资金面",
+      "title": "美国市场：大盘持平，SOX上涨2.65%",
+      "summary": "12月9日标普500收7258.07、涨0.01%，纳指24063.38、涨0.15%，道指50735.17、近乎持平；Nasdaq官方SOX收9170.68、涨2.65%。公开可核样本显示上涨1503家、下跌840家，但该样本并非全市场。",
+      "why": "半导体明显跑赢大盘，说明增量买盘仍集中于有财报或供给催化的硬件标的；缺少统一20日均量和ETF申赎口径，不能下结论为全面放量。",
+      "source": "Nasdaq；AP公开行情",
+      "url": "https://www.nasdaq.com/market-activity/index/sox/historical",
+      "publishedAt": "2026-12-09",
+      "evidence": "最近完整交易日收盘；成交量相对20日均量未获一致公开口径。",
+      "tags": [
+        "市场资金面",
+        "美股",
+        "SOX",
+        "半导体"
+      ]
+    },
+    {
+      "id": "asia-market-recap-20261209",
+      "category": "市场资金面",
+      "title": "亚洲市场：主要指数普跌，韩台外资净卖出",
+      "summary": "12月9日上证综指3635.07、跌0.12%，创业板跌1.35%，A股成交约1.42万亿元；恒指22443.29、跌0.49%，南向净买入约36.91亿港元。日经跌1.10%，KOSPI跌1.27%，台湾加权跌0.88%；韩国外资净卖出约9274亿韩元，台湾外资净卖出约357亿新台币。",
+      "why": "亚洲科技风险偏好弱于美股半导体；南向仍净买入但韩台外资转卖，说明区域资金并非同步。A股不使用供应商“主力净流入”替代全市场资金。",
+      "source": "各交易所及公开市场数据",
+      "url": "https://www.sse.com.cn/market/price/trends/",
+      "publishedAt": "2026-12-09",
+      "evidence": "各地最近完整交易日；日本未编造日频外资数据。",
+      "tags": [
+        "市场资金面",
+        "A股",
+        "港股",
+        "日本",
+        "韩国",
+        "台湾"
+      ]
+    },
+    {
+      "id": "acecamp-gemini-enterprise-20261209",
+      "category": "调研纪要",
+      "title": "Gemini企业落地：数据重力仍限制跨云Agent",
+      "summary": "单一企业AI从业者称，约25%—30%员工已全面使用AI，约一半场景向工作流代理迁移；真正完成数据平台改造仍需2—3年。模型自评可能偏向自身输出，跨云访问还受数据重力和出口费用限制。",
+      "why": "纪要补充生产环境约束，但样本单一且未经公司核验，不能外推企业市场。",
+      "source": "AceCamp授权收藏",
+      "url": "https://www.acecamptech.com/article/detail/70570178",
+      "publishedAt": "2026-12-09",
+      "evidence": "已只读核验全文；不使用平台AI摘要。",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "Gemini",
+        "企业AI"
+      ],
+      "research": {
+        "meetingDate": "2026-12-09",
+        "savedAt": "2026-12-09T22:47:12+08:00",
+        "updatedAt": "2026-12-09T22:47:17+08:00",
+        "sample": "单一企业AI从业者访谈；受访者观点，非Google披露。",
+        "topics": [
+          {
+            "heading": "核心结论",
+            "bullets": [
+              "AI使用从个人助手向工作流代理迁移",
+              "数据平台改造周期仍长"
+            ]
+          },
+          {
+            "heading": "分歧与待验证",
+            "bullets": [
+              "模型裁判存在自偏好",
+              "需跟踪生产席位、跨云成本和可量化ROI"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "acecamp-doubao-seed-20261209",
+      "category": "调研纪要",
+      "title": "豆包与Seed：主动推送、低价和生态完整度待验证",
+      "summary": "渠道受访者称，小豆包等主动推送功能除飞书场景外接受度偏低，生态仍不完整；Seed低价部分来自工程优化与渠道折扣，真实综合成本未必低于DeepSeek。视频生成还面临开源和多模型竞争。",
+      "why": "纪要为产品与渠道体验，不是字节跳动官方价格或模型卡；未来版本和参数传闻未作为事实收录。",
+      "source": "AceCamp授权收藏",
+      "url": "https://www.acecamptech.com/article/detail/70570199",
+      "publishedAt": "2026-12-09",
+      "evidence": "已只读核验全文；未采信未验证路线图。",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "豆包",
+        "Seed",
+        "中国模型"
+      ],
+      "research": {
+        "meetingDate": "2026-12-09",
+        "savedAt": "2026-12-09T22:45:59+08:00",
+        "updatedAt": "2026-12-09T22:46:12+08:00",
+        "sample": "单一渠道/产品观察者；非字节跳动公司披露。",
+        "topics": [
+          {
+            "heading": "产品与成本",
+            "bullets": [
+              "主动推送接受度依场景而异",
+              "低价需拆分工程效率与渠道折扣"
+            ]
+          },
+          {
+            "heading": "反证与观察",
+            "bullets": [
+              "开源视频模型增加竞争",
+              "跟踪API实付价格、留存和生产任务成功率"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "acecamp-nand-essd-20261208",
+      "category": "调研纪要",
+      "title": "NAND渠道：企业级SSD偏强，锁量不等于锁价",
+      "summary": "渠道样本称，Q4企业级SSD价格环比上涨约20%—30%，PCIe 4/5颗粒报价约0.55美元/GB；消费需求偏弱。受访者预计2027年约55%—60%产能转向企业级SSD，约50%出货量已锁定，但价格并未完全锁定。",
+      "why": "AI存储需求强，但渠道库存结转、消费疲弱和锁量不锁价构成反证；数字需等待厂商财报与合同口径交叉验证。",
+      "source": "AceCamp授权收藏",
+      "url": "https://www.acecamptech.com/article/detail/70570146",
+      "publishedAt": "2026-12-08",
+      "evidence": "已只读核验全文；单一匿名渠道样本。",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "NAND",
+        "企业级SSD",
+        "AI硬件"
+      ],
+      "research": {
+        "meetingDate": "2026-12-08",
+        "savedAt": "2026-12-09T10:58:27+08:00",
+        "updatedAt": "2026-12-09T10:59:07+08:00",
+        "sample": "单一匿名NAND渠道受访者；非闪存厂商披露。",
+        "topics": [
+          {
+            "heading": "供需与价格",
+            "bullets": [
+              "eSSD需求强于消费存储",
+              "锁量不代表锁定最终价格"
+            ]
+          },
+          {
+            "heading": "反证与观察",
+            "bullets": [
+              "渠道库存结转可能放大短期报价",
+              "跟踪原厂利用率、合同价和实际出货"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "marketDashboard": {
+    "tradeDate": "2026-12-09",
+    "snapshot": [
+      {
+        "label": "纳斯达克综合",
+        "displayValue": "24,063.38",
+        "change": 0.15,
+        "displayChange": "+0.15%",
+        "note": "12月9日常规收盘"
+      },
+      {
+        "label": "标普500",
+        "displayValue": "7,258.07",
+        "change": 0.01,
+        "displayChange": "+0.01%",
+        "note": "12月9日常规收盘"
+      },
+      {
+        "label": "道琼斯",
+        "displayValue": "50,735.17",
+        "change": -0.01,
+        "displayChange": "约-0.01%",
+        "note": "12月9日常规收盘"
+      },
+      {
+        "label": "SOX",
+        "displayValue": "9,170.68",
+        "change": 2.65,
+        "displayChange": "+2.65%",
+        "note": "Nasdaq官方价格指数"
+      },
+      {
+        "label": "美国10年期国债",
+        "displayValue": "4.94%",
+        "change": -6.88,
+        "displayChange": "-6.88bp",
+        "note": "12月9日美国市场报价"
+      }
+    ],
+    "snapshotNote": "均为当地最近完整交易日或明确报价时点；指数收盘与国债收益率不混用盘中口径。",
+    "performance": [
+      {
+        "name": "SOX",
+        "changePct": 2.65
+      },
+      {
+        "name": "纳斯达克综合",
+        "changePct": 0.15
+      },
+      {
+        "name": "标普500",
+        "changePct": 0.01
+      },
+      {
+        "name": "道琼斯",
+        "changePct": -0.01
+      }
+    ],
+    "movers": [
+      {
+        "symbol": "MU",
+        "name": "Micron",
+        "session": "regular",
+        "asOf": "2026-12-09 16:00 ET",
+        "changePct": 11.13,
+        "relativeVolume20d": null,
+        "volumeNote": "未取得可一致核验的20日量比，不标注放量",
+        "catalyst": "CHIPS法案相关回购限制到期等公开催化",
+        "url": "https://www.nasdaq.com/market-activity/stocks/mu"
+      },
+      {
+        "symbol": "SNPS",
+        "name": "Synopsys",
+        "session": "regular",
+        "asOf": "2026-12-09 16:00 ET",
+        "changePct": 6.7,
+        "relativeVolume20d": null,
+        "volumeNote": "未取得可一致核验的20日量比",
+        "catalyst": "软件与半导体设计工具板块反弹",
+        "url": "https://www.nasdaq.com/market-activity/stocks/snps"
+      },
+      {
+        "symbol": "ADBE",
+        "name": "Adobe",
+        "session": "regular",
+        "asOf": "2026-12-09 16:00 ET",
+        "changePct": -5.7,
+        "relativeVolume20d": null,
+        "volumeNote": "公开报价存在小幅差异，取约数且不标注放量",
+        "catalyst": "FY2027营收指引低于公开一致预期",
+        "url": "https://news.adobe.com/news/2026/12/adobe-q4fy26-financial-results"
+      }
+    ],
+    "selectionNote": "按绝对涨跌幅与明确基本面催化筛选；成交量不等于净流入。历史四组序列未能完整对齐，因此按最高优先规则省略重点趋势栏目。",
+    "sources": [
+      {
+        "name": "Nasdaq SOX",
+        "url": "https://www.nasdaq.com/market-activity/index/sox/historical"
+      },
+      {
+        "name": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm?v=2"
+      },
+      {
+        "name": "Adobe",
+        "url": "https://news.adobe.com/news/2026/12/adobe-q4fy26-financial-results"
+      }
+    ]
+  },
+  "sourceChecks": [
+    {
+      "source": "OpenAI及核心成员",
+      "status": "已检查",
+      "detail": "核验官方Index、产品/安全与开发者材料；收录暴力风险干预、真实请求能耗和Mazda Astra案例。Tibo @thsottiaux 公开X原帖/回复受访问限制，未以搜索摘要冒充全文，未发现可由官方Release Notes交叉确认的新套餐变更。"
+    },
+    {
+      "source": "Anthropic及核心成员",
+      "status": "已检查",
+      "detail": "核验官方研究、产品页与开发者材料；收录多代理治理实验。Claude Duet产品页未见本窗口可核验的新版本发布。"
+    },
+    {
+      "source": "中国模型—DeepSeek",
+      "status": "已检查",
+      "detail": "检查官网、API价格、GitHub/Hugging Face与公开公告；近24小时及7天回查未见可核验的新模型或小版本正式发布。"
+    },
+    {
+      "source": "中国模型—MiniMax",
+      "status": "已检查",
+      "detail": "检查官网、模型/API文档、GitHub/Hugging Face与公开公告；未见可核验的新发布。"
+    },
+    {
+      "source": "中国模型—Qwen",
+      "status": "已检查",
+      "detail": "检查官网、模型卡、GitHub/Hugging Face、API价格与开放方式；未见可核验的新模型或小版本。"
+    },
+    {
+      "source": "中国模型—Kimi",
+      "status": "已检查",
+      "detail": "检查Moonshot/Kimi官方渠道、API文档、模型卡与代码仓库；未见可核验的新发布。"
+    },
+    {
+      "source": "中国模型—GLM/Z.ai",
+      "status": "已检查",
+      "detail": "检查官网、开放平台、GitHub/Hugging Face及价格页；未见可核验的新版本。"
+    },
+    {
+      "source": "中国模型—StepFun及其他",
+      "status": "已检查",
+      "detail": "检查StepFun及主要中国模型公司官方发布、模型卡、代码仓库与开放方式；未见需要建立72小时专题的新模型。豆包/Seed仅收录授权渠道体验并明确非官方发布。"
+    },
+    {
+      "source": "独立测评—Artificial Analysis/Epoch/METR",
+      "status": "已检查",
+      "detail": "逐项检查近24小时并回查7天；未发现针对本窗口新模型、且公开方法与版本可完整核验的新测评。官方自测与独立测评分开标注。"
+    },
+    {
+      "source": "last30days补充检索",
+      "status": "部分完成",
+      "detail": "实际运行v3.28.1，days=1，检索Reddit、Hacker News、GitHub；Reddit 13条后部分超时，HN 8条、GitHub 4条。YouTube因yt-dlp缺失而跳过，未使用浏览器Cookie或付费后端。结果只用于发现线索，未把热度当证据。"
+    },
+    {
+      "source": "Gavin Baker",
+      "status": "已检查",
+      "detail": "核验12月8日Morgan Stanley完整原视频与字幕并收录；继续查Boston Investment Conference主办方、主持人与本人渠道，仍未见10月29日场次的公开原始音视频/文字稿。"
+    },
+    {
+      "source": "Brad Gerstner/Altimeter、Sarah Guo、Elad Gil",
+      "status": "已检查",
+      "detail": "检查本人、机构、播客/活动方及公开X线索，近24小时与7天回查未见可核验且未入库的新长访谈或重要原帖；受限页面未扩写。"
+    },
+    {
+      "source": "Sundar Pichai与Andy Jassy",
+      "status": "已检查",
+      "detail": "跨本人/公司、主持人、YouTube与播客平台回查；未发现新的本人长访谈。旧采访与短剪未重复收录。"
+    },
+    {
+      "source": "Coatue",
+      "status": "已检查",
+      "detail": "检查Takes、Public Markets Update及公开社媒/视频互链，未见近24小时可核验的新原始观点。"
+    },
+    {
+      "source": "Apollo",
+      "status": "已检查",
+      "detail": "核验Daily Spark与官方研究，收录Torsten Slok关于利率与AI数据中心的观点；按机构判断标注。"
+    },
+    {
+      "source": "Ara Kharazian",
+      "status": "已检查",
+      "detail": "检查Ramp作者页、Econ Lab及可公开读取社媒；本期没有独立于Ramp指数、可完整核验的新个人文章。X/LinkedIn受限部分未扩写。"
+    },
+    {
+      "source": "Ramp AI",
+      "status": "已检查",
+      "detail": "核验12月AI Index公开文章、样本量、指标分母和统计期并收录；明确Ramp客户样本不外推全体美国企业。"
+    },
+    {
+      "source": "FUNDA AI",
+      "status": "已检查",
+      "detail": "检查Substack最新文章日期与公开段落及公开X线索；收录12月9日微短剧文章并保留投资人/渠道归属。"
+    },
+    {
+      "source": "The Information",
+      "status": "受限",
+      "detail": "检查免费公开标题、导语与可合法读取部分；订阅墙处停止。未把仅有线索写成确认事实，重要主题回到公司公告核验。"
+    },
+    {
+      "source": "Elon Musk本人X",
+      "status": "受限",
+      "detail": "单独检查与科技/宏观相关公开原帖线索；原帖读取受限，未用索引摘要冒充全文，未收录日常帖。"
+    },
+    {
+      "source": "SpaceX官方",
+      "status": "已检查",
+      "detail": "单独检查官方X、官网与公开公告；未见本窗口可核验的季度分部营收、资本开支、经营利润、现金流与指引更新。"
+    },
+    {
+      "source": "美国主要科技公司IR/SEC",
+      "status": "已检查",
+      "detail": "逐项检查Apple、Microsoft、Alphabet、Amazon/AWS、Meta、NVIDIA、Tesla、IBM、Oracle、Netflix、TI、Lam、AMD、Intel、Broadcom、Micron、Sandisk与AXT的IR/SEC和财报日历；收录Broadcom、Adobe，未把未发布财报当业绩。"
+    },
+    {
+      "source": "NVIDIA/GTC与产品文档",
+      "status": "已检查",
+      "detail": "检查官方主旨、分项公告与开发者文档，未发现本窗口需要补录的新欧洲GTC分项发布；官方性能指标未与独立实测混写。"
+    },
+    {
+      "source": "Cubox/AceCamp",
+      "status": "已完成",
+      "detail": "只读实查文件夹列表，仅有未分类目录；按AceCamp关键词限定搜索并核验原URL，普通/归档分页均持续到nextCursor=null。普通列表21篇、归档0篇，按ID/URL去重；精读3篇并收录，不读取批注或平台AI insight，不改变任何状态。来源搜索受索引覆盖限制，不能称全库穷尽。"
+    },
+    {
+      "source": "美国宏观、战争与政治",
+      "status": "已检查",
+      "detail": "核验Fed公告、美债、美元与近月油价；另查美伊、俄乌、中美及美国选举。谈判与安全保证未当作停火或已实施政策，未核验战场主张不收录。"
+    },
+    {
+      "source": "中国宏观政策",
+      "status": "已检查",
+      "detail": "检查央行、金融监管总局、证监会、财政部和国家统计局；收录CPI/PPI。未发现新的流动性工具正式实施、额度或实际投放公告。"
+    },
+    {
+      "source": "美国市场/SOX",
+      "status": "已检查",
+      "detail": "使用最近完整交易日并核验Nasdaq官方SOX。成交量相对20日均量与ETF申赎缺少一致公开口径，已明确缺口。"
+    },
+    {
+      "source": "中日韩台资金面",
+      "status": "已检查",
+      "detail": "逐市场核验最近完整交易日；使用南向与韩台交易所外资数据。未编造北向日频净流入或日本日频外资数据。"
+    },
+    {
+      "source": "Wind/市场图表",
+      "status": "工具未暴露",
+      "detail": "用户已安装Wind，但本会话未暴露可调用工具。公开源不足以取得SOX、四大CSP、IGV与10Y日期完整对齐的真实历史序列，故按规则省略整个重点趋势栏目；保留已核验行情速览、当日涨跌图和科技异动。"
+    }
+  ],
+  "updatedAt": "2026-12-10T08:35:00+08:00"
+}
