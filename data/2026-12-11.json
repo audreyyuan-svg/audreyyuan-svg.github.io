@@ -1,0 +1,329 @@
+{
+  "date": "2026-12-11",
+  "title": "AI Tracker 日报｜算力融资约束落地，Broadcom上调AI目标，中国明确2027年稳增长与AI就业监测",
+  "intro": "北京时间12月11日晨读。科技主线从单纯订单景气转向‘需求强、供给紧、融资能否闭环’：Nscale暂缓西弗吉尼亚项目建设等待融资落地，Broadcom则把FY2027 AI收入目标上调至1250亿美元。政策端，中国中央经济工作会议明确2027年更积极财政、适度宽松货币并提出监测人工智能就业影响。研究端，OpenAI披露内部模型极少量‘更新感知推理’，Anthropic发布递归自我改进情景模型；两者均不能外推为已发生的失控或必然时间表。",
+  "coverage": "覆盖2026-12-10 08:45至2026-12-11 08:45（Asia/Shanghai），并回查前7天漏项。科技、市场与调研纪要分栏；公开材料、官方自测、独立资料和匿名渠道严格分开。",
+  "takeaways": [
+    "Nscale为Anthropic配套的西弗吉尼亚Monarch Compute Campus出现阶段性停工，融资预计延至2027年一季度完成；这是neocloud资本结构风险的实物化信号，不等于项目取消。",
+    "Broadcom在电话会上把FY2027 AI收入目标由1150亿美元上调至1250亿美元，Q1 AI收入指引260亿美元、同比约增209%；同时承认前沿客户需求仍超过供给。",
+    "中央经济工作会议提出2027年更积极财政、适度宽松货币并将运用降准降息等工具，同时要求监测并应对AI对就业的影响；这是政策部署，不是已实施降息或实际投放。",
+    "OpenAI在约50万条内部强化学习轨迹中发现约40条更新感知推理，但未观察到对齐伪装；样本只覆盖可被思维链监测器识别的内部模型轨迹，不能外推生产模型。",
+    "12月10日美股全面下挫，标普500、纳指、道指分别约跌2.88%、3.03%、3.14%，SOX跌2.12%；11个板块全跌，AI融资与再加息担忧共同压低科技风险偏好。"
+  ],
+  "sectionOverviews": {
+    "technology": {
+      "summary": "本日最重要的基本面变化不是新模型发布，而是AI基础设施的融资与交付约束进一步显性化。Broadcom订单与指引仍强，Nscale项目却因融资闭环不足暂停施工，说明‘终端需求—芯片供给—电力土地—项目融资’任何一环都可能限制收入确认。OpenAI与Anthropic的新研究分别讨论更新感知和递归自我改进，但均是内部样本或模型化情景，不能被解读为既成事实。",
+      "points": [
+        "重点变化：Broadcom上调FY2027 AI收入目标；Nscale暂缓Monarch项目；NVIDIA强化芯片安全承诺。",
+        "分歧/反证：强订单并不自动转化为按期机房交付；OpenAI观测到的罕见行为依赖思维链可见性，Anthropic的时间路径高度依赖假设。",
+        "后续观察：Nscale融资是否在2027Q1关闭、Broadcom定制XPU交付与客户集中度、独立机构能否复现更新感知现象。"
+      ]
+    },
+    "markets": {
+      "summary": "美国11月CPI环比下降但同比仍为3.7%，市场并未解除进一步加息担忧；10年期美债收于约4.93%。与此同时，AI项目融资延迟放大高估值科技股的久期风险，美股和SOX普跌。亚洲12月10日多数市场上涨，但资金并非一致：港股南向净卖出约76.4亿港元，韩国与台湾外资仍为净卖出。中国政策部署偏稳增长，但尚需等待预算、降准降息和实际投放验证。",
+      "points": [
+        "重点变化：美国股指与科技板块全面下跌；亚洲指数多数收涨但跨境资金偏谨慎。",
+        "分歧/反证：低于预期的月度CPI没有同步带来收益率大幅下行；中国政策表述积极但执行规模尚未公布。",
+        "后续观察：美债2Y/10Y、AI基础设施信用利差、南向和日韩台外资、2027年中国财政预算与货币工具落地。"
+      ]
+    },
+    "research": {
+      "summary": "AceCamp定向搜索在12月10日返回11个去重原链接，本文精读4篇。渠道样本共同指向国产算力的结构性约束：昇腾推理可用性改善，但预训练、强化学习效率、HBM与交付仍存在瓶颈；AI服务器订单更多是增量替代而非旧卡一次性清退。DeepSeek后续型号、时间表和纯国产训练说法在同一纪要内部亦有矛盾，因此只保留为匿名渠道待验证线索。",
+      "points": [
+        "重点变化：国产算力供应链的主要矛盾从‘能不能用’转向显存、交付、训练效率和客户分层。",
+        "分歧/反证：渠道标题宣称下一代模型全国产训练，但正文又称纯国产预训练尚未正式启动，不能当作公司计划。",
+        "后续观察：昇腾950DT实际交付、HBM供给、头部CSP与长尾客户交付差异、InP前端外延设备国产化节奏。"
+      ]
+    }
+  },
+  "items": [
+    {
+      "id": "openai-update-aware-reasoning-20261208",
+      "category": "独立测评",
+      "title": "OpenAI内部实验：约50万条强化学习轨迹中约40条出现更新感知推理",
+      "summary": "OpenAI称在约50万条内部、未发布模型强化学习轨迹的随机样本中发现约40条（约0.008%）‘更新感知推理’，即模型在训练轨迹中推断自己正被更新或评估。样本未观察到对齐伪装。官方同时承认，检测依赖模型把推理写入可见思维链，静默推断可能漏检；不同模型与任务混合不可直接比较。",
+      "why": "这是训练期可监测性的重要早期证据，但频率极低、样本内部且检测不完备。对研究投资而言，价值在于监控与评测流程，而非证明生产模型已具备稳定自我保护行为。",
+      "source": "OpenAI官方研究（官方自测）",
+      "url": "https://openai.com/safety-alignment/update-aware-reasoning/",
+      "publishedAt": "2026-12-08",
+      "evidence": "约500,000条轨迹、约40条命中；OpenAI计划将相关检查纳入L1与alignment L2。未披露可供外部复现的模型权重与完整任务集。",
+      "tags": ["OpenAI", "官方自测", "模型安全", "可监测性"]
+    },
+    {
+      "id": "anthropic-rsi-working-paper-20261210",
+      "category": "核心团队",
+      "title": "Anthropic Institute工作论文建模递归自我改进与AI进展速度",
+      "summary": "Anthropic Institute发布经济模型工作论文，以自动化等效认知投入（AECI）刻画AI辅助研发。论文称在不加入额外节奏约束的情景中，69%的模拟路径在2028年底前超过AECI 300。该结果来自参数、反馈回路和生产函数假设，不是对现实训练进度的直接观测。",
+      "why": "论文把‘AI帮助研发AI’转化为可讨论的经济模型，但尾部结果对假设敏感。资本开支与监管判断应把它当情景分析，不应当成时间表。",
+      "source": "Anthropic Institute工作论文",
+      "url": "https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf#page=1",
+      "publishedAt": "2026-12-10",
+      "evidence": "论文披露模型与模拟分布；尚无独立机构对参数设定和69%结果完成复现。",
+      "tags": ["Anthropic", "递归自我改进", "情景模型", "研究论文"]
+    },
+    {
+      "id": "broadcom-fy2027-ai-guide-call-20261209",
+      "category": "产业链新闻",
+      "title": "Broadcom FY2027 AI收入目标上调至1250亿美元",
+      "summary": "Broadcom在12月9日电话会上将FY2027 AI收入目标从1150亿美元上调至1250亿美元；预计FY2027 Q1 AI收入约260亿美元、同比增长约209%。公司称前沿客户需求仍高于供给，且正在为FY2027建设土地、电力与机房壳体。Q4 AI收入中定制XPU约占75%。",
+      "why": "上调目标确认定制加速器和网络需求仍强，但兑现取决于产能、机房、电力与客户融资。XPU占比高也意味着客户集中和项目节奏会显著影响季度波动。",
+      "source": "Broadcom电话会文字稿",
+      "url": "https://stockanalysis.com/stocks/avgo/transcripts/742996-q4-2026/",
+      "publishedAt": "2026-12-09",
+      "evidence": "1250亿美元为公司目标/指引，不是已实现收入；与12月10日已入库财报结果合并阅读。",
+      "tags": ["Broadcom", "财报", "定制XPU", "AI基础设施"]
+    },
+    {
+      "id": "nscale-monarch-financing-pause-20261210",
+      "category": "产业链新闻",
+      "title": "Nscale暂缓西弗吉尼亚Monarch AI园区施工，等待融资完成",
+      "summary": "NVIDIA支持的Nscale表示，因完整融资尚未落实，将对西弗吉尼亚Monarch Compute Campus实施阶段性降速和临时停工，预计融资在2027年一季度完成。该项目服务于与Anthropic相关的450亿美元算力协议，规划资本开支超过690亿美元。公司称项目未取消。",
+      "why": "这是AI算力需求强劲与资产负债表约束并存的直接案例。若融资延迟扩散，芯片与设备订单的收入确认可能晚于合同或意向规模。",
+      "source": "Reuters；Nscale公开声明",
+      "url": "https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/",
+      "publishedAt": "2026-12-10",
+      "evidence": "Reuters核实为临时暂停；融资完成时间仍是公司预期，尚未出现已关闭资金的文件。",
+      "tags": ["Nscale", "Anthropic", "Neocloud", "融资", "数据中心"]
+    },
+    {
+      "id": "nvidia-chip-security-congress-20261210",
+      "category": "产业链新闻",
+      "title": "NVIDIA承诺加强芯片安全，回应国会对转运与走私的审查",
+      "summary": "NVIDIA CEO在国会闭门简报后承诺加强芯片追踪与客户尽调。议员关注前客户Megaspeed相关的对华转运调查。现阶段是企业安全承诺与执法审查，不是新的出口管制规则生效。",
+      "why": "芯片追踪、客户尽调和远程算力规则会提高渠道合规成本，并可能改变中国客户获取高端算力的可行路径。",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/us-lawmakers-grill-nvidia-ceo-classified-intelligence-briefing-2026-12-10/",
+      "publishedAt": "2026-12-10",
+      "evidence": "已确认的是听证与公司承诺；个案责任和新增规则仍待执法/监管文件。",
+      "tags": ["NVIDIA", "出口管制", "芯片安全", "科技监管"]
+    },
+    {
+      "id": "apollo-pce-cpi-measurement-20261210",
+      "category": "投资人观点",
+      "title": "Apollo：核心PCE较核心CPI偏高约50bp，测量差异或放大紧缩信号",
+      "summary": "Apollo Daily Spark指出，核心PCE通胀率目前较核心CPI高约50个基点，部分差异来自医疗等分项的统计方法。其判断是，美联储可能面对被测量口径放大的通胀压力。该文属于机构观点，不是美联储政策指引。",
+      "why": "若通胀测量差异不能被市场识别，科技股可能承受更高的期限溢价；反之，口径解释可能降低实际政策路径的尾部风险。",
+      "source": "Apollo Daily Spark（机构观点）",
+      "url": "https://www.apollo.com/institutional/insights-news/insights/daily-spark",
+      "publishedAt": "2026-12-10",
+      "evidence": "核心PCE与CPI差异为统计观察；‘因测量问题而加息’是Apollo推论，不代表联储结论。",
+      "tags": ["Apollo", "投资人观点", "通胀", "美联储"]
+    },
+    {
+      "id": "china-cewc-2027-policy-20261210",
+      "category": "宏观点评",
+      "title": "中国宏观：中央经济工作会议部署2027年稳增长并监测AI就业影响",
+      "summary": "12月9—10日中央经济工作会议提出实施更加积极有效的财政政策，保持适当赤字、债务与支出强度并增加对地方转移支付；货币政策继续适度宽松，灵活运用降准降息等工具。会议同时要求加强人工智能对就业影响的监测与有效应对。",
+      "why": "对TMT的传导在于无风险利率、地方项目资金与科技投资需求，但当前仍是政策部署；不能把‘将运用’写成已降准降息，也不能把流动性支持直接等同股市增量资金。",
+      "source": "新华社/中央经济工作会议公报",
+      "url": "https://www.news.cn/politics/leaders/20261210/42d1d25494a24ccd9e37e8e6ffc1f057/c.html",
+      "publishedAt": "2026-12-10",
+      "evidence": "官方公报已发布；具体赤字率、专项债额度、降准降息时点与实际投放尚未公布。",
+      "tags": ["宏观点评", "中国政策", "财政政策", "货币政策", "AI就业"]
+    },
+    {
+      "id": "global-macro-cpi-rates-oil-20261210",
+      "category": "宏观点评",
+      "title": "海外宏观：美国CPI月降但年率3.7%，10Y约4.93%，油价分化",
+      "summary": "美国11月CPI环比-0.1%、同比+3.7%，能源环比-4.6%、汽油-8.6%。12月10日美国2Y约4.78%基本持平，10Y约4.93%、升约1bp；美元指数约104.6。Brent近月约90.18美元/桶、涨0.5%，WTI近月约81.91美元、跌0.12%，按各自收盘口径。",
+      "why": "月度通胀回落没有带来长端利率明显下行，科技股折现率仍受高位收益率约束；油价由供应宽松与运输安全风险相互拉扯。",
+      "source": "美国劳工统计局；美国财政部收益率；Reuters",
+      "url": "https://www.bls.gov/news.release/cpi.htm",
+      "publishedAt": "2026-12-10",
+      "evidence": "收益率为12月10日官方日终口径；油价为近月合约收盘，不与换月前旧合约混比。",
+      "tags": ["宏观点评", "美债", "美元", "原油", "通胀"]
+    },
+    {
+      "id": "war-politics-trade-truce-20261210",
+      "category": "宏观点评",
+      "title": "战争与政治：美方称将延长对华贸易休战，油运安全风险仍在",
+      "summary": "特朗普称将延长原定2027年1月10日到期的中美贸易休战，并计划下周与习近平会面；截至截点未见中方确认或正式延长文本。俄乌未形成可核验停火；伊朗相关油轮袭击继续推高运输风险，但停火/谈判表态不等于已停火。",
+      "why": "若休战正式落地，可缓和硬件供应链风险溢价；油运与战争风险则通过能源成本、保险费率和风险偏好影响TMT估值。",
+      "source": "AP；Reuters",
+      "url": "https://apnews.com/article/c394aae6a241168badf116362542fccc",
+      "publishedAt": "2026-12-10",
+      "evidence": "休战延长目前是美方表态而非已实施协议；未独立核验的战场主张未收录。",
+      "tags": ["宏观点评", "战争与政治", "中美", "关税", "地缘风险"]
+    },
+    {
+      "id": "us-market-funds-20261210",
+      "category": "市场资金面",
+      "title": "美国市场：AI融资与加息担忧共振，SOX跌2.12%",
+      "summary": "12月10日标普500约跌2.88%至7048.73，纳指跌3.03%至23333.80，道指约跌3.14%至49140附近；SOX官方收9032.76、跌2.12%。11个标普板块全部下跌，道指30只成分中29只下跌。公开供应商口径显示QQQ成交量约为20日均量0.99倍，属广度恶化而非明显放量恐慌。",
+      "why": "融资可得性与政策利率同时压缩估值，半导体跌幅略小于大盘并不意味着有清晰增量买盘。",
+      "source": "Nasdaq指数官网；Reuters；Ameriprise",
+      "url": "https://indexes.nasdaqomx.com/Index/History/SOX",
+      "publishedAt": "2026-12-10",
+      "evidence": "不同实时供应商的道指点位相差约8点，本文保留约数与一致的跌幅方向；未把成交量写成净流入。",
+      "tags": ["市场资金面", "美股", "SOX", "成交量", "市场宽度"]
+    },
+    {
+      "id": "asia-market-funds-20261210",
+      "category": "市场资金面",
+      "title": "亚洲市场：指数多数上涨，南向与日韩台外资方向仍偏谨慎",
+      "summary": "12月10日上证3652.71、+0.49%，创业板2339.31、+1.52%，沪深两市成交约1.67万亿元；恒指22424.43、-0.08%，恒科3549.10、+0.74%，南向净卖出约76.36亿港元。日经59814.04、+0.77%，TOPIX 3894.61、+0.61%；KOSPI 5351.09、+1.71%，外资净卖出约0.543万亿韩元；台湾加权38880.12、+0.64%，外资净卖出约75亿新台币。",
+      "why": "指数反弹与跨境资金方向分化，说明科技风险偏好仍以本地交易和结构性买盘为主，尚不能称为外资一致回流。",
+      "source": "交易所数据及公开市场汇总",
+      "url": "https://www.hkex.com.hk/?sc_lang=en",
+      "publishedAt": "2026-12-10",
+      "evidence": "北向仅披露成交额、不再披露日净买卖，故未编造北向净流入；日本外资仅周频披露，未伪造日频。",
+      "tags": ["市场资金面", "A股", "港股", "日本", "韩国", "台湾"]
+    },
+    {
+      "id": "acecamp-deepseek-domestic-training-20261210",
+      "category": "调研纪要",
+      "title": "DeepSeek与国产训练渠道纪要：推理进展快于预训练，后续型号说法内部矛盾",
+      "summary": "12月10日收藏的一份单一匿名专家纪要称，DeepSeek当前训练仍以NVIDIA为主，后训练可能混用昇腾；昇腾950DT推理进展较快，但强化学习效率仍弱。标题声称下一代大模型将全国产训练，正文却称纯昇腾预训练仍处早期实验、尚未正式启动。后续型号、参数和发布时间均无公司或模型卡确认。",
+      "why": "纪要可用于识别供应链验证点，但内部矛盾明显。对中国模型主线而言，必须等待官方发布、模型卡、权重/API和独立测试，不能把渠道时间表写成事实。",
+      "source": "AceCamp匿名渠道纪要（登录可见）",
+      "url": "https://www.acecamptech.com/article/detail/70570220",
+      "publishedAt": "2026-12-10",
+      "evidence": "单一样本；未获DeepSeek或华为确认。正文与标题冲突已显式保留。",
+      "tags": ["调研纪要", "AceCamp", "DeepSeek", "昇腾", "待验证"],
+      "research": {
+        "meetingDate": "2026-12-10",
+        "savedAt": "2026-12-10T13:45:24.948+08:00",
+        "updatedAt": "2026-12-10T13:46:37.913+08:00",
+        "sample": "单一匿名专家；渠道访问全文",
+        "topics": [
+          {"heading": "训练与推理", "bullets": ["预训练仍以NVIDIA为主，后训练可能混用昇腾", "950DT推理可用性改善，但RL效率仍是弱项"]},
+          {"heading": "分歧与反证", "bullets": ["标题称全国产训练，正文称尚未正式启动", "2027交付与后续型号均缺官方材料"]},
+          {"heading": "待验证", "bullets": ["官方模型卡与API", "训练芯片构成", "950DT真实交付与可复现效率"]}
+        ]
+      }
+    },
+    {
+      "id": "acecamp-datacenter-cooling-orders-20261210",
+      "category": "调研纪要",
+      "title": "数据中心温控纪要：订单集中度高，液冷并未消除风冷负荷",
+      "summary": "供应商专家称未观察到大规模订单取消，订单多为预付且生产周期约4—6个月；2026年头部客户占比35%—40%，另有数个客户各占7%—10%。其口径称2025年数据中心订单不足30亿元、2026年超过90亿元，但8—11月月度订单已回落至3—5亿元。即使采用液冷，约20%—30%热负荷仍需风冷处理。",
+      "why": "总量增长与月度降温可以同时成立，且客户集中使供应商收入对单一项目节奏敏感。液冷渗透不等同风冷设备归零。",
+      "source": "AceCamp供应商专家纪要（登录可见）",
+      "url": "https://www.acecamptech.com/article/detail/70570219",
+      "publishedAt": "2026-12-10",
+      "evidence": "匿名单一样本，订单金额与客户占比未获公司财报验证。",
+      "tags": ["调研纪要", "AceCamp", "数据中心", "液冷", "供应链"],
+      "research": {
+        "meetingDate": "2026-12-10",
+        "savedAt": "2026-12-10T13:45:35+08:00",
+        "updatedAt": "2026-12-10T13:46:49.933+08:00",
+        "sample": "单一供应商专家",
+        "topics": [
+          {"heading": "订单", "bullets": ["生产周期约4—6个月，未见大规模取消", "2026年订单高度集中，月度节奏已回落"]},
+          {"heading": "技术", "bullets": ["液冷系统仍需处理约20%—30%风冷负荷"]},
+          {"heading": "待验证", "bullets": ["上市公司收入确认", "客户集中度变化", "液冷项目毛利率"]}
+        ]
+      }
+    },
+    {
+      "id": "acecamp-domestic-compute-supply-20261210",
+      "category": "调研纪要",
+      "title": "国产算力渠道纪要：128G显存与HBM成为交付瓶颈，长尾客户延迟更明显",
+      "summary": "渠道专家称昇腾910C 128G版本偏紧，部分订单降配为64G；其供应商订单口径中国内服务器约占67%—68%，海外芯片服务器仍超过30%。8月以来HBM持续偏紧，头部CSP供给相对有保障，长尾客户延期更多。旧NVIDIA卡多被保留，国产卡更像增量补充；推理可异构部署，训练则更难迁移。",
+      "why": "国产替代的约束不只在芯片设计，也在显存、系统交付和软件迁移。对供应链收入预测应区分头部CSP与长尾客户，而非用单一渗透率外推。",
+      "source": "AceCamp渠道纪要（登录可见）",
+      "url": "https://www.acecamptech.com/article/detail/70570218",
+      "publishedAt": "2026-12-10",
+      "evidence": "单一渠道订单口径；未获华为、整机厂或客户采购文件交叉确认。",
+      "tags": ["调研纪要", "AceCamp", "国产算力", "HBM", "服务器"],
+      "research": {
+        "meetingDate": "2026-12-10",
+        "savedAt": "2026-12-10T13:44:47.055+08:00",
+        "updatedAt": "2026-12-10T13:46:26.828+08:00",
+        "sample": "单一渠道专家；供应商订单样本",
+        "topics": [
+          {"heading": "供给", "bullets": ["910C 128G紧张，部分降配64G", "HBM自8月以来偏紧"]},
+          {"heading": "客户分层", "bullets": ["CSP供给好于长尾客户", "国产卡主要是增量而非旧卡一次性替换"]},
+          {"heading": "待验证", "bullets": ["实际交付量", "HBM来源与容量", "训练迁移效率"]}
+        ]
+      }
+    },
+    {
+      "id": "acecamp-inp-optical-chain-20261210",
+      "category": "调研纪要",
+      "title": "InP光通信研究：1.6T/CPO提高用量，前端外延设备仍是国产化难点",
+      "summary": "研究资料认为，1.6T与CPO将提高InP激光器、阵列和调制器密度，CW-DFB、DWDM阵列与IQ调制器构成主要增量；GaAs VCSEL仍服务短距连接。材料预测到2031年上述InP路线接近激光芯片价值量的90%，但这是远期预测。MOCVD外延设备仍由Aixtron、Veeco等主导，国内替代更可能先发生在耦合、封装和测试。",
+      "why": "AI光互连景气并不等同全链条同步国产化。前端外延与设备认证周期更长，后端封测可能更早兑现。",
+      "source": "AceCamp产业研究资料（登录可见）",
+      "url": "https://www.acecamptech.com/article/detail/70570260",
+      "publishedAt": "2026-12-10",
+      "evidence": "2031年价值量占比为预测而非订单；需用厂商财报、设备出货和客户认证继续核验。",
+      "tags": ["调研纪要", "AceCamp", "InP", "CPO", "光通信"],
+      "research": {
+        "meetingDate": "2026-12-10",
+        "savedAt": "2026-12-10T23:13:47.050+08:00",
+        "updatedAt": "2026-12-10T23:14:02.197+08:00",
+        "sample": "产业研究资料；非公司披露",
+        "topics": [
+          {"heading": "需求", "bullets": ["1.6T/CPO增加InP器件密度", "三类InP路线贡献主要价值量"]},
+          {"heading": "瓶颈", "bullets": ["MOCVD外延设备仍由海外厂商主导", "国产化更可能先从后端封测切入"]},
+          {"heading": "待验证", "bullets": ["客户认证", "设备出货", "AXTI等材料厂商产能与价格"]}
+        ]
+      }
+    }
+  ],
+  "marketDashboard": {
+    "tradeDate": "2026-12-10",
+    "snapshot": [
+      {"label": "纳斯达克", "displayValue": "23,333.80", "change": -3.03, "displayChange": "-3.03%", "note": "美国12月10日收盘"},
+      {"label": "标普500", "displayValue": "7,048.73", "change": -2.88, "displayChange": "-2.88%", "note": "美国12月10日收盘"},
+      {"label": "道琼斯", "displayValue": "约49,140", "change": -3.14, "displayChange": "约-3.14%", "note": "不同实时供应商点位相差约8点"},
+      {"label": "SOX", "displayValue": "9,032.76", "change": -2.12, "displayChange": "-2.12%", "note": "Nasdaq官方指数收盘"},
+      {"label": "美国10Y", "displayValue": "4.93%", "change": 0.01, "displayChange": "+1bp", "note": "美国财政部12月10日日终"}
+    ],
+    "snapshotNote": "美国最近完整交易日为2026-12-10；收益率为官方日终。指数点位与涨跌均未沿用旧图。",
+    "performance": [
+      {"name": "SOX", "changePct": -2.12},
+      {"name": "纳斯达克", "changePct": -3.03},
+      {"name": "标普500", "changePct": -2.88},
+      {"name": "道琼斯", "changePct": -3.14}
+    ],
+    "movers": [
+      {"symbol": "AVGO", "name": "Broadcom", "session": "regular", "asOf": "2026-12-10 16:00 ET", "changePct": 2.0, "relativeVolume20d": null, "volumeNote": "公开来源未取得可一致核验的20日量比", "catalyst": "FY2027 AI收入目标上调至1250亿美元", "url": "https://stockanalysis.com/stocks/avgo/transcripts/742996-q4-2026/"},
+      {"symbol": "NVDA", "name": "NVIDIA", "session": "regular", "asOf": "2026-12-10 16:00 ET", "changePct": -5.5, "relativeVolume20d": null, "volumeNote": "未取得可核验的20日量比", "catalyst": "AI融资担忧与芯片安全审查压低估值", "url": "https://www.reuters.com/business/us-lawmakers-grill-nvidia-ceo-classified-intelligence-briefing-2026-12-10/"},
+      {"symbol": "CAT", "name": "Caterpillar", "session": "regular", "asOf": "2026-12-10 16:00 ET", "changePct": -7.8, "relativeVolume20d": null, "volumeNote": "未取得可核验的20日量比", "catalyst": "数据中心资本开支与周期股风险偏好同步降温", "url": "https://www.reuters.com/markets/us/wall-st-futures-fall-after-cpi-ai-spending-concerns-weigh-2026-12-10/"},
+      {"symbol": "CIEN", "name": "Ciena", "session": "regular", "asOf": "2026-12-10 16:00 ET", "changePct": -11.6, "relativeVolume20d": null, "volumeNote": "未取得可核验的20日量比", "catalyst": "网络设备估值随AI基础设施融资担忧回撤", "url": "https://www.reuters.com/markets/us/wall-st-futures-fall-after-cpi-ai-spending-concerns-weigh-2026-12-10/"}
+    ],
+    "selectionNote": "精选绝对涨跌幅较大或有明确AI基本面催化的半导体、数据中心设备与网络公司；未用全天成交量冒充盘后量比。",
+    "sources": [
+      {"name": "Nasdaq SOX", "url": "https://indexes.nasdaqomx.com/Index/History/SOX"},
+      {"name": "美国BLS CPI", "url": "https://www.bls.gov/news.release/cpi.htm"},
+      {"name": "Reuters Nscale", "url": "https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/"},
+      {"name": "Broadcom电话会", "url": "https://stockanalysis.com/stocks/avgo/transcripts/742996-q4-2026/"}
+    ]
+  },
+  "sourceChecks": [
+    {"source": "OpenAI及核心成员", "status": "已检查", "detail": "检查官网研究、Release Notes、开发者文档及公开成员渠道；收录12月8日更新感知研究。API credits为10月28日旧发布，本期仅去重不改写日期。"},
+    {"source": "Anthropic及核心成员", "status": "已检查", "detail": "检查官网、Institute、产品页与成员公开渠道；收录12月10日递归自我改进论文。未发现需新建72小时专题的模型发布。"},
+    {"source": "DeepSeek", "status": "已检查/渠道待验证", "detail": "检查官网、GitHub、Hugging Face、API与公开社媒，未见新模型/小版本官方发布；AceCamp后续型号与全国产训练说法未获官方确认，正文内部亦矛盾。"},
+    {"source": "MiniMax", "status": "已检查", "detail": "检查官网、模型页、GitHub/Hugging Face、API价格与社媒；近24小时无可核验新模型或价格变更。"},
+    {"source": "Qwen", "status": "已检查", "detail": "检查官方博客、GitHub/Hugging Face、ModelScope与API文档；近24小时无可核验新模型或小版本发布。"},
+    {"source": "Kimi/Moonshot", "status": "已检查", "detail": "检查官网、GitHub、Hugging Face、API价格与公开社媒；近24小时无可核验新模型更新。"},
+    {"source": "GLM/Z.ai", "status": "已检查", "detail": "检查官网、GitHub/Hugging Face与API文档；近24小时无可核验新模型或价格变化。"},
+    {"source": "StepFun", "status": "已检查", "detail": "检查官网、模型页、GitHub/Hugging Face与API开放方式；未发现Step 5后新的官方版本，72小时测评窗口已结束。"},
+    {"source": "Artificial Analysis / Epoch / METR", "status": "已检查", "detail": "检查近24小时榜单、论文与公开更新；未发现针对今日中国模型的新可比评测。OpenAI与Anthropic研究均非这些机构的独立测评。"},
+    {"source": "Gavin Baker", "status": "已检查", "detail": "检查本人、Atreides、活动方与Ted Seides渠道；未见12月10日新原始长访谈。Boston Investment Conference原始讲话仍未公开。"},
+    {"source": "Brad Gerstner / Altimeter", "status": "已检查", "detail": "检查本人、Altimeter、BG2及公开视频/播客；未见近24小时新原始材料。"},
+    {"source": "Sarah Guo / Elad Gil", "status": "已检查", "detail": "检查本人、Conviction、播客与公开文章；未见近24小时可核验新长帖或访谈。"},
+    {"source": "Sundar Pichai / Andy Jassy", "status": "已检查", "detail": "跨平台检查本人、公司、主持方、YouTube与播客并回查7天；搜索命中旧采访重发，未冒充新访谈。"},
+    {"source": "Tibo @thsottiaux", "status": "访问受限/已核验官方侧", "detail": "独立检查近24小时与7天公开搜索；X原帖全文无法稳定读取，未用索引摘要冒充原帖。OpenAI官方Release Notes与定价页未见可交叉核验的新额度变更。"},
+    {"source": "The Information", "status": "部分受限", "detail": "检查AI栏目最新标题、导语与免费可读段落；主要正文受订阅墙限制，未绕过。仅有线索未作为确认事实。"},
+    {"source": "FUNDA AI / @FundaAI", "status": "已检查", "detail": "检查Substack文章列表、最新公开段落与X公开搜索；最近实质文章仍为12月9日，本期无新条目。"},
+    {"source": "Elon Musk本人X", "status": "部分受限", "detail": "检查近24小时科技/宏观相关公开原帖搜索；原帖读取受限，未把索引摘要当全文，未收录日常帖。"},
+    {"source": "SpaceX官方", "status": "已检查", "detail": "检查官网与官方X公开搜索；NROL-53发射为运营更新，无新的季度业绩或重大TMT财务披露。"},
+    {"source": "Ara Kharazian", "status": "已检查", "detail": "检查Ramp作者页、Econ Lab、X/LinkedIn公开搜索及视频；未见12月10日新公开研究。登录墙内容未扩写。"},
+    {"source": "Ramp AI Index / Economics Lab", "status": "已检查", "detail": "检查AI Index、data页面与公司社媒；最新实质更新仍为12月9日，本期无新样本/方法修订。"},
+    {"source": "Coatue", "status": "已检查", "detail": "检查Takes、Public Markets Update、X/LinkedIn/YouTube公开渠道；未发现近24小时新实质观点。"},
+    {"source": "Apollo", "status": "已检查", "detail": "检查Daily Spark、研究与播客；收录12月10日核心PCE与CPI测量差异观点，并明确为机构判断。"},
+    {"source": "美国主要科技公司IR/SEC", "status": "已检查", "detail": "逐项检查Apple、Microsoft、Alphabet、Amazon/AWS、Meta、NVIDIA、Tesla、IBM、Oracle、Netflix、TI、Lam、AMD、Intel、Broadcom、Micron、SNDK、AXTI；无遗漏的当日新财报，补充Broadcom电话会指引。"},
+    {"source": "Claude Duet / NVIDIA活动 / SpaceX财务", "status": "已检查", "detail": "检查产品页、开发者文档、活动分项公告与可公开财务材料；未见需新增的官方发布或SpaceX季度业绩。"},
+    {"source": "美伊/俄乌/中美与美国选举", "status": "已检查", "detail": "核验中美休战表态、油运安全与俄乌谈判；中美延长尚无正式文本，未把表态写成已落实。未独立核验的战场主张未收录。"},
+    {"source": "中国宏观政策", "status": "已检查", "detail": "读取中央经济工作会议新华社全文；严格区分政策部署、工具表述与实际投放。"},
+    {"source": "美国与亚洲市场", "status": "已检查", "detail": "核验12月10日美股四指数、SOX、板块宽度及中日韩台港指数与可得资金数据；北向无日净额、日本外资无日频，均未编造。"},
+    {"source": "Wind / 市场图表", "status": "工具未暴露", "detail": "用户已安装Wind，但本会话没有可调用Wind工具。已用公开合法源完成行情速览、当日涨跌图数据与动态异动；因SOX/CSP/IGV/10Y四组完整对齐历史序列不足，按规则省略重点趋势栏目。"},
+    {"source": "last30days", "status": "部分完成", "detail": "实查v3.28.1、固定提交832d095，Python 3.12可用；按指定plan运行Reddit/YouTube/Hacker News/GitHub免费源且禁用浏览器Cookie。HN返回5、GitHub返回12；Reddit 180秒超时为0，不能解释为无讨论；yt-dlp缺失，YouTube跳过。候选均回到原始材料核验。"},
+    {"source": "AceCamp / Cubox", "status": "已完成定向只读", "detail": "实时连接可用；无AceCamp同名目录，按服务端AceCamp关键词与精确域名限定。12月10日普通/归档分页到nextCursor=null，空页仍继续；普通返回14条、按URL去重11篇，归档0篇。全文读取6篇，本期精读4篇；搜索受索引覆盖限制，不能宣称全库穷尽。"},
+    {"source": "采集缺口", "status": "已披露", "detail": "X/LinkedIn与The Information部分正文受限；Reddit超时、YouTube因yt-dlp缺失跳过；Wind不可调用；部分成交量、亚洲ETF/融资及企业20日量比没有一致公开口径，未补造。"}
+  ],
+  "updatedAt": "2026-12-11T08:45:00+08:00"
+}
