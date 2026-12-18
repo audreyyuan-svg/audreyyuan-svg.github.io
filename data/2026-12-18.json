@@ -1,0 +1,851 @@
+{
+  "date": "2026-12-18",
+  "title": "Claude用千级Agent筛选生物学候选发现，Micron创纪录；SOX涨8.65%，AceCamp精读4篇。",
+  "intro": "本期以北京时间12月17日近24小时公开信息为主，并回查7天漏项。科技端，Anthropic把数千个Claude Agent用于公共基因组与蛋白数据检索，公开数百条仍待实验确认的生物学猜想；DeepSeek 1214在五次同题实测中4次正确、1次计数失误，补足“高分之外”的失败样本。硬件端，Micron FY2027 Q1营收、EPS与经营现金流创纪录，并宣布美国HBM先进封装投资。市场端，美股风险偏好强修复、SOX上涨8.65%，但美债2Y/10Y同步上行、油价因中东油轮风险上涨，折现率与能源成本仍构成逆风。AceCamp仅从12月17日限定列表按原URL去重后精读4篇，所有公司数字均保留渠道归属。",
+  "coverage": "北京时间2026-12-17 00:00—23:59为主窗口，补查2026-12-11至12-17；市场采用各地最近完整交易日。只使用免费公开网页、公开X可读部分和既有只读工具，不购买服务、不调用付费API、不使用浏览器Cookie。",
+  "takeaways": [
+    "Anthropic公开数百条Claude Conjectures：数千个Agent从公共基因组/蛋白数据中筛出数万条线索，现阶段仍是“有证据但未经实验确认”的候选发现；公司同时提供最高1亿美元资助，不能把目录条目写成已证实科学发现。",
+    "Micron FY2027 Q1营收636.13亿美元、GAAP EPS 41.19美元、经营现金流482.5亿美元；FY2027 Q2指引营收680亿美元±15亿美元、毛利率约87%。同时规划在纽约Marcy投入250亿美元建设美国HBM先进封装基地，量产目标在2031年。",
+    "DeepSeek-V4.1-Flash-1214的独立小样本同题测试中，54文件TODO计数五次4/5正确，平均11.8秒、5.4轮，唯一失败把79计成83；速度优势存在，但样本很小，且电脑操作与完整编码基准尚未独立覆盖。",
+    "12月17日标普500、纳指、道指分别涨3.19%、4.14%、2.21%，SOX涨8.65%；NVIDIA、AMD和Micron领涨，但2年/10年美债收益率同日升10bp/9bp，科技估值修复仍面对折现率约束。",
+    "AceCamp定向检索返回33张卡、按原URL去重为32篇；精读4篇显示企业Agent的瓶颈正转向数据治理与权限，算力链仍受HBM/国产GPU供给约束，CW光器件2027景气较强但2028产能过剩风险上升。以上均为单一专家或渠道判断，未替代公司披露。"
+  ],
+  "marketDashboard": {
+    "tradeDate": "2026-12-17",
+    "snapshot": [
+      {
+        "label": "纳斯达克综合",
+        "displayValue": "24,420.18",
+        "change": 4.14,
+        "displayChange": "+4.14%",
+        "note": "12月17日美国常规交易收盘"
+      },
+      {
+        "label": "标普500",
+        "displayValue": "7,196.60",
+        "change": 3.19,
+        "displayChange": "+3.19%",
+        "note": "12月17日美国常规交易收盘"
+      },
+      {
+        "label": "道琼斯工业",
+        "displayValue": "48,973.79",
+        "change": 2.21,
+        "displayChange": "+2.21%",
+        "note": "12月17日美国常规交易收盘"
+      },
+      {
+        "label": "SOX",
+        "displayValue": "10,180.03",
+        "change": 8.65,
+        "displayChange": "+8.65%",
+        "note": "12月17日美国常规交易收盘"
+      },
+      {
+        "label": "美国10年期国债收益率",
+        "displayValue": "4.99%",
+        "change": 9,
+        "displayChange": "+9bp",
+        "note": "美国财政部12月17日每日票面收益率"
+      }
+    ],
+    "snapshotNote": "指数为2026-12-17美国常规交易收盘；10年期收益率为美国财政部同日每日票面收益率。20日相对成交量、全市场涨跌家数和ETF申赎缺少一致公开口径，未据成交量推断净流入。",
+    "performance": [
+      {
+        "name": "标普500",
+        "changePct": 3.19
+      },
+      {
+        "name": "纳斯达克综合",
+        "changePct": 4.14
+      },
+      {
+        "name": "道琼斯工业",
+        "changePct": 2.21
+      },
+      {
+        "name": "SOX",
+        "changePct": 8.65
+      },
+      {
+        "name": "上证综指",
+        "changePct": -0.17
+      },
+      {
+        "name": "恒生指数",
+        "changePct": -0.38
+      },
+      {
+        "name": "恒生科技",
+        "changePct": -0.06
+      },
+      {
+        "name": "日经225",
+        "changePct": 2.99
+      },
+      {
+        "name": "TOPIX",
+        "changePct": 1.8
+      },
+      {
+        "name": "KOSPI",
+        "changePct": 2.26
+      },
+      {
+        "name": "台湾加权",
+        "changePct": 3.8
+      }
+    ],
+    "movers": [
+      {
+        "symbol": "NVDA",
+        "name": "NVIDIA",
+        "session": "regular",
+        "asOf": "2026-12-17 16:00 ET",
+        "changePct": 11.9,
+        "relativeVolume20d": null,
+        "volumeNote": "成交量约3.90亿股；公开报道仅给出三个月均量比较，未取得可核验20日量比",
+        "catalyst": "AI芯片需求预期与半导体板块风险偏好修复",
+        "url": "https://finance.yahoo.com/quote/NVDA/"
+      },
+      {
+        "symbol": "AMD",
+        "name": "AMD",
+        "session": "regular",
+        "asOf": "2026-12-17 16:00 ET",
+        "changePct": 11.62,
+        "relativeVolume20d": null,
+        "volumeNote": "成交量约3134万股；未取得可核验20日相对成交量",
+        "catalyst": "SOX整体反弹与AI算力链估值修复",
+        "url": "https://finance.yahoo.com/quote/AMD/"
+      },
+      {
+        "symbol": "MU",
+        "name": "Micron",
+        "session": "regular",
+        "asOf": "2026-12-17 16:00 ET",
+        "changePct": 7.56,
+        "relativeVolume20d": null,
+        "volumeNote": "成交量约5182万股；财报在收盘后发布，未用全天成交量冒充盘后量比",
+        "catalyst": "财报发布前存储景气预期升温；收盘后公布FY2027 Q1业绩",
+        "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx"
+      },
+      {
+        "symbol": "ORCL",
+        "name": "Oracle",
+        "session": "regular",
+        "asOf": "2026-12-17 16:00 ET",
+        "changePct": 6.81,
+        "relativeVolume20d": null,
+        "volumeNote": "成交量约4691万股；未取得可核验20日相对成交量",
+        "catalyst": "云与AI基础设施板块随大盘修复",
+        "url": "https://finance.yahoo.com/quote/ORCL/"
+      },
+      {
+        "symbol": "SMCI",
+        "name": "Super Micro Computer",
+        "session": "regular",
+        "asOf": "2026-12-17 16:00 ET",
+        "changePct": 10.42,
+        "relativeVolume20d": null,
+        "volumeNote": "成交量约3610万股；未取得可核验20日相对成交量",
+        "catalyst": "AI服务器与半导体供应链同步反弹",
+        "url": "https://finance.yahoo.com/quote/SMCI/"
+      }
+    ],
+    "selectionNote": "按绝对涨幅与AI基本面催化筛选半导体、存储、服务器和云软件五家公司。全部为常规交易收盘；财报后行情未与常规收盘混写。无20日量比时保持null。Wind在本会话未暴露可调用接口，公开源也未取得SOX、四大CSP等权、IGV与10Y完整且日期对齐的历史序列，因此按规则省略整个重点趋势栏目。",
+    "sources": [
+      {
+        "name": "AP美国指数收盘",
+        "url": "https://apnews.com/article/b2472dc7c7411c261a8b7c7834f58d33"
+      },
+      {
+        "name": "美国财政部每日利率",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
+      },
+      {
+        "name": "Micron FY2027 Q1",
+        "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx"
+      },
+      {
+        "name": "台湾证券交易所",
+        "url": "https://www.twse.com.tw/en/exchangeReport/MI_INDEX?response=html&type=ALLBUT0999"
+      },
+      {
+        "name": "日本交易所集团",
+        "url": "https://www.jpx.co.jp/english/markets/indices/realvalues/"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "anthropic-claude-conjectures-20261217",
+      "category": "产业链新闻",
+      "title": "Anthropic公开Claude Conjectures：数千Agent筛选生物学候选发现",
+      "summary": "Anthropic称，其分子生物团队在两个月内组织数千个Claude Agent检索公共基因组和蛋白结构数据，从数万条线索中整理出数百条公开“Conjectures”。目录覆盖遗传密码、RNA剪接、天然基因编辑器等方向，并配套最高1亿美元探索资助。公司明确这些结论虽有数据支持，但尚未由实验确认；内部实验只对其中四条给出初步支持。",
+      "why": "这是Agent团队从信息检索走向科研假设生产的实证案例，但价值取决于实验命中率、假阳性成本和外部实验室复现，不能用候选数量替代科学产出。",
+      "source": "Anthropic官方；Claude Conjectures目录",
+      "url": "https://www.anthropic.com/conjectures",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "evidence": "官方披露数千Agent、数万候选和数百条公开目录；所有条目仍属未经实验确认的猜想，资助上限并不等于已承诺或已支付金额。",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Agent",
+        "AI for Science",
+        "生物学",
+        "官方发布"
+      ],
+      "relatedSources": [
+        {
+          "title": "Claude Conjectures公开目录",
+          "url": "https://conjectures.claude.com/",
+          "date": "2026-12-17",
+          "evidence": "公开列示候选结论与申请入口"
+        }
+      ]
+    },
+    {
+      "id": "deepseek-1214-real-task-smoke-test-20261217",
+      "category": "独立测评",
+      "title": "DeepSeek 1214实测补充：54文件计数五次4/5正确，速度快但出现一次误计",
+      "summary": "ModelBrief整理的同题小样本测试显示，DeepSeek-V4.1-Flash-1214在54个文件的TODO计数任务上平均11.8秒、5.4轮，五次有四次正确，唯一失败把79计成83；速度快于同组七个模型。隐藏代码测试12/12通过、数学8/8全对，但后两组区分度有限。电脑操作和更完整编码评估尚未覆盖，作者也把它定义为smoke test而非排行榜。",
+      "why": "它为72小时测评提供了具体失败案例，说明并行读取带来的轮次优势不能自动消除计数可靠性问题；部署时仍需结果校验和任务级重试。",
+      "source": "ModelBrief；Sulat News原始测试",
+      "url": "https://modelbrief.app/deepseek-v4-1-flash-1214/",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "evidence": "同一提示五次运行，4/5正确；样本小、测试者披露存在OpenAI/Firecrawl/Devin相关角色，电脑操作与完整编码基准未测。Artificial Analysis的Intelligence Index 41与昨日Coding Agent Index 49属于不同指标，未混为一谈。",
+      "tags": [
+        "DeepSeek",
+        "中国模型",
+        "独立测评",
+        "72小时跟踪",
+        "真实任务",
+        "失败案例",
+        "成本与速度"
+      ],
+      "relatedSources": [
+        {
+          "title": "DeepSeek官方1214更新",
+          "url": "https://api-docs.deepseek.com/updates/",
+          "date": "2026-12-14",
+          "evidence": "官方模型版本、Harness和价格口径"
+        }
+      ]
+    },
+    {
+      "id": "micron-fy2027-q1-earnings-20261217",
+      "category": "产业链新闻",
+      "title": "Micron FY2027 Q1财报（截至2026-12-03）",
+      "summary": "Micron FY2027 Q1营收636.13亿美元，环比增长17.3%、同比约3.7倍；GAAP净利润472.11亿美元、摊薄EPS 41.19美元，经营现金流482.5亿美元。公司称营收与EPS均超过原指引上限，并给出FY2027 Q2营收680亿美元±15亿美元、GAAP毛利率约87%、EPS 43.15美元±1美元的指引。季度资本开支净额117.3亿美元，调整后自由现金流365.15亿美元。",
+      "why": "云内存与核心数据中心两大分部合计营收约418亿美元，显示AI内存供需仍处高景气；但极高毛利率和现金流也会加速供给扩张，需结合库存、HBM合格率和客户集中度继续验证。",
+      "source": "Micron投资者关系",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx",
+      "publishedAt": "2026-12-17T16:30:00-05:00",
+      "evidence": "公司GAAP与非GAAP口径已分列；业绩发布与电话会均为12月17日，电话会16:30 ET。公开稿未提供一致预期比较，本文不补造“超预期”幅度。",
+      "tags": [
+        "财报",
+        "Micron",
+        "半导体",
+        "存储",
+        "HBM",
+        "数据中心",
+        "产业链新闻"
+      ],
+      "relatedSources": [
+        {
+          "title": "Micron美国HBM先进封装投资",
+          "url": "https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx",
+          "date": "2026-12-17",
+          "evidence": "计划投资250亿美元；2028年租用洁净室过渡，2031年新基地量产"
+        }
+      ]
+    },
+    {
+      "id": "no-priors-2027-ai-outlook-20261217",
+      "category": "投资人观点",
+      "title": "Sarah Guo与Elad Gil：2027年AI的分化、机器人与网络安全",
+      "summary": "No Priors年末节目中，Sarah Guo和Elad Gil把2027年主线归纳为生物学、机器人、硬件设计、多Agent团队和网络安全。Elad预计多数人短期只把AI当作有用工具，而少数深度用户获得极大生产率杠杆；两人同时认为漏洞发现速度可能快于修补能力，网络安全将出现新的瓶颈。节目提供章节时间戳，但这些是投资人判断和情景推演，不是独立测评或公司披露。",
+      "why": "对TMT而言，关键不只是模型能力增长，而是生产率收益是否集中、企业能否吸收，以及安全修复和硬件供应链是否成为新约束。",
+      "source": "No Priors官方YouTube",
+      "url": "https://www.youtube.com/watch?v=mWmSEsssR9Y",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "evidence": "原视频已核验嘉宾与首发日期；关键章节为11:38机器人、13:46硬件设计、18:55网络安全、24:18生产率分化。观点未作为实证数据使用。",
+      "tags": [
+        "Sarah Guo",
+        "Elad Gil",
+        "投资人观点",
+        "播客",
+        "Agent",
+        "机器人",
+        "网络安全"
+      ]
+    },
+    {
+      "id": "apollo-ai-bubble-signals-20261217",
+      "category": "投资人观点",
+      "title": "Apollo：AI泡沫要同时观察真实建设与资产价格",
+      "summary": "Torsten Slok把AI泡沫风险拆成两条：真实经济层面，如果数据中心算力需求不足、项目延期，2027年资本开支共识会落空；资产价格层面，如果科技公司经营现金流预期大涨，而非科技客户没有足够ROI支撑持续购买AI服务和token，盈利预期也会下修。Apollo建议同时跟踪已宣布产能的实际建设进度和科技行业之外的AI投资回报。",
+      "why": "这把“AI是否有用”转换为可观察的资金链：建设兑现率、客户ROI和现金流分配共同决定利率、信用利差与科技估值。",
+      "source": "Apollo Daily Spark",
+      "url": "https://www.apollo.com/institutional/insights-news/insights/daily-spark/where-to-look-for-signs-of-an-ai-bubble",
+      "publishedAt": "2026-12-17T00:00:00-05:00",
+      "evidence": "图表使用Bloomberg、FactSet、Macrobond与Apollo整理；属于机构情景判断，不是因果证明，未与市场行情栏目重复。",
+      "tags": [
+        "Apollo",
+        "Torsten Slok",
+        "投资人观点",
+        "AI资本开支",
+        "数据中心",
+        "现金流",
+        "风险偏好"
+      ]
+    },
+    {
+      "id": "trendforce-lpddr6-ai-server-20261217",
+      "category": "产业链新闻",
+      "title": "TrendForce：AI服务器或先于手机采用LPDDR6，KV Cache推升容量需求",
+      "summary": "TrendForce公开摘要援引三星存储产品规划称，AI服务器有望自2027年起采用LPDDR6 SOCAMM，而手机端因成本压力可能更晚放量；其逻辑是推理扩张使KV Cache容量需求不再只靠HBM满足，低功耗DRAM与NAND进入分层内存。摘要称LPDDR6相对LPDDR5X可提升能效，并提示AI光互连路径可能长期呈CPO与NPO并存。",
+      "why": "若服务器率先导入LPDDR6，存储价值量会从HBM外溢至低功耗DRAM、SOCAMM和企业级SSD，但时间表仍依赖平台验证、价格和供应链认证。",
+      "source": "TrendForce免费公开摘要",
+      "url": "https://www.trendforce.com/news/2026/12/17/news-samsung-expects-ai-servers-to-lead-lpddr6-adoption-in-2027-as-high-costs-slow-mobile-transition/",
+      "publishedAt": "2026-12-17T00:00:00+08:00",
+      "evidence": "免费页面多处援引The Elec、TechNews等二手材料，未读取付费报告正文；三星规划、能效数据和需求倍数均应回到公司正式技术文件继续核验。",
+      "tags": [
+        "TrendForce",
+        "半导体",
+        "LPDDR6",
+        "AI服务器",
+        "KV Cache",
+        "存储",
+        "产业链新闻"
+      ]
+    },
+    {
+      "id": "macro-overseas-20261217",
+      "category": "宏观点评",
+      "title": "海外宏观：美债与油价齐升，科技反弹仍有折现率和能源成本约束",
+      "summary": "美国财政部12月17日票面收益率显示2Y为4.81%、单日+10bp，10Y为4.99%、+9bp；DXY约106.03（美股收盘附近检查值，非统一收盘）。1月WTI结算81.51美元/桶、+4.05%，2月Brent结算89.66美元/桶、+4.04%，均由中东油轮安全风险推升。时点与合约已分开，未把连续合约换月混比。",
+      "why": "长端利率上行抬高TMT折现率，油价上涨又推高数据中心电力、物流和制造成本；短期股价反弹并未消除资金成本压力。",
+      "source": "美国财政部；Reuters；ICE/NYMEX",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+      "publishedAt": "2026-12-17T17:00:00-05:00",
+      "evidence": "2Y/10Y采用财政部每日票面收益率；原油采用当月明确合约结算，DXY为约16:09 ET附近检查值，不与结算价混写。",
+      "tags": [
+        "宏观点评",
+        "美债",
+        "美元",
+        "WTI",
+        "Brent",
+        "折现率",
+        "能源成本"
+      ]
+    },
+    {
+      "id": "macro-china-20261217",
+      "category": "宏观点评",
+      "title": "中国宏观：未见12月17日新的已实施增量工具，财政与监管延续既定部署",
+      "summary": "12月17日官方公开信息中，未核验到人民银行、金融监管总局或证监会推出新的已实施增量流动性工具。财政部当日主要更新政府会计准则解释与地方财政监管信息；此前完成的91天贴现国债实际发行600.1亿元、收益率0.98%，属于既定发行安排。政策信号仍以落实中央经济工作会议、强化流动性保障和支持科技直接融资为主。",
+      "why": "这意味着当日资金环境更适合解读为既定政策延续，而非新增“无条件放水”或股市直接增量资金；TMT融资受益仍取决于工具实际投放和项目落地。",
+      "source": "财政部；证监会；人民银行公开信息",
+      "url": "https://www.mof.gov.cn/zhengwuxinxi/zhengcefabu/",
+      "publishedAt": "2026-12-17T18:00:00+08:00",
+      "evidence": "未把“宣布、实施、额度、投放”混写；600.1亿元为国债实际发行面值，不是流动性支持工具。",
+      "tags": [
+        "宏观点评",
+        "中国政策",
+        "财政部",
+        "证监会",
+        "流动性",
+        "科技融资"
+      ]
+    },
+    {
+      "id": "macro-war-politics-20261217",
+      "category": "宏观点评",
+      "title": "战争与政治：中东油轮风险上升，中美着手延长贸易休战",
+      "summary": "Reuters称伊朗相关袭击在24小时内波及至少八艘油轮，原油风险溢价随之上升；这属于航运与能源供应风险，并不等于海湾原油已中断。中国商务部门首次确认正与美国推进延长贸易休战，现有安排将于2027年1月10日到期，但科技出口管制分歧仍在。俄乌方向未核验到已落实停火，谈判表态不能写成战场事实。",
+      "why": "对TMT的传导分别是能源与海运成本、芯片供应链政策不确定性，以及风险偏好；只有正式协议和已执行政策才能下调风险溢价。",
+      "source": "Reuters；AP",
+      "url": "https://www.reuters.com/world/china/china-us-will-work-extend-trade-truce-chinese-ministry-says-2026-12-17/",
+      "publishedAt": "2026-12-17T18:00:00Z",
+      "evidence": "区分当事方表态、已实施政策与战场事实；贸易休战延长仍在推进，未写成已完成。",
+      "tags": [
+        "宏观点评",
+        "战争与政治",
+        "美伊",
+        "俄乌",
+        "中美关系",
+        "出口管制",
+        "风险偏好"
+      ]
+    },
+    {
+      "id": "us-market-funds-20261217",
+      "category": "市场资金面",
+      "title": "美国股市资金面：SOX涨8.65%，AI硬件主导风险偏好修复",
+      "summary": "12月17日标普500收7,196.60、涨3.19%，纳指24,420.18、涨4.14%，道指48,973.79、涨2.21%，SOX 10,180.03、涨8.65%。NVIDIA、AMD分别涨11.90%和11.62%，Micron财报前涨7.56%，显示增量弹性集中在AI硬件与半导体。公开源未取得一致的全市场20日量比、涨跌家数和ETF申赎，不能据成交量直接断言净流入。",
+      "why": "半导体显著跑赢说明高贝塔风险偏好回归，但同日国债收益率上行，若缺少后续盈利兑现，单日估值修复不等同持续资金趋势。",
+      "source": "AP；市场报价；公司公告",
+      "url": "https://apnews.com/article/b2472dc7c7411c261a8b7c7834f58d33",
+      "publishedAt": "2026-12-17T16:00:00-05:00",
+      "evidence": "全部为常规交易收盘；Micron财报在收盘后发布，盘后表现未混入当日指数复盘。",
+      "tags": [
+        "市场资金面",
+        "美股",
+        "SOX",
+        "半导体",
+        "NVIDIA",
+        "Micron",
+        "风险偏好"
+      ]
+    },
+    {
+      "id": "asia-market-funds-20261217",
+      "category": "市场资金面",
+      "title": "亚洲股市资金面：日本韩国台湾随科技链反弹，A股港股偏弱",
+      "summary": "12月17日上证综指跌0.17%至3,616.04，创业板涨0.31%，两市成交额约1.35万亿元；恒指跌0.38%至21,872.67、恒科近持平，港股成交约1,504亿港元。日经225涨2.99%、TOPIX涨1.80%；KOSPI涨2.26%；台湾加权涨3.80%，但外资当日净卖出约96.2亿新台币。各市场均为当地最近完整交易日，未以旧收盘冒充当日行情。",
+      "why": "亚洲风险偏好修复集中在日韩台科技链，A股与港股宽度较弱；台湾指数上涨而外资净卖出说明价格与跨境资金方向不能简单画等号。",
+      "source": "RTHK；JPX；TWSE；KRX公开行情",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1881898-20261217.htm?archive_date=2026-12-17",
+      "publishedAt": "2026-12-17T16:30:00+08:00",
+      "evidence": "A股不使用已停止披露的北向日频净流入；港股南向公开聚合数据出现冲突，未硬选净买卖数；日本未伪造日频外资数据。",
+      "tags": [
+        "市场资金面",
+        "A股",
+        "港股",
+        "日本",
+        "韩国",
+        "台湾",
+        "外资"
+      ]
+    },
+    {
+      "id": "acecamp-glm-loop-70570490",
+      "category": "调研纪要",
+      "title": "GLM Loop架构调研：以额外计算换取带宽与显存压力缓解",
+      "summary": "单一产业专家称，GLM近期Loop Transformer尝试通过重复计算降低参数与激活搬运压力，更适合国产芯片受内存带宽约束的场景；其判断是Coding与Agent等复杂推理任务可能受益，而通用知识问答提升有限。专家提到当前主要采用1—2次静态Loop，未来可能转向动态Loop，但没有给出同成本、同延迟和同Harness的精确对照，相关型号、训练芯片组合与性能数字也未获公司正式确认。",
+      "why": "Loop若成立，代表国产模型可用FLOPs换通信与显存瓶颈，但投资判断必须等待官方模型卡、同任务消融和真实推理成本，不能把架构叙述直接外推为芯片替代。",
+      "source": "AceCamp专家调研（用户授权收藏）",
+      "url": "https://www.acecamptech.com/article/detail/70570490",
+      "publishedAt": "2026-12-17T10:00:48+08:00",
+      "evidence": "全文由12月17日限定AceCamp列表后只读获取；单一匿名专家，文中型号表述存在不一致，关于Ascend、DeepSeek和海外模型的说法均未独立核验。",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "GLM",
+        "Loop Transformer",
+        "国产算力",
+        "Agent"
+      ],
+      "research": {
+        "meetingDate": "2026-12-17T10:00:48+08:00",
+        "savedAt": "2026-12-17T22:07:48+08:00",
+        "updatedAt": "2026-12-17T22:09:09+08:00",
+        "sample": "单一匿名模型与算力产业专家；身份、雇主与公司接触范围未独立核验",
+        "topics": [
+          {
+            "heading": "核心结论",
+            "bullets": [
+              "以额外计算换带宽与显存压力",
+              "复杂推理可能比通用知识更受益",
+              "静态Loop向动态Loop演进仍待验证"
+            ],
+            "text": "专家认为Loop的经济性取决于国产芯片的带宽、显存和通信瓶颈，而不是只看理论FLOPs。若重复层能减少大参数搬运，Agent长任务可能获得更稳定的吞吐；但没有同一任务、同一推理档位的延迟与成本数据。"
+          },
+          {
+            "heading": "分歧与反证",
+            "bullets": [
+              "未给出精确同成本基准",
+              "型号与训练硬件表述不一致",
+              "尚无独立复现"
+            ],
+            "text": "专家同时承认通用知识任务改善有限，且大规模国产卡集群并未完整跑通全部场景。官方自测、渠道判断和独立测评必须继续分开。"
+          },
+          {
+            "heading": "后续观察",
+            "bullets": [
+              "官方模型卡与架构论文",
+              "Loop次数与任务难度的动态路由",
+              "真实token成本、延迟和失败率"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "acecamp-enterprise-agent-governance-70570465",
+      "category": "调研纪要",
+      "title": "企业Agent调研：从数量扩张转向数据治理、权限与质量控制",
+      "summary": "受访专家称，2026年企业Agent部署从“多建Agent”转向治理：重复机器人、过期文档、权限越界与答案准确率成为生产化瓶颈。其经验是前线部署工程师、元数据、数据血缘和业务本体比单纯升级模型更影响ROI；复杂任务可交给Claude等高档模型，简单任务更多路由到开源模型。专家估计约八成问题来自数据、流程与预期管理而非模型智力，但Unity Catalog渗透率、Genie计费调整和漏洞数量均未获官方确认。",
+      "why": "企业AI商业化的质量应看生产化率、治理投入、单位成功任务成本和续费，而不只看Agent数量；开源路由提升也可能压低模型厂商单任务收入。",
+      "source": "AceCamp专家调研（用户授权收藏）",
+      "url": "https://www.acecamptech.com/article/detail/70570465",
+      "publishedAt": "2026-12-16T14:43:38+08:00",
+      "evidence": "全文只读；单一企业数据平台专家，Databricks、Palantir、Google、Snowflake相关数字属于渠道口径，未作为公司披露。",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "企业AI",
+        "Agent",
+        "数据治理",
+        "开源模型"
+      ],
+      "research": {
+        "meetingDate": "2026-12-16T14:43:38+08:00",
+        "savedAt": "2026-12-17T12:34:00+08:00",
+        "updatedAt": "2026-12-17T12:34:00+08:00",
+        "sample": "单一亚洲企业AI与数据平台从业者；公司归属未独立核验",
+        "topics": [
+          {
+            "heading": "核心结论",
+            "bullets": [
+              "Agent spam后治理需求上升",
+              "FDE与数据血缘决定生产化",
+              "模型路由压低简单任务成本"
+            ],
+            "text": "专家把企业落地分成数据准备、权限治理、业务流程和模型路由四层。生产环境里，答案可追溯、文档时效和责任边界比演示效果更重要；FDE的价值在于把模型接进可被审计的业务流程。"
+          },
+          {
+            "heading": "分歧与反证",
+            "bullets": [
+              "约80%问题来自非模型因素为经验判断",
+              "渗透率和计费调整未获官方确认",
+              "开源模型使用量不等于收入份额"
+            ],
+            "text": "渠道观察可能偏向已采用数据平台的大企业，不能外推全部企业。开源token增多也可能来自内部路由和低价任务，不能直接等同于全市场份额。"
+          },
+          {
+            "heading": "后续观察",
+            "bullets": [
+              "生产Agent留存与人工复核率",
+              "治理软件预算占比",
+              "开源/闭源按任务价值的路由结构"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "acecamp-china-ai-server-2027-70570447",
+      "category": "调研纪要",
+      "title": "中国AI服务器调研：2027规划积极，HBM与国产GPU供给仍是约束",
+      "summary": "单一服务器产业链专家给出阿里、腾讯和华为体系的2027年服务器、卡和超节点规划，并称头部互联网公司正通过代采HBM帮助国产GPU供应商锁定供给。专家判断一线厂商资源相对充足，二三线厂商仍受HBM、海外产能和现金流约束；Scale-Up交换环节对海外方案依赖更高，Scale-Out更可能出现国产替代。具体服务器数量、卡量、机柜数与Ascend产能均为渠道估计，未获公司或供应商正式确认。",
+      "why": "算力资本开支不能只看规划数量，真正决定收入兑现的是HBM、先进封装、互连和交付节奏；渠道计划与实际采购可能因供给和资金条件大幅偏离。",
+      "source": "AceCamp专家调研（用户授权收藏）",
+      "url": "https://www.acecamptech.com/article/detail/70570447",
+      "publishedAt": "2026-12-17T00:00:00+08:00",
+      "evidence": "全文只读；单一服务器供应链专家。阿里、腾讯、Ascend和Broadcom相关数字均未独立核验，禁止作为公司指引。",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "AI服务器",
+        "HBM",
+        "国产GPU",
+        "超节点",
+        "数据中心"
+      ],
+      "research": {
+        "meetingDate": "2026-12-17T00:00:00+08:00",
+        "savedAt": "2026-12-17T22:08:00+08:00",
+        "updatedAt": "2026-12-17T22:09:00+08:00",
+        "sample": "单一中国AI服务器供应链专家；覆盖范围与订单可见度未独立核验",
+        "topics": [
+          {
+            "heading": "核心结论",
+            "bullets": [
+              "头部互联网厂商规划仍积极",
+              "HBM代采成为国产GPU交付环节",
+              "Scale-Up国产替代难度高于Scale-Out"
+            ],
+            "text": "渠道口径反映需求仍在，但规划卡数不能直接折算收入。HBM、先进封装和交换芯片若任一环节未按期到位，超节点机柜交付会后移；二三线厂商更容易受现货价格和融资成本影响。"
+          },
+          {
+            "heading": "分歧与反证",
+            "bullets": [
+              "规划量不等于已下单或已交付",
+              "单一渠道数字缺乏公司确认",
+              "HBM现货与大客户长协价不可混用"
+            ],
+            "text": "专家给出的HBM现货价与大客户价差较大，说明采购主体和合同期限会显著改变成本。对华为体系的卡量判断还受海外产能与国产HBM良率影响。"
+          },
+          {
+            "heading": "后续观察",
+            "bullets": [
+              "HBM长协与实际到货",
+              "超节点机柜验收节奏",
+              "Scale-Up交换芯片国产化进度"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "acecamp-cw-optical-inp-70570509",
+      "category": "调研纪要",
+      "title": "CW光器件调研：2027供需偏紧，2028扩产与价格竞争风险上升",
+      "summary": "受访光器件专家称，CW激光器在AI光互连需求带动下仍处卖方市场，70—75mW与100mW产品价格大致稳定；需求信号因库存和模组排产通常滞后2—3个月。制造约需300道工序，GR-468可靠性验证常见2000小时，良率与认证构成扩产门槛。专家同时提示2028年可能出现产能过剩和价格竞争，InP衬底与AIXTRON G4 MOCVD设备仍是短期约束；涉及AXT长协的说法未获公司确认。",
+      "why": "光互连景气的领先指标应是衬底、外延设备、认证和真实出货，而不是单一报价；库存时滞可能让订单拐点晚于终端需求，2028过剩是当前多头逻辑的重要反证。",
+      "source": "AceCamp专家调研（用户授权收藏）",
+      "url": "https://www.acecamptech.com/article/detail/70570509",
+      "publishedAt": "2026-12-17T13:07:06+08:00",
+      "evidence": "全文只读；单一匿名CW光器件供应链专家。价格、单片良品数、2027产能和AXT供货安排均为渠道口径。",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "光模块",
+        "CW激光器",
+        "InP",
+        "AXT",
+        "MOCVD"
+      ],
+      "research": {
+        "meetingDate": "2026-12-17T13:07:06+08:00",
+        "savedAt": "2026-12-17T22:02:00+08:00",
+        "updatedAt": "2026-12-17T22:02:00+08:00",
+        "sample": "单一CW激光器与InP供应链专家；公司身份和客户覆盖未独立核验",
+        "topics": [
+          {
+            "heading": "核心结论",
+            "bullets": [
+              "CW仍处卖方市场",
+              "需求信号有2—3个月库存时滞",
+              "InP衬底与G4 MOCVD限制扩产"
+            ],
+            "text": "专家认为2027年AI光互连需求仍能支撑价格，但产品从外延到可靠性认证的长流程使短期供给弹性有限。3英寸晶圆的可用裸片数量显著低于理论毛坯数，良率提升比简单加设备更重要。"
+          },
+          {
+            "heading": "分歧与反证",
+            "bullets": [
+              "2028年可能产能过剩",
+              "价格为单一渠道报价",
+              "AXT长协和设备节拍未获官方确认"
+            ],
+            "text": "若下游客户提前备货，模组订单在真实需求放缓后仍可能维持数月，随后出现集中去库存。新进入者扩产又会加大2028年价格竞争。"
+          },
+          {
+            "heading": "后续观察",
+            "bullets": [
+              "CW报价与库存天数",
+              "InP衬底交付和AXTI指引",
+              "G4设备安装、良率与客户认证"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sourceChecks": [
+    {
+      "name": "OpenAI官方与核心成员",
+      "status": "已检查/无可核验新增",
+      "url": "https://openai.com/news/product-releases/",
+      "note": "检查近24小时产品页、API changelog及7天发布；12月17日未见新模型或套餐变更。12月14日Skydive、12月15日API调整已在此前期覆盖，不重复。"
+    },
+    {
+      "name": "Anthropic官方、核心成员与Claude Duet",
+      "status": "已检查/有更新",
+      "url": "https://www.anthropic.com/conjectures",
+      "note": "12月17日发布Claude Conjectures并核验公开目录、实验未确认边界与资助条款；Claude Duet产品页和近7天官方更新已查。"
+    },
+    {
+      "name": "Tibo @thsottiaux",
+      "status": "已检查/原帖读取受限",
+      "url": "https://x.com/thsottiaux",
+      "note": "独立检索近24小时和7天公开原帖、回复及官方产品文档；未核验到新的已生效额度或套餐变更。X时间线受限，未用搜索摘要冒充原帖全文。"
+    },
+    {
+      "name": "DeepSeek",
+      "status": "已检查/72小时跟踪",
+      "url": "https://api-docs.deepseek.com/updates/",
+      "note": "官方更新、模型卡、HF、定价与独立实测均检查；12月17日无新版本，新增五次同题4/5正确、一次计数失败的独立小样本。"
+    },
+    {
+      "name": "MiniMax",
+      "status": "已检查/无新增版本",
+      "url": "https://www.minimax.io/",
+      "note": "官方站、HF和API信息已查；最新重点仍为12月16日M4 RL/MOPD技术披露，已在昨日收录，未重复。"
+    },
+    {
+      "name": "Qwen",
+      "status": "已检查/无可核验新增",
+      "url": "https://huggingface.co/Qwen",
+      "note": "官方发布、模型卡、HF与价格页回查7天；12月17日未见新的模型或小版本公告。"
+    },
+    {
+      "name": "Kimi/Moonshot",
+      "status": "已检查/无新增模型",
+      "url": "https://moonshotai.github.io/kimi-code/en/release-notes/changelog.html",
+      "note": "官方模型/API与Kimi Code变更已查；最新CLI 2.10.1为12月15日修复与压缩改进，非新模型，未重复收录。"
+    },
+    {
+      "name": "GLM/Z.ai",
+      "status": "已检查/渠道线索待核验",
+      "url": "https://z.ai/model-api",
+      "note": "官方模型、价格和开放方式已查；未见12月17日官方新版本。AceCamp Loop架构为单一专家线索，已明确非公司披露。"
+    },
+    {
+      "name": "StepFun",
+      "status": "已检查/无可核验新增",
+      "url": "https://www.stepfun.com/news",
+      "note": "官网、开放平台和HF回查；最新旗舰仍为12月1日Step 5，12月17日未见新版本。"
+    },
+    {
+      "name": "其他中国模型公司",
+      "status": "已检查/无高价值新增",
+      "url": "https://artificialanalysis.ai/changelog",
+      "note": "同步检查Artificial Analysis近期模型列表与公开模型仓库；未发现需要新建专题且可由原始材料确认的中国模型更新。"
+    },
+    {
+      "name": "Artificial Analysis/Epoch/METR",
+      "status": "已检查/无12月17日新增独立报告",
+      "url": "https://artificialanalysis.ai/changelog",
+      "note": "AA最近新增为12月15—16日DeepSeek、MiniMax与GLM结果；Epoch与METR未见近24小时新报告。不同指数与推理档位未混写。"
+    },
+    {
+      "name": "last30days免费社区检索",
+      "status": "未完成/运行环境不可用",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "note": "本次实查Python 3.12可用，但指定源码与yt-dlp未保留；按固定提交克隆时遇SSL自签名证书错误，未关闭证书校验，因此skill未实际运行。Reddit/YouTube/HN/GitHub社区覆盖降级为公开网页搜索，不写成无更新。"
+    },
+    {
+      "name": "Gavin Baker",
+      "status": "已检查/论坛原始材料仍缺失",
+      "url": "https://bostoninvestmentconference.com/agenda",
+      "note": "近24小时与7天本人、Atreides、主办方和Ted Seides渠道已查；10月29日Boston Investment Conference仅核验议程，仍无原始音视频/字幕/文字稿，未用旧节目替代。"
+    },
+    {
+      "name": "Brad Gerstner/Altimeter",
+      "status": "已检查/无可核验新增",
+      "url": "https://www.youtube.com/@BG2Pod",
+      "note": "BG2、Altimeter与本人公开渠道近24小时/7天已查；未见新长访谈。"
+    },
+    {
+      "name": "Sarah Guo",
+      "status": "已检查/有更新",
+      "url": "https://www.youtube.com/watch?v=mWmSEsssR9Y",
+      "note": "12月17日No Priors年末节目已核验原视频、嘉宾、首发日期与章节。"
+    },
+    {
+      "name": "Elad Gil",
+      "status": "已检查/有更新",
+      "url": "https://www.youtube.com/watch?v=mWmSEsssR9Y",
+      "note": "与Sarah Guo同一期No Priors节目，合并一条避免重复；观点与实证数据分开。"
+    },
+    {
+      "name": "Sundar Pichai",
+      "status": "已检查/无新长访谈",
+      "url": "https://www.youtube.com/results?search_query=Sundar+Pichai",
+      "note": "跨本人/公司、活动方、YouTube与播客回查近24小时和7天；未发现可核验的新长访谈，旧采访重发未收录。"
+    },
+    {
+      "name": "Andy Jassy",
+      "status": "已检查/不重复",
+      "url": "https://sites.libsyn.com/254861/andy-jassy-amazons-ai-buildout-1t-aws-open-source-nyc-vs-amazon-the-data-center-fight",
+      "note": "12月16日All-In原节目已在昨日收录；12月17日未发现新的本人访谈，未把转载当新节目。"
+    },
+    {
+      "name": "The Information",
+      "status": "已检查/仅公开标题导语",
+      "url": "https://www.theinformation.com/features/ai-agenda",
+      "note": "最新免费可见AI Agenda仍为12月16日Replit/Cline线索，已在昨日交叉核验后收录；12月17日未读取订阅墙正文。"
+    },
+    {
+      "name": "FUNDA AI",
+      "status": "已检查/最新为12月16日",
+      "url": "https://fundaai.substack.com/p/researchphysical-ai-skydive-and-implications",
+      "note": "检查最新文章日期与公开段落；其Skydive/Physical AI判断属投资人研究，不作为独立测评，今日无新帖。"
+    },
+    {
+      "name": "Elon Musk本人X",
+      "status": "已检查/原帖读取受限",
+      "url": "https://x.com/elonmusk",
+      "note": "近24小时公开检索未核验到与科技/宏观相关且可读全文的新原帖；未使用X趋势摘要或索引片段冒充原帖。"
+    },
+    {
+      "name": "SpaceX官方X/IR",
+      "status": "已检查/无可核验新增",
+      "url": "https://ir.spacex.com/events/",
+      "note": "官网IR事件与官方公开渠道已查；最新IR活动仍为12月8日，12月17日未见新季度业绩或正式披露。本人观点与公司披露分开。"
+    },
+    {
+      "name": "Ara Kharazian",
+      "status": "已检查/无近24小时新增",
+      "url": "https://ramp.com/data/ai-index-dec-2026",
+      "note": "Ramp作者页、Econ Lab、公开社媒与访谈回查；最新月度文章为12月9日，未把旧内容重发。"
+    },
+    {
+      "name": "Ramp AI Index",
+      "status": "已检查/数据未更新到当日",
+      "url": "https://ramp.com/data/ai-index",
+      "note": "方法样本为8.5万余家Ramp客户企业与公司卡/账单支付，最新可见周截至12月11日；未外推全体美国企业。"
+    },
+    {
+      "name": "Coatue",
+      "status": "已检查/无可核验新增",
+      "url": "https://www.coatue.com/c/takes",
+      "note": "Takes、Public Markets Update及官方互链渠道近24小时/7天已查；未见12月17日新公开观点。"
+    },
+    {
+      "name": "Apollo/Torsten Slok",
+      "status": "已检查/有更新",
+      "url": "https://www.apollo.com/institutional/insights-news/insights/daily-spark/where-to-look-for-signs-of-an-ai-bubble",
+      "note": "12月17日Daily Spark已收录；机构情景、外部数据和因果判断分开。"
+    },
+    {
+      "name": "美国主要科技公司财报",
+      "status": "已检查/有更新",
+      "url": "https://investors.micron.com/overview/default.aspx",
+      "note": "逐一核对Apple、Microsoft、Alphabet、Amazon、Meta、NVIDIA、Tesla、IBM、Oracle、Netflix、TI、Lam、AMD、Intel、Broadcom、Micron及重要科技公司日历；12月17日固定名单中Micron发布FY2027 Q1，其余未误写成已发布。"
+    },
+    {
+      "name": "Sandisk/SNDK与AXT/AXTI",
+      "status": "已检查/无新财报",
+      "url": "https://investor.sandisk.com/news-events/events",
+      "note": "两家公司IR、SEC线索与财报日历已查；最新财报仍为10月29日，12月17日无新业绩。AceCamp关于InP/AXT供货仅作渠道线索。"
+    },
+    {
+      "name": "NVIDIA/GTC与开发者文档",
+      "status": "已检查/无当日新增分项公告",
+      "url": "https://www.nvidia.com/gtc/",
+      "note": "GTC、产品页与开发者文档回查；未见12月17日新的GTC分项发布。"
+    },
+    {
+      "name": "TrendForce",
+      "status": "已检查/有免费摘要",
+      "url": "https://www.trendforce.com/research/ai-server-data-center",
+      "note": "12月17日公开标题与可读摘要已查；LPDDR6/AI服务器条目仅使用公开材料，未购买或推断付费报告正文。"
+    },
+    {
+      "name": "Citrini Research",
+      "status": "已检查/无可核验新增",
+      "url": "https://www.citriniresearch.com/",
+      "note": "近24小时和7天公开页面与可读部分已查；未见可由原始材料核验的新研究。"
+    },
+    {
+      "name": "战争与政治",
+      "status": "已检查/有重大变化",
+      "url": "https://www.reuters.com/business/energy/oil-prices-rise-middle-east-tanker-attacks-revive-supply-concerns-2026-12-17/",
+      "note": "美伊油轮风险、中美贸易休战/出口管制、俄乌谈判与美国政治均检查；区分表态、已实施政策和战场事实。"
+    },
+    {
+      "name": "AceCamp/Cubox只读采集",
+      "status": "已完成/限定检索",
+      "url": "https://www.acecamptech.com/",
+      "note": "只读检索2026-12-17普通与归档收藏：分页到底返回33张卡，按原URL去重32篇；全部为acecamptech.com。仅对刚核验的4个ID读取正文，不读批注/平台AI摘要、不改变状态。来源搜索受索引覆盖限制，不宣称全库穷尽。"
+    },
+    {
+      "name": "Wind/市场图表",
+      "status": "未完成/本会话无可调用接口",
+      "url": "https://audreyyuan-svg.github.io/",
+      "note": "Wind已由用户安装，但本会话未暴露调用工具；公开源也未取得SOX、CSP等权、IGV、10Y四组完整对齐历史序列，故省略整个重点趋势栏目，仅保留当日快照、涨跌图和科技异动。"
+    },
+    {
+      "name": "市场数据冲突与资金面",
+      "status": "已检查/部分降级",
+      "url": "https://www.hkex.com.hk/Mutual-Market/Stock-Connect",
+      "note": "美股指数、SOX、Treasury、日韩台与A股/港股均交叉核验。港股南向净买卖公开聚合结果互相冲突，未硬选；20日量比、ETF申赎和全市场宽度缺乏一致公开口径，明确留空。"
+    }
+  ],
+  "updatedAt": "2026-12-18T09:32:00+08:00"
+}
