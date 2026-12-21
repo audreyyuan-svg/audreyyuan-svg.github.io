@@ -1,0 +1,844 @@
+{
+  "date": "2026-12-21",
+  "title": "GPT‑Live进入全双工视频，Anthropic收紧下一代Opus预训练研究访问；SOX仅涨0.14%",
+  "intro": "本期以北京时间12月21日早间可核验公开信息为准，优先覆盖近24小时并回查7天。科技主线聚焦多模态实时交互、模型安全边界、国产语音模型与独立测评；市场主线聚焦半导体出口管制、利率油价和周五全球股市。AceCamp按12月20日限定来源列表只读精读4篇。",
+  "coverage": "科技资讯、市场行情、调研纪要；公开源近24小时为主，回查7天。官方自测、独立测评、开发者体验与媒体报道分开标注。",
+  "takeaways": [
+    "OpenAI 12月18日发布GPT‑Live‑1.2：原生全双工视频已用于ChatGPT移动端实时视频/共享屏幕及API；Plus、Pro、Business、Enterprise默认语音与Free/Go不同，不能把套餐和产品入口混写。",
+    "Anthropic宣布下一代Opus默认拒答LLM预训练数据、分词器、架构、优化器和缩放研究请求，并可能回退旧模型；这是未来访问策略，不能写成现有所有Claude已全面封锁。",
+    "StepFun正式上线StepAudio 3四个正式模型，预览ID将于12月31日失效；DeepSeek V3.2-Speciale独立榜单表现较强，但本地部署仍出现循环输出和提供商差异等反例。",
+    "美国参议院通过包含MATCH Act等条款的出口管制组合案，拟推动盟友收紧先进芯片设备销售与维护；截至采集时仍待众议院表决和总统签署，尚未生效。",
+    "12月18日美股反弹但SOX仅涨0.14%，显著落后纳指1.92%；亚洲多数市场上涨。指数修复并不等于半导体增量买盘全面回归。"
+  ],
+  "marketDashboard": {
+    "tradeDate": "2026-12-18",
+    "snapshot": [
+      {
+        "label": "纳斯达克综合指数",
+        "displayValue": "24,888.18",
+        "change": 1.92,
+        "displayChange": "+1.92%",
+        "note": "12月18日常规收盘"
+      },
+      {
+        "label": "标普500",
+        "displayValue": "7,301.33",
+        "change": 1.46,
+        "displayChange": "+1.46%",
+        "note": "12月18日常规收盘"
+      },
+      {
+        "label": "道琼斯工业指数",
+        "displayValue": "49,574.63",
+        "change": 1.23,
+        "displayChange": "+1.23%",
+        "note": "12月18日常规收盘"
+      },
+      {
+        "label": "费城半导体指数（SOX）",
+        "displayValue": "10,194.41",
+        "change": 0.14,
+        "displayChange": "+0.14%",
+        "note": "12月18日常规收盘"
+      },
+      {
+        "label": "美国10年期国债收益率",
+        "displayValue": "4.98%",
+        "change": -1,
+        "displayChange": "-1bp",
+        "note": "12月18日收盘；较12月17日4.99%"
+      }
+    ],
+    "snapshotNote": "美国最近完整交易日为12月18日。2年期美债约4.81%，日变动约0bp；跨资产报价均按各自12月18日收盘或可核验时点，不混用盘中与收盘。",
+    "performance": [
+      {
+        "name": "纳指",
+        "changePct": 1.92
+      },
+      {
+        "name": "标普500",
+        "changePct": 1.46
+      },
+      {
+        "name": "道指",
+        "changePct": 1.23
+      },
+      {
+        "name": "SOX",
+        "changePct": 0.14
+      },
+      {
+        "name": "日经225",
+        "changePct": 1.2
+      },
+      {
+        "name": "恒生指数",
+        "changePct": 0.61
+      },
+      {
+        "name": "台湾加权",
+        "changePct": 0.44
+      },
+      {
+        "name": "上证综指",
+        "changePct": 0.1
+      },
+      {
+        "name": "KOSPI",
+        "changePct": -0.06
+      },
+      {
+        "name": "创业板指",
+        "changePct": -1.19
+      }
+    ],
+    "movers": [
+      {
+        "symbol": "OKLO",
+        "name": "Oklo",
+        "session": "regular",
+        "asOf": "2026-12-18 16:00 ET",
+        "changePct": 8.26,
+        "relativeVolume20d": null,
+        "volumeNote": "未取得一致的20日均量口径，不标注放量",
+        "catalyst": "核能与AI电力主题交易活跃；公开行情未能单独确认当日唯一公司催化。",
+        "url": "https://www.nasdaq.com/market-activity/stocks/oklo"
+      },
+      {
+        "symbol": "CRWV",
+        "name": "CoreWeave",
+        "session": "regular",
+        "asOf": "2026-12-18 16:00 ET",
+        "changePct": 7.56,
+        "relativeVolume20d": null,
+        "volumeNote": "未取得一致的20日均量口径",
+        "catalyst": "AI算力租赁板块随风险偏好修复反弹。",
+        "url": "https://www.nasdaq.com/market-activity/stocks/crwv"
+      },
+      {
+        "symbol": "AXTI",
+        "name": "AXT",
+        "session": "regular",
+        "asOf": "2026-12-18 16:00 ET",
+        "changePct": 6.9,
+        "relativeVolume20d": null,
+        "volumeNote": "当日成交约1,202万股；未以不一致均量计算20日量比",
+        "catalyst": "化合物半导体材料板块异动，未发现同日新的正式财报或公告。",
+        "url": "https://www.nasdaq.com/market-activity/stocks/axti"
+      },
+      {
+        "symbol": "MU",
+        "name": "Micron",
+        "session": "regular",
+        "asOf": "2026-12-18 16:00 ET",
+        "changePct": -6.22,
+        "relativeVolume20d": null,
+        "volumeNote": "约6,810万股对比公开3个月均量约3,320万股；口径非20日，故字段留空",
+        "catalyst": "财报后获利回吐与高估值波动，不能把成交量写成净流出。",
+        "url": "https://investors.micron.com/"
+      }
+    ],
+    "selectionNote": "精选覆盖AI电力、算力云、化合物半导体材料和存储。仅MU有可核验但非20日均量的量能对照，因此所有relativeVolume20d保持null。Wind在本会话未暴露可调用工具，且四组历史序列未完整对齐，按规则省略重点趋势栏目。",
+    "sources": [
+      {
+        "name": "AP美国市场收盘",
+        "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-d4b680a5fa081093dd08a4b022ae55ac"
+      },
+      {
+        "name": "Morningstar亚洲指数",
+        "url": "https://morningstar.in/webcontrols/indexreturns/indexreturncomponentdata.aspx?id=asia&period=D1"
+      },
+      {
+        "name": "Nasdaq SOX",
+        "url": "https://www.nasdaq.com/market-activity/index/sox"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "openai-gpt-live-1-2-20261218",
+      "category": "产业链新闻",
+      "title": "OpenAI发布GPT‑Live‑1.2：原生全双工视频进入ChatGPT移动端与API",
+      "summary": "OpenAI于12月18日发布GPT‑Live‑1.2，可在实时对话中同时处理音频与视频。ChatGPT iOS/Android的实时视频和屏幕共享已使用该模型，API也开放调用。官方明确Plus、Pro、Business、Enterprise默认使用GPT‑Live‑1.2语音，Free/Go默认使用Quip；Codex与Dots入口也被单列。官方同时承认字幕密集画面、快速镜头和复杂空间关系仍可能出错。",
+      "why": "实时多模态从轮流问答走向持续感知，扩大移动Agent和客服入口，但套餐差异、带宽、成本与视觉失败率决定商业化速度。",
+      "source": "OpenAI官方",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "publishedAt": "2026-12-18",
+      "evidence": "官方产品发布；功能状态与已知限制均来自原文，未把未来能力外推为已全面上线。",
+      "tags": [
+        "OpenAI",
+        "GPT-Live",
+        "多模态",
+        "ChatGPT",
+        "API",
+        "Codex"
+      ]
+    },
+    {
+      "id": "anthropic-ai-research-safeguards-20261218",
+      "category": "产业链新闻",
+      "title": "Anthropic扩大AI研究防护：下一代Opus将默认限制预训练研究协助",
+      "summary": "Anthropic表示下一代Opus将默认拒答涉及LLM预训练数据、分词器、架构、优化器和缩放规律的请求，并在界面中提示后回退较旧模型；内部模型不受同样限制。Fable 5.2已加入部分训练变化。该政策针对未来模型与特定研究类请求，并非现有Claude所有研究问答已整体关闭。",
+      "why": "能力扩散风险开始进入产品路由层，可能影响AI实验室、模型研究工具和企业工作流的可用性与合规设计。",
+      "source": "Anthropic官方",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "publishedAt": "2026-12-18",
+      "evidence": "官方政策说明；区分已实施训练调整、下一代计划和内部例外。",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "模型安全",
+        "研究访问"
+      ]
+    },
+    {
+      "id": "stepfun-stepaudio-3-ga-20261218",
+      "category": "中国模型",
+      "title": "StepFun正式上线StepAudio 3四类模型并公布API价格",
+      "summary": "阶跃星辰12月18日将StepAudio 3 Realtime、Chat、Gen与Music转为正式模型，预览ID计划12月31日失效。以Chat为例，缓存未命中输入2.70元/百万token、缓存命中0.70元、输出22元；ASR按0.35元/小时。官方能力描述与价格属于公司披露，尚无同版本独立72小时评测。",
+      "why": "正式ID、预览淘汰日期和价格直接影响语音Agent迁移成本；后续需跟踪实时延迟、中英文噪声鲁棒性和工具调用失败案例。",
+      "source": "StepFun开发者平台",
+      "url": "https://platform.stepfun.com/docs/zh/announcements/stepaudio-3-release",
+      "publishedAt": "2026-12-18",
+      "evidence": "官方公告与定价；未将官方演示当作独立测评。",
+      "tags": [
+        "中国模型",
+        "StepFun",
+        "StepAudio 3",
+        "语音模型",
+        "API价格"
+      ]
+    },
+    {
+      "id": "deepseek-v32-speciale-independent-followup-20261220",
+      "category": "模型测评",
+      "title": "DeepSeek V3.2‑Speciale独立跟踪：榜单较强，但本地循环输出与提供商差异需警惕",
+      "summary": "LiveBench 2.0公开页显示该模型综合分约70.2、每次成功任务成本约0.161美元；Artificial Analysis模型页记录最大评分38、首token约27.95秒、任务时长约16.8分钟及0.30/1.20美元每百万输入/输出token口径。开发者侧出现MoE FP4、KV FP8、DSH配置下循环输出的相反案例，也有同帖用户称未复现；另有GitHub issue报告第三方提供商返回碎片而官方API干净。不同Harness与服务商不可直接横比。",
+      "why": "开源权重的真实价值取决于推理栈、量化和服务实现；72小时跟踪应同时保留成本、速度、失败案例与反证。",
+      "source": "LiveBench 2.0、Artificial Analysis、GitHub与Reddit公开讨论",
+      "url": "https://livebench.ai/",
+      "publishedAt": "2026-12-20",
+      "evidence": "独立榜单与开发者体验分开标注；循环案例为用户报告，未确认是模型权重本身缺陷。",
+      "tags": [
+        "DeepSeek",
+        "V3.2-Speciale",
+        "独立测评",
+        "失败案例",
+        "开源模型"
+      ],
+      "relatedSources": [
+        {
+          "title": "Artificial Analysis模型页",
+          "url": "https://artificialanalysis.ai/models/deepseek-v3-2-speciale",
+          "date": "2026-12-20",
+          "evidence": "独立性能、速度与价格口径"
+        },
+        {
+          "title": "DeepSeek官方Hugging Face",
+          "url": "https://huggingface.co/deepseek-ai",
+          "date": "2026-12-18",
+          "evidence": "官方权重与模型卡入口"
+        }
+      ]
+    },
+    {
+      "id": "us-senate-match-act-export-controls-20261220",
+      "category": "产业链新闻",
+      "title": "美国参议院通过芯片出口管制组合案，MATCH Act推动盟友设备管制对齐",
+      "summary": "路透12月20日报道，参议院通过包含MATCH Act、AI Overwatch Act和Chip Security Act版本条款的组合案，拟要求盟友限制先进芯片设备销售与维护，包括ASML浸没式DUV，并强化芯片追踪。众议院计划周一表决，之后仍需总统签署；截至采集时不能写成已生效政策。",
+      "why": "若落地，限制将从先进芯片延伸至设备、维护与盟友协调，影响中国晶圆厂扩产、国产替代节奏及全球半导体风险溢价。",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/",
+      "publishedAt": "2026-12-20",
+      "evidence": "媒体对已通过参议院文本与下一步程序的报道；实施状态仍待核验。",
+      "tags": [
+        "科技监管",
+        "出口管制",
+        "半导体设备",
+        "MATCH Act",
+        "中美"
+      ]
+    },
+    {
+      "id": "trendforce-top10-fabless-2026q3",
+      "category": "产业链新闻",
+      "title": "TrendForce：2026Q3全球前十大IC设计公司营收同比增长81%",
+      "summary": "TrendForce称2026Q3全球前十大无晶圆厂IC设计公司合计营收1,685.7亿美元，同比增长81%；NVIDIA与Broadcom同比增幅达到三位数，互连与网络芯片供应商也受益。该数据是研究机构口径，不等同全行业收入或公司GAAP汇总。",
+      "why": "AI算力需求正从GPU扩散至定制芯片、网络与互连，但高基数和客户集中度会放大季度波动。",
+      "source": "TrendForce",
+      "url": "https://www.trendforce.com/presscenter/news/20261218-12839.html",
+      "publishedAt": "2026-12-18",
+      "evidence": "研究机构公开摘要；样本仅前十家公司。",
+      "tags": [
+        "半导体",
+        "IC设计",
+        "NVIDIA",
+        "Broadcom",
+        "产业链"
+      ]
+    },
+    {
+      "id": "ramp-karim-ai-interview-20261218",
+      "category": "产业链新闻",
+      "title": "Ramp联创Karim Atiyeh：AI不是单纯减员工具，内部同时扩招并重构销售与审计",
+      "summary": "Ramp 12月18日发布Karim Atiyeh与David Senra的访谈页面，原节目12月16日上线。Karim称AI让公司在部分流程提效的同时继续增加招聘，销售团队把更多时间移向客户；内部产品Glass与Inspect用于自动化财务审查。该内容属于公司创始人访谈和产品实践，不是独立生产率研究。",
+      "why": "企业AI采用正从席位采购转向流程与组织重构，但投入产出需要结合客户样本、基线人数和持续成本验证。",
+      "source": "Ramp官方访谈页",
+      "url": "https://ramp.com/blog/karim-atiyeh-david-senra-interview",
+      "publishedAt": "2026-12-18",
+      "evidence": "依据官方页面和节目章节；区分个人判断、公司案例与外部实证。",
+      "tags": [
+        "Ramp",
+        "企业AI",
+        "商业化",
+        "Agent",
+        "访谈"
+      ]
+    },
+    {
+      "id": "apollo-retirement-ai-concentration-20261219",
+      "category": "投资人观点",
+      "title": "Apollo：美国退休资产对股票与AI集中度的暴露值得警惕",
+      "summary": "Apollo首席经济学家Torsten Slok称约60%美国成年人拥有401(k)或IRA等退休账户，股票占401(k)资产约75%；其进一步判断美股及全球股票对AI公司暴露偏高。前两项为其引用EBRI等数据，后一句是机构观点，不能当作资产配置结论。",
+      "why": "AI龙头估值波动可通过退休账户影响居民财富效应与风险偏好，反过来传导至TMT融资成本。",
+      "source": "Apollo Daily Spark",
+      "url": "https://www.apollo.com/institutional/insights-news/insights/daily-spark/US-retirement-savings-are-not-diversified",
+      "publishedAt": "2026-12-19",
+      "evidence": "机构观点与底层统计分开标注。",
+      "tags": [
+        "投资人观点",
+        "Apollo",
+        "Torsten Slok",
+        "AI集中度",
+        "资金面"
+      ]
+    },
+    {
+      "id": "china-humanoid-standards-20261218",
+      "category": "产业链新闻",
+      "title": "九部门发布人形机器人标准体系建设指南（2026版）",
+      "summary": "工信部等九部门12月18日发布指南，提出到2028年形成较完整的人形机器人标准体系，目标包括不少于100项标准、服务200家以上企业。文件是标准建设目标，不等于订单、补贴额度或已经落地的商业收入。",
+      "why": "标准化有助于接口、测试、安全与供应链协同，利好规模化前置条件，但短期业绩仍取决于量产成本与真实场景。",
+      "source": "工业和信息化部",
+      "url": "https://wap.miit.gov.cn/jgsj/kjs/wjfb/art/2026/art_07ac797da30e4e739883264e1f5e65be.html",
+      "publishedAt": "2026-12-18",
+      "evidence": "九部门官方文件；区分目标与实施结果。",
+      "tags": [
+        "机器人",
+        "中国政策",
+        "标准",
+        "产业链"
+      ]
+    },
+    {
+      "id": "overseas-macro-card-20261221",
+      "category": "宏观点评",
+      "title": "海外宏观：长端利率小降、油价分化，科技风险偏好修复",
+      "summary": "12月18日美债2年期约4.81%（约0bp）、10年期4.98%（-1bp）；美元指数约106、日涨约0.2%。WTI近月约81.20美元（-0.3%），Brent近月约90.00美元（+0.4%），均为各自可核验收盘口径。股市反弹而SOX明显落后，表明折现率压力略缓但半导体风险偏好修复不均衡。",
+      "why": "长端利率回落仅1bp，不足以单独解释高估值反弹；能源与出口管制仍影响数据中心成本和芯片供应链风险溢价。",
+      "source": "公开市场收盘数据",
+      "url": "https://www.marketwatch.com/investing/bond/tmubmusd10y",
+      "publishedAt": "2026-12-18",
+      "evidence": "同一交易日收盘口径；未把盘中与收盘混写。",
+      "tags": [
+        "宏观点评",
+        "美债",
+        "美元",
+        "原油",
+        "TMT折现率"
+      ]
+    },
+    {
+      "id": "china-macro-card-20261221",
+      "category": "宏观点评",
+      "title": "中国宏观：财政收入改善，但土地出让仍拖累地方资金条件",
+      "summary": "财政部公布1—11月一般公共预算收入同比增4.5%、支出增0.7%，证券交易印花税增44.2%；政府性基金收入降13.7%，其中国有土地使用权出让收入降22.5%。这反映税收和市场交易活跃度改善，但地方土地财政仍偏弱，不能把财政数据写成新一轮无条件放水。",
+      "why": "地方财政约束会影响数据中心、产业园与政府IT项目付款周期；科技投资仍需观察实际预算和专项资金落地。",
+      "source": "中华人民共和国财政部",
+      "url": "https://m.mof.gov.cn/czsj/202612/t20261218_4006919.htm",
+      "publishedAt": "2026-12-18",
+      "evidence": "官方1—11月累计数据；无新增工具额度或实际投放信息。",
+      "tags": [
+        "宏观点评",
+        "中国财政",
+        "资金传导",
+        "TMT"
+      ]
+    },
+    {
+      "id": "us-market-card-20261218",
+      "category": "市场资金面",
+      "title": "美国市场资金面：大盘反弹，SOX明显落后",
+      "summary": "12月18日标普500涨1.46%、纳指涨1.92%、道指涨1.23%，SOX仅涨0.14%。指数完成连续反弹，但半导体未同步；公开免费源未取得一致的全市场成交量/20日均量、涨跌家数或ETF申赎口径，因此不把反弹定义为增量资金确认。",
+      "why": "科技风险偏好回暖集中于部分AI算力与成长股，SOX相对弱势提示硬件链仍有获利回吐和政策风险。",
+      "source": "AP、Nasdaq与公开市场数据",
+      "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-d4b680a5fa081093dd08a4b022ae55ac",
+      "publishedAt": "2026-12-18",
+      "evidence": "最近完整交易日收盘；资金流字段缺失已明确。",
+      "tags": [
+        "市场资金面",
+        "美股",
+        "SOX",
+        "科技股"
+      ]
+    },
+    {
+      "id": "asia-market-card-20261218",
+      "category": "市场资金面",
+      "title": "亚洲市场资金面：日本领涨，创业板逆势回落",
+      "summary": "12月18日上证综指+0.10%、创业板指-1.19%；恒指+0.61%、恒生科技-0.03%；日经225+1.20%、TOPIX+0.74%；KOSPI-0.06%；台湾加权约+0.44%。各市场均按当地最近完整交易日。未使用已停止披露的北向日频净流入，也未把供应商“主力净流入”当成全市场资金。",
+      "why": "亚洲风险偏好改善但科技表现分化，需结合日元、存储周期和中国成长股估值分别判断。",
+      "source": "交易所与公开指数数据汇总",
+      "url": "https://morningstar.in/webcontrols/indexreturns/indexreturncomponentdata.aspx?id=asia&period=D1",
+      "publishedAt": "2026-12-18",
+      "evidence": "逐市场收盘口径；部分资金流数据缺失不硬填。",
+      "tags": [
+        "市场资金面",
+        "A股",
+        "港股",
+        "日本",
+        "韩国",
+        "台湾"
+      ]
+    },
+    {
+      "id": "wars-politics-card-20261221",
+      "category": "宏观点评",
+      "title": "战争与政治：出口管制升级是本期最明确的TMT变量",
+      "summary": "美伊与俄乌方向公开信息仍以当事方表态、谈判线索和未完全独立核验的战场主张为主，未确认新的正式停火；中美方面最明确变化是美国参议院通过出口管制组合案，而更广泛经贸休战仍需看执行。谈判不等于停火，拟议政策不等于生效。",
+      "why": "地缘风险通过油价、供应链和风险溢价传导；对TMT最直接的是芯片设备与维护限制的法案进度。",
+      "source": "Reuters、AP及官方公开材料",
+      "url": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/",
+      "publishedAt": "2026-12-20",
+      "evidence": "区分已通过参议院、后续立法程序、当事方表态和未核验主张。",
+      "tags": [
+        "宏观点评",
+        "战争与政治",
+        "美伊",
+        "俄乌",
+        "中美",
+        "出口管制"
+      ]
+    },
+    {
+      "id": "acecamp-aidc-build-rent-70570569",
+      "category": "调研纪要",
+      "title": "AIDC自建与租赁：电力、设备交付和融资成本共同决定回报",
+      "summary": "单一产业专家将AIDC项目拆成电力指标、土建与机电、GPU/网络设备、融资及租约匹配。其核心判断是自建并非天然优于租赁：当电力接入和设备交付不确定时，空置期与利息资本化会迅速侵蚀回报；租赁可缩短上线时间，但长期单价和扩容控制力较弱。文中项目收益率、上架率和电价口径属于渠道样本，未获运营商或客户合同交叉验证。",
+      "why": "AI基础设施的瓶颈正从芯片价格扩展到电力、交付和资金成本，估值应以真实利用率和合同期限而非规划机柜数。",
+      "source": "AceCamp专家调研（用户授权收藏）",
+      "url": "https://www.acecamptech.com/article/detail/70570569",
+      "publishedAt": "2026-12-20",
+      "evidence": "12月20日限定AceCamp列表后只读全文；单一专家样本，数字未独立核验。",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "AIDC",
+        "数据中心",
+        "融资"
+      ],
+      "research": {
+        "meetingDate": "2026-12-20",
+        "savedAt": "2026-12-20",
+        "updatedAt": "2026-12-20",
+        "sample": "单一匿名AIDC产业专家；身份与项目覆盖未独立核验",
+        "topics": [
+          {
+            "heading": "核心结论",
+            "bullets": [
+              "电力接入和设备交付决定上线时点",
+              "自建与租赁需匹配合同期限",
+              "利息与空置期侵蚀回报"
+            ],
+            "text": "评价项目应同时看电力、建设、设备、融资和客户租约，不能只用机柜规划或GPU数量。"
+          },
+          {
+            "heading": "分歧与反证",
+            "bullets": [
+              "渠道收益率未获合同验证",
+              "上架率定义可能不同",
+              "区域电价不可直接外推"
+            ]
+          },
+          {
+            "heading": "后续观察",
+            "bullets": [
+              "正式电力批复",
+              "客户最低采购承诺",
+              "设备交付与融资成本"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "acecamp-cybersecurity-budget-70570562",
+      "category": "调研纪要",
+      "title": "网络安全预算：合规刚性支撑存量，AI安全仍处早期验证",
+      "summary": "纪要中的单一渠道样本认为，金融、运营商和政企客户的合规预算相对刚性，但新增预算更强调平台整合、可观测性和人效；AI安全、模型防护与数据泄漏治理询单增加，实际付费仍集中于试点和既有安全平台附加模块。客户口径、预算周期和项目转化率未被公司披露或招标数据完整交叉验证。",
+      "why": "安全支出可能成为企业AI落地的伴随需求，但“询单”不能等同确认收入，需跟踪项目验收和续费。",
+      "source": "AceCamp专家调研（用户授权收藏）",
+      "url": "https://www.acecamptech.com/article/detail/70570562",
+      "publishedAt": "2026-12-20",
+      "evidence": "限定列表后只读全文；渠道判断与公司披露分开。",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "网络安全",
+        "AI安全",
+        "企业IT"
+      ],
+      "research": {
+        "meetingDate": "2026-12-20",
+        "savedAt": "2026-12-20",
+        "updatedAt": "2026-12-20",
+        "sample": "单一匿名安全产业渠道专家",
+        "topics": [
+          {
+            "heading": "核心结论",
+            "bullets": [
+              "合规预算相对刚性",
+              "平台整合优先于点产品",
+              "AI安全付费仍偏试点"
+            ]
+          },
+          {
+            "heading": "分歧与反证",
+            "bullets": [
+              "询单不等于订单",
+              "样本偏政企与金融",
+              "转化率未获验证"
+            ]
+          },
+          {
+            "heading": "后续观察",
+            "bullets": [
+              "招标与验收",
+              "续费率",
+              "AI安全模块单独定价"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "acecamp-minimax-mflashkv-70570558",
+      "category": "调研纪要",
+      "title": "MiniMax MFlashKV调研：推理优化需回到真实长上下文成本",
+      "summary": "纪要讨论MiniMax的MFlashKV思路，核心是通过KV缓存管理和推理工程优化缓解长上下文显存与带宽压力。渠道判断认为这可能改善并发和单位token成本，但材料未提供同模型、同硬件、同上下文长度和同质量约束下的完整消融，也未确认云API价格会按同幅度下降。架构叙述、公司自测和独立复现仍应分开。",
+      "why": "KV缓存效率直接影响长上下文Agent的吞吐与毛利率；没有同任务成本和失败率，不能把技术论文直接写成商业优势。",
+      "source": "AceCamp专家调研（用户授权收藏）",
+      "url": "https://www.acecamptech.com/article/detail/70570558",
+      "publishedAt": "2026-12-20",
+      "evidence": "限定列表后只读全文；未取得MiniMax同版本独立复现实验。",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "MiniMax",
+        "MFlashKV",
+        "推理优化"
+      ],
+      "research": {
+        "meetingDate": "2026-12-20",
+        "savedAt": "2026-12-20",
+        "updatedAt": "2026-12-20",
+        "sample": "单一匿名模型推理产业专家",
+        "topics": [
+          {
+            "heading": "核心结论",
+            "bullets": [
+              "KV缓存是长上下文主要成本项",
+              "工程优化可能提升并发",
+              "商业价格传导尚未确认"
+            ]
+          },
+          {
+            "heading": "分歧与反证",
+            "bullets": [
+              "缺少同质量消融",
+              "未披露完整硬件配置",
+              "无独立复现"
+            ]
+          },
+          {
+            "heading": "后续观察",
+            "bullets": [
+              "官方论文与代码",
+              "同硬件TTFT和吞吐",
+              "API价格及失败率"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "acecamp-china-model-compute-70570568",
+      "category": "调研纪要",
+      "title": "中国模型与算力：供应约束推动软硬协同，但迁移成本仍高",
+      "summary": "单一产业专家称，国内模型公司正更早介入芯片适配、通信和推理栈优化，以降低对单一硬件的依赖；但训练集群稳定性、算子覆盖、跨卡通信和人才成本仍是规模化障碍。纪要包含对多家公司路线的渠道判断，没有完整公司授权或统一benchmark，不能外推为全行业份额或已实现替代。",
+      "why": "国产算力的投资主线由“可用”转向“单位有效算力成本与稳定性”，软件栈和迁移服务可能成为决定性环节。",
+      "source": "AceCamp专家调研（用户授权收藏）",
+      "url": "https://www.acecamptech.com/article/detail/70570568",
+      "publishedAt": "2026-12-20",
+      "evidence": "限定列表后只读全文；跨公司判断未获逐家官方确认。",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "中国模型",
+        "国产算力",
+        "软硬协同"
+      ],
+      "research": {
+        "meetingDate": "2026-12-20",
+        "savedAt": "2026-12-20",
+        "updatedAt": "2026-12-20",
+        "sample": "单一匿名模型与算力产业专家",
+        "topics": [
+          {
+            "heading": "核心结论",
+            "bullets": [
+              "模型公司前移做硬件适配",
+              "推理比训练更易渐进迁移",
+              "软件栈决定有效算力成本"
+            ]
+          },
+          {
+            "heading": "分歧与反证",
+            "bullets": [
+              "集群稳定性仍待验证",
+              "跨公司口径不统一",
+              "缺少真实任务复现"
+            ]
+          },
+          {
+            "heading": "后续观察",
+            "bullets": [
+              "官方适配清单",
+              "长任务失败率",
+              "训练与推理总拥有成本"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sourceChecks": [
+    {
+      "name": "OpenAI及核心成员",
+      "status": "已检查",
+      "url": "https://openai.com/news/",
+      "note": "检查官方新闻、产品发布、Release Notes与核心成员公开线索；收录GPT‑Live‑1.2。套餐和入口已分开，未把未来计划写成已上线。"
+    },
+    {
+      "name": "Tibo @thsottiaux",
+      "status": "部分完成",
+      "url": "https://x.com/thsottiaux",
+      "note": "逐日独立搜索近24小时并回查7天；X原帖访问受限。公开索引显示其提及付费套餐实时视频及额度重置，但仅实时视频可由OpenAI官方发布交叉核验；“重置至100%”未读原帖全文，未作为事实条目。"
+    },
+    {
+      "name": "Anthropic及核心成员",
+      "status": "已检查",
+      "url": "https://www.anthropic.com/news",
+      "note": "收录AI研究防护更新；检查Claude产品页与公开团队渠道。"
+    },
+    {
+      "name": "Claude Duet产品页",
+      "status": "已检查",
+      "url": "https://www.anthropic.com/claude",
+      "note": "检查产品页与开发者文档，近24小时未发现可独立核验的新正式版本。"
+    },
+    {
+      "name": "DeepSeek",
+      "status": "已检查",
+      "url": "https://huggingface.co/deepseek-ai",
+      "note": "检查官网、模型卡、GitHub/Hugging Face与公开API线索；补充V3.2‑Speciale独立测评和失败案例。"
+    },
+    {
+      "name": "MiniMax",
+      "status": "已检查",
+      "url": "https://www.minimax.io/news",
+      "note": "检查官网、模型/开发者页、GitHub/Hugging Face与价格入口；近24小时未发现新的正式模型发布。AceCamp MFlashKV仅作渠道调研。"
+    },
+    {
+      "name": "Qwen",
+      "status": "已检查",
+      "url": "https://qwenlm.github.io/",
+      "note": "检查官网、GitHub、Hugging Face、模型卡与API入口；近24小时无可核验新正式版本。"
+    },
+    {
+      "name": "Kimi / Moonshot AI",
+      "status": "已检查",
+      "url": "https://www.moonshot.cn/",
+      "note": "检查官网、开发者平台、GitHub/Hugging Face与价格入口；近24小时无可核验新正式版本。"
+    },
+    {
+      "name": "GLM / Z.ai",
+      "status": "已检查",
+      "url": "https://z.ai/blog",
+      "note": "检查官网、开发者文档、模型卡与开放方式；近24小时无可核验新正式版本。"
+    },
+    {
+      "name": "StepFun",
+      "status": "已检查",
+      "url": "https://platform.stepfun.com/docs/zh/announcements/stepaudio-3-release",
+      "note": "收录StepAudio 3正式发布、预览淘汰时间与公开价格；独立72小时测评仍缺。"
+    },
+    {
+      "name": "其他中国模型公司",
+      "status": "已检查",
+      "url": "https://huggingface.co/models",
+      "note": "检查百川、零一万物、商汤、字节、腾讯、百度等公开发布线索；未发现达到收录标准且能交叉核验的新正式模型。"
+    },
+    {
+      "name": "Artificial Analysis / Epoch / METR",
+      "status": "已检查",
+      "url": "https://artificialanalysis.ai/",
+      "note": "检查72小时独立评测；仅DeepSeek条目有可保留的公开量化信息。Epoch与METR未发现同版本新结果。"
+    },
+    {
+      "name": "Gavin Baker",
+      "status": "部分完成",
+      "url": "https://x.com/GavinSBaker",
+      "note": "检查本人、Atreides、Boston Investment Conference主办方与Ted Seides公开渠道；仍未找到10月29日论坛原始音视频、字幕或文字稿，未用旧节目冒充。"
+    },
+    {
+      "name": "Brad Gerstner / Altimeter",
+      "status": "已检查",
+      "url": "https://x.com/altcap",
+      "note": "检查公开X、官网、BG2/节目和活动渠道；近24小时无可核验新长帖或访谈。"
+    },
+    {
+      "name": "Sarah Guo",
+      "status": "已检查",
+      "url": "https://x.com/saranormous",
+      "note": "检查本人、Conviction及播客渠道；无达到收录标准的新原始材料。"
+    },
+    {
+      "name": "Elad Gil",
+      "status": "已检查",
+      "url": "https://x.com/eladgil",
+      "note": "检查本人、博客、访谈和公开社媒；无达到收录标准的新原始材料。"
+    },
+    {
+      "name": "Sundar Pichai与Andy Jassy",
+      "status": "已检查",
+      "url": "https://www.youtube.com/@google",
+      "note": "跨平台搜索近24小时并回查7天，未发现身份、首发日期和原始字幕均可核验的新长访谈；未重复旧Pichai或Ben Horowitz转述。"
+    },
+    {
+      "name": "Ara Kharazian",
+      "status": "已检查",
+      "url": "https://econlab.substack.com/",
+      "note": "检查作者页、Substack、X、LinkedIn及视频线索；近24小时无可核验新研究或长帖。"
+    },
+    {
+      "name": "Ramp AI / Economics Lab",
+      "status": "已检查",
+      "url": "https://ramp.com/data/ai-index",
+      "note": "检查AI Index、Data、公司社媒与视频；收录Karim Atiyeh公开访谈，明确其为公司实践而非独立测评。"
+    },
+    {
+      "name": "Coatue",
+      "status": "已检查",
+      "url": "https://www.coatue.com/c/takes",
+      "note": "检查Takes、Public Markets Update及官方互链社媒；近24小时无可核验新观点。"
+    },
+    {
+      "name": "Apollo",
+      "status": "已检查",
+      "url": "https://www.apollo.com/institutional/insights-news/insights/daily-spark/US-retirement-savings-are-not-diversified",
+      "note": "收录12月19日Daily Spark；机构观点与EBRI数据分开。"
+    },
+    {
+      "name": "The Information",
+      "status": "部分完成",
+      "url": "https://www.theinformation.com/",
+      "note": "只检查免费公开标题与导语；订阅墙即止。未把未读正文当成事实，重要线索转向公司公告和Reuters核验。"
+    },
+    {
+      "name": "FUNDA AI",
+      "status": "已检查",
+      "url": "https://fundaai.substack.com/",
+      "note": "检查Substack最新文章日期、公开段落及公开X；最新可见文章为12月16日Skydive，非24小时新内容，未重复收录。"
+    },
+    {
+      "name": "Elon Musk本人X",
+      "status": "部分完成",
+      "url": "https://x.com/elonmusk",
+      "note": "独立检查科技/宏观相关公开原帖线索；X全文受限，索引摘要未冒充原帖。"
+    },
+    {
+      "name": "SpaceX官方",
+      "status": "已检查",
+      "url": "https://x.com/SpaceX",
+      "note": "独立检查官网和官方X；Flight 16因天气、船只与发射台故障延后线索由Reuters交叉核验，未与个人承诺混写。季度业绩公开分部数据仍有缺口。"
+    },
+    {
+      "name": "美国主要科技公司IR/SEC",
+      "status": "已检查",
+      "url": "https://www.sec.gov/edgar/search/",
+      "note": "逐项检查Apple、Microsoft、Alphabet、Amazon、Meta、NVIDIA、Tesla、IBM、Oracle、Netflix、TI、Lam、AMD、Intel、Broadcom、Micron及重要公告；12月18—20无新的正式财报需收录。"
+    },
+    {
+      "name": "Sandisk / SNDK",
+      "status": "已检查",
+      "url": "https://investor.sandisk.com/",
+      "note": "检查IR、财报日历和NAND/企业级SSD公告；近24小时无新财报。"
+    },
+    {
+      "name": "AXT / AXTI",
+      "status": "已检查",
+      "url": "https://investors.axt.com/",
+      "note": "检查IR与财报日历；当日股价异动未发现新的正式财报或公告催化。"
+    },
+    {
+      "name": "NVIDIA活动与开发者文档",
+      "status": "已检查",
+      "url": "https://nvidianews.nvidia.com/",
+      "note": "检查IR、新闻、GTC/开发者文档与分项公告；未发现需补录的同日正式发布。"
+    },
+    {
+      "name": "中国政策",
+      "status": "已检查",
+      "url": "https://www.gov.cn/",
+      "note": "检查央行、金融监管总局、证监会、财政部及工信部；收录财政数据与人形机器人标准。未发现可写成实际投放的新流动性工具。"
+    },
+    {
+      "name": "美伊 / 俄乌 / 中美与美国选举",
+      "status": "已检查",
+      "url": "https://www.reuters.com/world/",
+      "note": "检查近24小时重大变化；最明确TMT变量为参议院出口管制组合案。谈判、表态与已落实政策分开。"
+    },
+    {
+      "name": "市场行情与SOX",
+      "status": "已检查",
+      "url": "https://www.nasdaq.com/market-activity/index/sox",
+      "note": "核验12月18日美股四大指数、2Y/10Y、美元、近月油价和亚洲主要市场；SOX单列。成交量、宽度和ETF申赎缺统一免费口径，未硬填。"
+    },
+    {
+      "name": "Wind / 市场图表",
+      "status": "未完成",
+      "url": "",
+      "note": "用户已安装Wind，但本会话未暴露可调用工具。SOX、四大CSP等权、IGV与10Y四组真实历史序列未完整对齐，按最高优先规则省略整个重点趋势栏目。"
+    },
+    {
+      "name": "Cubox / AceCamp",
+      "status": "已检查",
+      "url": "https://www.acecamptech.com/",
+      "note": "持久化只读连接实测成功。按2026-12-20北京时间限定来源分页至null：普通22张、归档0张，按URL去重20篇；精读4篇。来源搜索受索引覆盖限制，不宣称全库穷尽；未读取批注或平台AI insight，未改收藏状态。"
+    },
+    {
+      "name": "last30days",
+      "status": "未完成",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "note": "实查Python 3.12.16可用，但固定skill目录与/root/.local/bin/yt-dlp均缺失；尝试从固定GitHub仓库恢复时因SSL自签名证书失败，未关闭证书校验，故本期没有实际运行reddit/youtube/hackernews/github采集。已用公开网页搜索补充，不能写成无更新。"
+    },
+    {
+      "name": "GitHub公开站配置与历史",
+      "status": "已检查",
+      "url": "https://github.com/audreyyuan-svg/audreyyuan-svg.github.io",
+      "note": "已读取data/config.json、data/coverage-additions.json、data/index.json和最新2026-12-18日报；沿用三栏目与日报schema，仅更新data JSON。"
+    }
+  ],
+  "updatedAt": "2026-12-21T08:54:00+08:00"
+}
