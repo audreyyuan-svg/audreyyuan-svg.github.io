@@ -1,0 +1,555 @@
+{
+  "date": "2026-12-24",
+  "title": "GLM‑5.4开放权重但部署门槛高；OpenAI预览可编辑动画，AI算力股反弹而利率仍在5%",
+  "intro": "北京时间12月24日晨读聚焦三条传导链：GLM‑5.4从托管服务走向开放权重，但超大体量与许可审查限制了可复制部署；OpenAI把GPT‑Ada延伸到可编辑3D动画，仍是Voyager小范围预览；美股AI算力链反弹，但PCE偏热、10年美债收益率维持5%以上，估值折现压力并未解除。",
+  "coverage": "优先覆盖2026-12-23 00:00至12-24 08:25（北京时间），回查近7天并与12月23日日报去重；中国模型、核心团队、投资人、独立测评、科技公司IR、宏观政策、战争与政治、全球市场及AceCamp定向收藏均按固定清单检查。",
+  "takeaways": [
+    "GLM‑5.4于12月23日开放权重：754B参数、1M上下文，MXFP8文件约780GB、BF16约1.5TB；官方称28层循环两次，但尚无针对本次开放权重版本的完整独立能力复测。",
+    "开放不等于低门槛：日零部署资料指向4台GB300、8台B300或8台MI350X/MI355X级配置；许可对过去连续12个月合并收入超过10亿美元的MaaS运营者设置安全审查条件。",
+    "OpenAI展示GPT‑Ada驱动的可编辑动画与可玩世界，但OpenAI Voyager仍仅向部分企业和研究机构开放；演示不是普遍可用产品，也没有独立成本、延迟或生产率测量。",
+    "Ramp采购数据称Codex在其“编码Agent”客户样本中的12个月采用率为43%、类别排名第二；这是Ramp客户交易样本中的厂商采用率，不是token份额、收入份额或全市场渗透率。",
+    "12月23日纳指涨1.14%、SOX涨1.74%，NVIDIA涨4.36%；但美国10年期收益率约5.02%，PCE同比3.8%，反弹更像AI风险偏好修复，而非资金成本拐点。"
+  ],
+  "items": [
+    {
+      "id": "glm-5-4-open-weights-20261223",
+      "title": "GLM‑5.4开放权重：754B循环Transformer进入自部署，许可与硬件门槛需单列",
+      "category": "模型发布",
+      "tags": [
+        "中国模型",
+        "GLM",
+        "Z.ai",
+        "开放权重",
+        "模型发布",
+        "72小时测评"
+      ],
+      "publishedAt": "2026-12-23",
+      "source": "Z.ai / Hugging Face官方",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "summary": "Z.ai在12月23日公开GLM‑5.4权重与部署资料。模型卡列出754B参数、100万token上下文；官方称这是其首个旗舰Loop Transformer，以28层主干循环两次。模型提供BF16与MXFP8版本，并支持图像输入、工具调用及low/high/max推理档位。",
+      "evidence": "官方自测称循环架构在约10%额外训练算力下改善受控30B实验，但不能替代完整独立评测。GPUJournal核验公开仓库约282个safetensors文件：MXFP8约780GB、BF16约1.508TB，日零容器面向4×GB300、8×B300或8×MI350X/MI355X。许可条款要求过去连续12个月合并收入超过10亿美元的MaaS运营者通过Z.ai安全审查；面向终端用户的功能和单纯转发不在该定义内。",
+      "why": "本次变化是11月托管模型发布后的权重开放，不应重复写成新模型首发。商业含义在于可控部署与国产硬件适配增加，但模型尺寸、集群要求和许可审查使“开放权重”不等同于低成本、无条件开源。",
+      "relatedSources": [
+        {
+          "title": "GLM‑5.4官方技术博客",
+          "url": "https://z.ai/blog/glm-5-4",
+          "date": "2026-12-23",
+          "evidence": "披露循环架构、受控实验与官方自测口径。"
+        },
+        {
+          "title": "GLM‑5.4部署文档",
+          "url": "https://docs.z.ai/guides/llm/glm-5.4",
+          "date": "2026-12-23",
+          "evidence": "确认1M上下文、推理参数与部署建议。"
+        },
+        {
+          "title": "GPUJournal权重与部署核验",
+          "url": "https://www.gpujournal.com/ai-models/z-ai-glm-5-4-open-weights-day-zero/",
+          "date": "2026-12-23",
+          "evidence": "核验文件规模、首个公开提交时间与日零硬件配置；未提供完整能力复测。"
+        },
+        {
+          "title": "托管版本慢与过度思考反馈",
+          "url": "https://github.com/zai-org/GLM-5.4/issues/14",
+          "date": "2026-12-19",
+          "evidence": "开发者称默认max档在部分任务中过慢；属于托管产品体验，不能外推自部署版本。"
+        }
+      ]
+    },
+    {
+      "id": "openai-animating-worlds-gpt-ada-20261223",
+      "title": "OpenAI用GPT‑Ada预览可编辑动画：从生成视频转向资产级控制，仍限Voyager邀请",
+      "category": "产业链新闻",
+      "tags": [
+        "OpenAI",
+        "GPT-Ada",
+        "动画",
+        "3D",
+        "产品预览"
+      ],
+      "publishedAt": "2026-12-23",
+      "source": "OpenAI官方",
+      "url": "https://openai.com/index/animating-worlds/",
+      "summary": "OpenAI展示GPT‑Ada编写代码并调用专业3D工具生成动画、游戏世界和光照模拟；与一次性视频生成不同，场景元素可以独立编辑，官方还展示把电影世界转成可玩的交互体验。",
+      "evidence": "演示包含数百万网格单元与光线路径等官方案例，并引用合作艺术家的正反反馈；但OpenAI Voyager仅面向少数企业与研究机构，页面没有披露统一价格、延迟、成功率或独立生产率测量。",
+      "why": "可编辑资产若能稳定进入现有3D工作流，价值更接近创作工具链而非内容样片。不过当前仍是受控预览，不能把官方演示写成ChatGPT、API或Codex用户已普遍获得的功能。"
+    },
+    {
+      "id": "ramp-codex-adoption-20261223",
+      "title": "Ramp采购样本：Codex在编码Agent类别采用率43%，企业客户样本更高",
+      "category": "产业链新闻",
+      "tags": [
+        "Ramp",
+        "Ara Kharazian",
+        "OpenAI",
+        "Codex",
+        "AI商业化"
+      ],
+      "publishedAt": "2026-12-23",
+      "source": "Ramp官方数据",
+      "url": "https://ramp.com/vendors/codex",
+      "summary": "Ramp于12月23日更新Codex厂商页：在过去12个月购买过“Coding Agents”类别产品的Ramp客户中，43%购买Codex，类别排名第二；企业、中型、SMB和微型企业样本采用率分别为50%、49%、42%和41%。",
+      "evidence": "页面明确数据来自Ramp Procurement与Renewals的聚合交易观察；43%的分母是该样本中购买过编码Agent类别的企业，而不是所有Ramp客户。同比变化小于1个百分点，不能据此推断Codex token用量、席位活跃度或OpenAI收入。",
+      "why": "这是一条企业付费采用的可观测信号，但样本有支付渠道和客户结构偏差。研究上应把它与开发者使用量、合同价值和续费质量分开。"
+    },
+    {
+      "id": "brad-gerstner-cnbc-ai-stocks-policy-20261223",
+      "title": "Brad Gerstner：重新买入NVIDIA、看多CoreWeave，同时反对一刀切中国传统芯片禁令",
+      "category": "投资人观点",
+      "tags": [
+        "投资人观点",
+        "Brad Gerstner",
+        "Altimeter",
+        "NVIDIA",
+        "CoreWeave",
+        "芯片政策"
+      ],
+      "publishedAt": "2026-12-23",
+      "source": "CNBC Halftime Report / Altimeter",
+      "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+      "summary": "Gerstner在12月23日CNBC访谈中称Altimeter已重新建立NVIDIA仓位，并把CoreWeave视作资本约束缓解后的算力资产；他同时反对覆盖传统芯片的一刀切中国禁令，支持更严格实体清单、远程访问规则和走私罚则。",
+      "evidence": "他给出NVIDIA 2028年每股盈利约20美元、按125美元股价约7倍完全税后GAAP市盈率的个人预测，并称NVIDIA租赁可降低CoreWeave每吉瓦100亿至200亿美元借款需求；这些是持仓相关判断与情景假设，不是公司指引。访谈中对Anthropic估值、OpenAI一季度消费产品的说法也仅为个人预期。",
+      "why": "观点同时揭示两条约束：算力资产的融资结构正在变化，出口政策若扩展到传统芯片可能放大贸易与台海风险。应与公司财报、政策文本和实际租赁合同交叉验证。"
+    },
+    {
+      "id": "apollo-long-duration-ai-infrastructure-20261223",
+      "title": "Apollo：AI、数字基础设施与能源制造潮适合长久期资本，但仍是资产负债匹配框架",
+      "category": "投资人观点",
+      "tags": [
+        "投资人观点",
+        "Apollo",
+        "Torsten Slok",
+        "AI基础设施",
+        "资金成本"
+      ],
+      "publishedAt": "2026-12-23",
+      "source": "Apollo Daily Spark",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark",
+      "summary": "Apollo最新Daily Spark把美国制造投资描述为先进制造扩张，重点包括AI、数字基础设施、能源和国防，并认为长久期项目现金流与养老金、保险负债的期限结构天然匹配。",
+      "evidence": "图表是基于美联储与Macrobond的六个行业加权聚合；这是机构的资产配置框架与情景推演，不等于所有项目已获得融资，也不证明资本成本会下降。",
+      "why": "对TMT而言，长期资金能否承接数据中心、电力和芯片厂资本开支，决定高利率环境下项目从订单转为现金流的速度。"
+    },
+    {
+      "id": "overseas-macro-20261223",
+      "title": "海外宏观：PCE偏热、10年美债仍在5%以上，油价因美伊口径转软而回落",
+      "category": "宏观点评",
+      "tags": [
+        "宏观点评",
+        "美债",
+        "美元",
+        "原油",
+        "PCE"
+      ],
+      "publishedAt": "2026-12-23",
+      "source": "Reuters / WSJ / 美国市场公开数据",
+      "url": "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/",
+      "summary": "11月PCE环比0.1%、同比3.8%，核心同比3.4%；2年美债收于约4.865%、日升约2.4bp，10年约5.02%、升约1bp，美元指数约106.3。WTI 1月合约收81.29美元、跌3.6%，Brent近月跌约3.5%，因特朗普称暂无迫近的扩大对伊军事行动计划。",
+      "evidence": "利率、美元和油价均按12月23日美东收盘附近口径，不与盘中亚洲报价混写。近月原油合约分别注明WTI 1月和Brent近月，避免换月错比。",
+      "why": "AI股反弹没有改变高实际折现率环境；若通胀黏性维持，数据中心融资、长久期软件估值与高杠杆算力租赁仍承压。"
+    },
+    {
+      "id": "china-macro-financial-market-202611-20261223",
+      "title": "中国宏观：11月银行间回购日均7.2万亿元，未见12月23日新增总量工具",
+      "category": "宏观点评",
+      "tags": [
+        "宏观点评",
+        "中国央行",
+        "流动性",
+        "债券市场"
+      ],
+      "publishedAt": "2026-12-23",
+      "source": "中国人民银行",
+      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122316001575299/index.html",
+      "summary": "央行公布11月金融市场运行情况：同业拆借日均成交3152.7亿元、同比降15.3%，银行间债券回购日均7.2万亿元、同比降4.0%；月末回购未到期余额10.5万亿元。12月23日公开页面未见新的降准、降息或总量支持工具。",
+      "evidence": "数据是11月统计期，不是12月23日当日投放；国库现金管理到期回收也不等同于货币政策收紧。",
+      "why": "对TMT融资的直接信号有限，宜继续观察信用利差、科技债发行和实际投放，而不是把常规市场数据解读为股市增量资金。"
+    },
+    {
+      "id": "war-politics-chip-controls-iran-20261223",
+      "title": "战争与政治：美伊表态压低油价，芯片出口法案仍待总统决定",
+      "category": "宏观点评",
+      "tags": [
+        "宏观点评",
+        "战争与政治",
+        "美伊",
+        "中美",
+        "芯片出口管制"
+      ],
+      "publishedAt": "2026-12-23",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/",
+      "summary": "特朗普称暂无迫近的扩大对伊军事行动计划，油价回吐前一日涨幅；美国众议院通过的芯片出口管制法案仍待总统决定。Reuters另引两名消息人士称中国考虑限制部分稀土出口作为回应，但这不是已实施政策。",
+      "evidence": "总统表态不等于停火或风险解除，匿名消息也不等于正式措施。俄乌方向在本期窗口内未找到足以改变谈判或战场判断、且可由原始材料核验的新变化。",
+      "why": "能源价格影响数据中心电力成本，芯片与稀土政策影响半导体供应链与风险溢价；两者均需按“表态—立法—实施”分层。"
+    },
+    {
+      "id": "us-market-20261223",
+      "title": "美股12月23日：纳指涨1.14%、SOX涨1.74%，AI权重股反弹但成交显著偏低",
+      "category": "市场资金面",
+      "tags": [
+        "市场资金面",
+        "美股",
+        "SOX",
+        "半导体",
+        "成交量"
+      ],
+      "publishedAt": "2026-12-23",
+      "source": "Reuters / AP / Nasdaq及公开历史行情",
+      "url": "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/",
+      "summary": "标普500收7,378.44、涨0.82%；纳指25,028.96、涨1.14%；道指50,106.46、涨0.65%；SOX收约9,831.2、涨1.74%。NVIDIA涨4.36%、CoreWeave涨6.64%、AMD涨2.52%，科技板块涨约1.26%。",
+      "evidence": "全美成交约125.3亿股，低于过去20个完整交易日日均190亿股；标普503只成分中409只上涨，但纳斯达克上涨/下跌家数为2225/2460，显示权重股反弹与交易所宽度并不完全一致。",
+      "why": "这是低成交下的AI风险偏好修复，尚不能确认增量资金持续回流；SOX反弹需结合假期后成交量与出口管制进展继续观察。"
+    },
+    {
+      "id": "asia-market-20261223",
+      "title": "亚洲12月23日：港韩上涨，台股与日股受芯片管制担忧拖累",
+      "category": "市场资金面",
+      "tags": [
+        "市场资金面",
+        "A股",
+        "港股",
+        "日本",
+        "韩国",
+        "台湾"
+      ],
+      "publishedAt": "2026-12-23",
+      "source": "交易所行情与公开收盘汇总",
+      "url": "https://edgeconsultancykw.com/asia-market-wrap-23-december-2026/",
+      "summary": "A股上证跌0.68%、创业板跌2.52%；恒指涨1.63%、恒生科技涨1.32%。日经225跌1.34%、TOPIX跌0.56%；KOSPI涨0.97%；台湾加权指数跌3.61%，TSMC跌3.73%。",
+      "evidence": "均为各地12月23日完整收盘。台湾、日本科技链承压与美国芯片出口限制担忧相关；本期未取得可一致核验的逐市场外资净买卖和ETF申赎，不用供应商“主力净流入”替代。",
+      "why": "亚洲分化说明监管冲击更集中在先进芯片与设备链，而互联网权重和韩国市场出现修复；需要等政策文本与外资周频数据确认持续性。"
+    }
+  ],
+  "marketDashboard": {
+    "tradeDate": "2026-12-23",
+    "snapshot": [
+      {
+        "label": "纳斯达克综合",
+        "displayValue": "25,028.96",
+        "change": 1.14,
+        "displayChange": "+1.14%",
+        "note": "12月23日美东收盘"
+      },
+      {
+        "label": "标普500",
+        "displayValue": "7,378.44",
+        "change": 0.82,
+        "displayChange": "+0.82%",
+        "note": "12月23日美东收盘"
+      },
+      {
+        "label": "道琼斯",
+        "displayValue": "50,106.46",
+        "change": 0.65,
+        "displayChange": "+0.65%",
+        "note": "12月23日美东收盘"
+      },
+      {
+        "label": "SOX",
+        "displayValue": "约9,831.2",
+        "change": 1.74,
+        "displayChange": "+1.74%",
+        "note": "12月23日历史收盘序列；Nasdaq页面盘中缓存存在差异"
+      },
+      {
+        "label": "美国10年期国债收益率",
+        "displayValue": "约5.02%",
+        "change": 1,
+        "displayChange": "约+1bp",
+        "note": "12月23日美东收盘附近"
+      }
+    ],
+    "snapshotNote": "最近完整交易日为2026-12-23。SOX采用可复核历史收盘序列；Nasdaq公开概览的盘中缓存值多次变化，未混作收盘。",
+    "performance": [
+      {
+        "name": "道指",
+        "changePct": 0.65
+      },
+      {
+        "name": "标普500",
+        "changePct": 0.82
+      },
+      {
+        "name": "纳指",
+        "changePct": 1.14
+      },
+      {
+        "name": "SOX",
+        "changePct": 1.74
+      },
+      {
+        "name": "恒生科技",
+        "changePct": 1.32
+      },
+      {
+        "name": "日经225",
+        "changePct": -1.34
+      },
+      {
+        "name": "KOSPI",
+        "changePct": 0.97
+      },
+      {
+        "name": "台股加权",
+        "changePct": -3.61
+      }
+    ],
+    "movers": [
+      {
+        "symbol": "CRWV",
+        "name": "CoreWeave",
+        "session": "regular",
+        "asOf": "2026-12-23 16:00 ET",
+        "changePct": 6.64,
+        "relativeVolume20d": null,
+        "volumeNote": "未取得可核验20日量比，不标注放量",
+        "catalyst": "AI算力资产估值修复；Brad Gerstner称NVIDIA租赁结构缓解其资本约束，属于投资人观点而非公司指引",
+        "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html"
+      },
+      {
+        "symbol": "NVDA",
+        "name": "NVIDIA",
+        "session": "regular",
+        "asOf": "2026-12-23 16:00 ET",
+        "changePct": 4.36,
+        "relativeVolume20d": null,
+        "volumeNote": "未取得可核验20日量比",
+        "catalyst": "前一日出口管制冲击后的权重股反弹；法案仍待总统决定",
+        "url": "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/"
+      },
+      {
+        "symbol": "AMD",
+        "name": "Advanced Micro Devices",
+        "session": "regular",
+        "asOf": "2026-12-23 16:00 ET",
+        "changePct": 2.52,
+        "relativeVolume20d": null,
+        "volumeNote": "未取得可核验20日量比",
+        "catalyst": "半导体板块修复，但出口管制不确定性未消除",
+        "url": "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/"
+      }
+    ],
+    "selectionNote": "仅CoreWeave达到绝对涨幅5%门槛；NVIDIA与AMD用于覆盖芯片链并呈现政策冲击后的修复。成交量不等于净流入，且未取得20日量比，因此全部留空。",
+    "sources": [
+      {
+        "name": "Reuters美股收盘",
+        "url": "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/"
+      },
+      {
+        "name": "AP主要指数收盘",
+        "url": "https://apnews.com/article/e391baec6e3ee0bff2bbeaaaa1f896dd"
+      },
+      {
+        "name": "SOX历史数据",
+        "url": "https://ph.investing.com/indices/phlx-semiconductor-historical-data"
+      }
+    ]
+  },
+  "sourceChecks": [
+    {
+      "name": "OpenAI官方与核心团队",
+      "status": "已检查／有更新",
+      "url": "https://openai.com/news/",
+      "note": "检查近24小时与7天；收录12月23日Animating Worlds。GPT‑Ada与Voyager仍为小范围访问，不外推到ChatGPT、API或Codex套餐。"
+    },
+    {
+      "name": "Tibo @thsottiaux",
+      "status": "已检查／原帖读取受限",
+      "url": "https://x.com/thsottiaux",
+      "note": "独立检查近24小时与7天；X公开页未稳定返回可核验新原帖全文，不使用趋势摘要。未发现可由OpenAI Release Notes交叉确认的新额度、重置或套餐变更。"
+    },
+    {
+      "name": "Anthropic官方与核心团队",
+      "status": "已检查／无新增收录",
+      "url": "https://www.anthropic.com/news",
+      "note": "新闻与产品页最新重要发布仍为12月21日Opus/Sonnet 5.6；12月22日METR控制评估已在上期收录，本期不重复。"
+    },
+    {
+      "name": "DeepSeek",
+      "status": "已检查／无新增收录",
+      "url": "https://api-docs.deepseek.com/updates/",
+      "note": "官网、透明度中心、API更新、GitHub与Hugging Face均检查；最新仍为12月14日V4.1‑Flash‑1214。"
+    },
+    {
+      "name": "MiniMax",
+      "status": "已检查／无新增收录",
+      "url": "https://www.minimax.io/",
+      "note": "官网、IR、模型页、GitHub与Hugging Face检查；最新公开为12月22日EDA合作，已在上期收录，未见12月23日新模型或小版本。"
+    },
+    {
+      "name": "Qwen",
+      "status": "已检查／无新增收录",
+      "url": "https://github.com/QwenLM/Qwen4",
+      "note": "官方博客、GitHub、Hugging Face与模型卡检查；最新旗舰仍为12月4日Qwen4‑35B‑A3B。"
+    },
+    {
+      "name": "Kimi / Moonshot AI",
+      "status": "已检查／72小时持续跟踪",
+      "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+      "note": "K3.2 Flash处于发布后72小时窗口；产品文档12月23日更新客户端版本，但未出现新的模型能力结论。官方自测、AA独立测评与媒体报道已在上期分开收录，本期去重。"
+    },
+    {
+      "name": "GLM / Z.ai",
+      "status": "已检查／有更新",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "note": "逐项检查官方博客、模型卡、GitHub、Hugging Face、API与许可；收录12月23日开放权重，并单列部署门槛、许可审查与开发者反例。"
+    },
+    {
+      "name": "StepFun",
+      "status": "已检查／无新增收录",
+      "url": "https://github.com/stepfun-ai",
+      "note": "官网、GitHub、Hugging Face与模型卡检查；12月23日未见新模型或小版本，Step‑5 Preview仓库最近活动不构成新发布。"
+    },
+    {
+      "name": "其他中国模型公司",
+      "status": "已检查／无新增收录",
+      "url": "https://artificialanalysis.ai/models/releases?weights=open",
+      "note": "补查百度、字节、上海AI Lab及公开开放权重列表；未找到12月23日可核验且达到专题标准的新模型。"
+    },
+    {
+      "name": "Artificial Analysis",
+      "status": "已检查／无新增独立结论",
+      "url": "https://artificialanalysis.ai/changelog",
+      "note": "Kimi K3.2 Flash的43分、277K输出token/任务等结论仍为12月21日批次，已在上期收录；GLM‑5.4开放权重后尚无新完整复测。"
+    },
+    {
+      "name": "Epoch AI",
+      "status": "已检查／无新增目标模型评测",
+      "url": "https://epoch.ai/latest",
+      "note": "最新公开内容涉及小型开放模型追赶时滞等研究，未见GLM‑5.4开放权重或Kimi K3.2 Flash的新独立任务评测。"
+    },
+    {
+      "name": "METR",
+      "status": "已检查／无新增目标模型评测",
+      "url": "https://metr.org/evaluations/",
+      "note": "最新仍为12月22日Anthropic控制与监控系统评估，已在上期收录；未见中国模型72小时窗口新报告。"
+    },
+    {
+      "name": "Gavin Baker / Sarah Guo / Elad Gil",
+      "status": "已检查／无新增收录",
+      "url": "https://www.youtube.com/@NoPriorsPodcast",
+      "note": "近24小时与7天跨平台检查；最新重要内容仍为12月22日No Priors黄仁勋访谈，已在上期收录。"
+    },
+    {
+      "name": "Gavin Baker Boston论坛",
+      "status": "已检查／原始材料仍缺",
+      "url": "https://www.bostoninvestmentconference.com/",
+      "note": "继续检查主办方、Ted Seides与本人渠道；未找到10月29日论坛原始音视频、字幕或文字稿，不以其他访谈冒充。"
+    },
+    {
+      "name": "Brad Gerstner / Altimeter",
+      "status": "已检查／有更新",
+      "url": "https://podcasts.apple.com/us/podcast/halftime-report/id1524487980",
+      "note": "收录12月23日CNBC Halftime Report完整节目与公开文字稿片段；持仓、估值和政策观点均按个人/机构判断标注。"
+    },
+    {
+      "name": "Sundar Pichai / Andy Jassy",
+      "status": "已检查／无新增长访谈",
+      "url": "https://www.youtube.com/results?search_query=Sundar+Pichai+Andy+Jassy",
+      "note": "本人、公司、主持方、YouTube与播客平台近24小时及7天检查；未发现身份、首发日期与原始内容均可核验的新长访谈。"
+    },
+    {
+      "name": "Coatue",
+      "status": "已检查／无新增收录",
+      "url": "https://www.coatue.com/c/takes",
+      "note": "官网Takes、Public Markets Update及公开社媒检查；近24小时无新公开原文。"
+    },
+    {
+      "name": "Apollo",
+      "status": "已检查／有更新",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark",
+      "note": "收录12月23日长久期资产与负债匹配观点；已与实证数据、已落实融资分开。"
+    },
+    {
+      "name": "The Information",
+      "status": "已检查／仅线索",
+      "url": "https://www.theinformation.com/topics/ai?page=1",
+      "note": "读取12月23日公开标题与导语，包括OpenAI算力账单、新云融资与机器人商业化；正文订阅墙即止。未找到足够公开原始材料交叉核验，故不作为确认事实收录。"
+    },
+    {
+      "name": "FUNDA AI",
+      "status": "已检查／无新增收录",
+      "url": "https://fundaai.substack.com/",
+      "note": "Substack最新公开文章仍为12月22日，已在上期收录；公开X未稳定返回新原帖全文。"
+    },
+    {
+      "name": "Elon Musk本人X",
+      "status": "已检查／原帖读取受限",
+      "url": "https://x.com/elonmusk",
+      "note": "近24小时与7天检查；未以搜索索引摘要冒充原帖全文，未收录无关日常帖。"
+    },
+    {
+      "name": "SpaceX官方",
+      "status": "已检查／无相关新增收录",
+      "url": "https://ir.spacex.com/updates/",
+      "note": "官网IR最新公司更新为12月21日；12月23日Starlink发射已核验但与本期科技/宏观主线关联有限，未凑数。"
+    },
+    {
+      "name": "Ara Kharazian",
+      "status": "已检查／无个人新增收录",
+      "url": "https://ramp.com/authors/ara-kharazian",
+      "note": "作者页、Econ Lab与公开社媒检查；未发现12月23日新的个人长文或访谈。"
+    },
+    {
+      "name": "Ramp AI / 公司数据",
+      "status": "已检查／有更新",
+      "url": "https://ramp.com/vendors/codex",
+      "note": "收录12月23日Codex厂商页更新；明确43%是Ramp采购/续费样本中编码Agent类别采用率，不外推全市场。"
+    },
+    {
+      "name": "美国主要科技公司IR与财报",
+      "status": "已检查／当日无新财报",
+      "url": "https://www.sec.gov/edgar/search/",
+      "note": "逐组检查Apple、Microsoft、Alphabet、Amazon、Meta、NVIDIA、Tesla、IBM、Oracle、Netflix、TI、Lam、AMD、Intel、Broadcom、Micron及相关日历；12月23日无新的季度业绩发布。Amazon IR抓取受robots限制，使用公开日历与交叉搜索补查。"
+    },
+    {
+      "name": "Sandisk / AXT",
+      "status": "已检查／无新增财报",
+      "url": "https://investor.sandisk.com/",
+      "note": "检查SNDK与AXTI IR、财报日历及公开公告；未见12月23日新业绩或电话会。"
+    },
+    {
+      "name": "中国宏观政策",
+      "status": "已检查／有统计数据",
+      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122316001575299/index.html",
+      "note": "检查央行、财政部、金融监管总局、证监会公开页面；收录11月金融市场运行统计，未见12月23日新增总量工具。"
+    },
+    {
+      "name": "美伊／俄乌／中美／美国选举",
+      "status": "已检查／有更新",
+      "url": "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/",
+      "note": "收录美伊表态与芯片出口法案状态；稀土反制仅为匿名来源线索，未写成已实施。俄乌与美国选举未见可核验的重大新变化。"
+    },
+    {
+      "name": "全球市场与SOX",
+      "status": "已检查／已完成",
+      "url": "https://indexes.nasdaq.com/index/overview/SOX",
+      "note": "核对12月23日美股、SOX、美债、美元、油价及中港日韩台收盘；SOX采用历史收盘序列9,831.2、+1.74%，不采用盘中缓存。"
+    },
+    {
+      "name": "Wind／市场图表",
+      "status": "未完成／当前会话无可调用工具",
+      "url": "https://www.wind.com.cn/",
+      "note": "Wind由用户安装，但本次会话未暴露可调用接口；未取得SOX、四大CSP、IGV与10Y完整对齐历史序列，因此按规则省略整个重点趋势栏目，仅保留已核验快照、当日涨跌和科技异动。"
+    },
+    {
+      "name": "last30days",
+      "status": "未执行／运行环境缺失",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "note": "实查Python 3.12可用，但固定SKILL.md路径与/root/.local/bin/yt-dlp均不存在，无法按指定版本运行。已继续使用免费公开搜索覆盖Reddit/YouTube/GitHub线索，但不声称skill采集成功。"
+    },
+    {
+      "name": "Cubox AceCamp",
+      "status": "已完成／限定检索无返回",
+      "url": "https://cubox.cc/",
+      "note": "持久化只读连接实时验证成功；按2026-12-23 +08:00自然日对普通与归档分别分页到底，AceCamp关键词定向且精确域名核验，均返回0张卡片。该结果受Cubox搜索索引覆盖限制，不等同于扫描全部私人收藏。"
+    },
+    {
+      "name": "页面与历史自检",
+      "status": "待写入后复核",
+      "url": "https://audreyyuan-svg.github.io/",
+      "note": "将依次写入2026-12-24日报与索引，随后读取仓库文件并匿名检查Pages；不会修改页面代码、权限或历史日报。"
+    }
+  ],
+  "updatedAt": "2026-12-24T08:25:00+08:00"
+}
