@@ -1,0 +1,783 @@
+{
+  "date": "2026-12-29",
+  "title": "Kimi K3.2开放自助API，GPT‑6.3路由争议升温；美军空袭古巴、SOX反弹但风险偏好转弱",
+  "intro": "北京时间12月29日晨读聚焦三条传导链：Kimi K3.2 Flash从第三方路由推进到官方API自助开放，价格与采样限制已可复核；GPT‑6.3 Astra在Codex社区继续出现疑似路由错配和质量回归，不能把官方榜单当作订阅端实际体验；宏观与市场方面，美军12月28日空袭哈瓦那军事设施、美国芯片出口法案将生效，中国央行警示债市非理性交易，避险与供应链风险重新压制科技估值。12月28日美股大盘下跌、SOX逆势反弹，亚洲科技链普遍走弱。",
+  "coverage": "优先覆盖2026-12-28 00:00至12-29 08:32（北京时间），回查近7天并与12月28日日报去重；逐项检查中国模型、核心团队、投资人、独立测评、科技公司IR、宏观政策、战争与政治、全球市场及AceCamp定向收藏。美国及亚洲均采用12月28日当地最近完整交易日收盘；市场卡明确报价时点与数据来源。",
+  "takeaways": [
+    "Kimi K3.2 Flash于12月28日开放官方Kimi API自助调用：账户至少充值$1即可使用，价格$0.30/$1.20每百万输入/输出token，缓存输入$0.006；temperature=1.0、top_p=0.95等采样参数固定，不能把第三方路由状态混写成官方开放。",
+    "GPT‑6.3 Astra的独立反证继续累积：12月28日Codex问题报告称旧版客户端仍出现Astra选择后疑似被Luna服务、代码与SVG质量回归；这是可复现症状而非已证实的模型身份，需等待官方定位。",
+    "美国地缘风险升级：特朗普称美军打击哈瓦那军事设施与军用船厂，古巴称非法侵略；同时先进芯片出口法案进入生效路径。两件事都已发生/表态，但后续军事升级与具体管制执行仍需观察。",
+    "12月28日美股标普500跌0.16%、纳指跌0.38%、道指跌0.11%，SOX逆势涨0.84%；成交14.76B股，仅为20日完整交易日均量18.75B的约79%，涨跌家数偏弱，SOX反弹不等于风险偏好全面修复。",
+    "AceCamp新增18篇定向收藏并全文只读；本期精读聚焦AI手机智能体下线、灵巧手寿命与供应、先进封装超声检测、北美模型ARR及国产算力链。均为专家/渠道观点，未当作公司披露。"
+  ],
+  "items": [
+    {
+      "id": "kimi-k32-self-serve-api-20261228",
+      "title": "Kimi K3.2 Flash开放官方自助API：$0.30/$1.20，采样参数固定",
+      "category": "模型发布",
+      "tags": [
+        "中国模型",
+        "Kimi",
+        "K3.2 Flash",
+        "API价格",
+        "开放方式",
+        "72小时测评"
+      ],
+      "publishedAt": "2026-12-28",
+      "source": "Kimi API公开变更记录（公开索引）",
+      "url": "https://platform.moonshot.cn/docs/pricing",
+      "summary": "12月28日公开变更记录显示，Moonshot已把kimi-k3.2-flash开放到官方Kimi API Platform自助调用，至少充值1美元即可使用1M上下文文本、图像和视频模型。价格为每百万输入$0.30、缓存输入$0.006、输出$1.20；5分钟/1小时缓存写入分别为$0.30/$0.60。",
+      "evidence": "temperature固定1.0、top_p固定0.95，修改会报错；对话中途切换reasoning_effort会破坏前缀缓存命中。该信息来自公开变更记录，需继续以Moonshot官方控制台与文档确认地区、限额和计费细则；此前OpenRouter已可用，不等于官方API已开放。",
+      "why": "自助API降低真实开发门槛，但固定采样、缓存规则与视频输入限制会影响代理复现和成本测算。"
+    },
+    {
+      "id": "gpt63-astra-routing-regression-20261228",
+      "title": "GPT‑6.3 Astra再现路由/质量回归症状：社区报告仍未证实实际服务模型",
+      "category": "独立测评",
+      "tags": [
+        "独立测评",
+        "OpenAI",
+        "GPT-6.3 Astra",
+        "Codex",
+        "失败案例",
+        "路由"
+      ],
+      "publishedAt": "2026-12-28",
+      "source": "openai/codex GitHub issue",
+      "url": "https://github.com/openai/codex/issues/71335",
+      "summary": "12月28日Codex用户在macOS Apple Silicon、Codex Desktop/CLI中选择gpt-6.3-astra后，报告编码和SVG生成质量明显回归；ModelTrace指纹测试疑似识别为GPT‑5.6 Luna，且回退旧CLI后症状仍在。",
+      "evidence": "报告明确承认第三方指纹不能证明实际服务模型，并链接多个相似问题，包括账户级静默路由与reasoning崩塌。当前属于可复现症状与待调查问题，不是OpenAI确认的计费或路由结论；官方发布仍称Astra可在ChatGPT、Codex和API使用。",
+      "why": "订阅端实际模型、客户端版本、服务路由和提示上下文若不一致，官方基准无法直接外推用户体验；企业验收需记录模型回显、路由、版本与任务证据。"
+    },
+    {
+      "id": "gpt63-astra-independent-contradiction-20261229",
+      "title": "GPT‑6.3 Astra 72小时复测：官方榜单领先与订阅/API差异并存",
+      "category": "独立测评",
+      "tags": [
+        "独立测评",
+        "OpenAI",
+        "Artificial Analysis",
+        "Terminal-Bench",
+        "订阅/API"
+      ],
+      "publishedAt": "2026-12-28",
+      "source": "OpenAI/Codex社区复测与公开基准",
+      "url": "https://github.com/openai/codex/issues/69659",
+      "summary": "已有复测显示同一Codex版本下，API key与ChatGPT订阅路由在知识题、音频识别和Terminal‑Bench表现显著不同；订阅复测仅完成51项中的1项，而报告本身承认未对API跑同一套Terminal‑Bench、系统指令还差约1,000输入token。",
+      "evidence": "这组结果只能支持“路由与harness是重要混杂变量”，不能证明订阅端一定服务了Luna或榜单失真。另有52题、三次重复的公开harness实验显示安全拒绝和工具定义会改变通过率。",
+      "why": "模型比较必须锁定路线、提示、工具、推理档、时间限制和计费，否则排名无法用于采购或产品承诺。"
+    },
+    {
+      "id": "anthropic-claude56-product-status-20261229",
+      "title": "Anthropic：Opus/Sonnet 5.6仍是最新，Claude Duet与高风险研究限制继续生效",
+      "category": "核心团队",
+      "tags": [
+        "Anthropic",
+        "Claude Opus 5.6",
+        "Claude Sonnet 5.6",
+        "Claude Duet"
+      ],
+      "publishedAt": "2026-12-21",
+      "source": "Anthropic官方公告与产品页",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "summary": "本窗口未发现Anthropic新模型发布；12月21日Opus/Sonnet 5.6仍是最新，已覆盖Claude Duet。Opus 5.6在涉及预训练数据、架构、优化器和扩展规律的请求上会触发分类器并转向Opus 5.5，Structured Outputs也有不保证schema匹配的产品提示。",
+      "evidence": "这是官方产品/安全口径，不把社区传闻当更新；本期无新的72小时模型发布可建立专题。",
+      "why": "产品限制会直接影响AI研究、代理和企业集成可用性，迁移前需验证结构化输出、研究任务和回退模型。"
+    },
+    {
+      "id": "china-models-daily-check-20261229",
+      "title": "中国模型主线：DeepSeek、MiniMax、Qwen、GLM/Z.ai、StepFun窗口内无新旗舰发布",
+      "category": "模型发布",
+      "tags": [
+        "中国模型",
+        "DeepSeek",
+        "MiniMax",
+        "Qwen",
+        "GLM",
+        "StepFun"
+      ],
+      "publishedAt": "2026-12-29",
+      "source": "各家官网、API文档、GitHub/Hugging Face公开页",
+      "url": "https://huggingface.co/models",
+      "summary": "逐一检查DeepSeek、MiniMax、Qwen、Kimi、GLM/Z.ai、StepFun及其他重要国内模型公司；窗口内可核验新增主要是Kimi K3.2官方API自助开放，未发现其他品牌新的旗舰模型或小版本发布。",
+      "evidence": "DeepSeek V4.1 Flash 1214、MiniMax M4、Qwen4-35B-A3B、GLM-5.4、Step 5与Hy4.1此前专题继续追踪；本期不重复旧发布，保留官网、模型卡、GitHub/Hugging Face、API价格和开放方式检查缺口。",
+      "why": "把“无新增”与“仍在跟踪”分开，避免用旧模型灌水；Kimi自助API是商业化状态而非新权重发布。"
+    },
+    {
+      "id": "apollo-ramp-ai-adoption-status-20261228",
+      "title": "Apollo/Ramp：企业AI采用与算力扩张仍强，但数据口径不能外推全市场",
+      "category": "投资人观点",
+      "tags": [
+        "投资人观点",
+        "Apollo",
+        "Ramp",
+        "AI商业化",
+        "企业采用率"
+      ],
+      "publishedAt": "2026-12-28",
+      "source": "Apollo Daily Spark / Ramp Economics Lab",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark",
+      "summary": "Apollo公开材料继续引用Epoch时间表与Ramp AI Index，指向美国AI数据中心算力扩张和企业AI采用率上升；Ramp客户样本显示采用率约57.8%，但这是企业客户样本，不能外推美国企业全市场收入或token份额。",
+      "evidence": "Apollo的算力是基于项目预计投运日期的情景，Ramp的企业采用与支出指标分母不同；本期未发现12月28日Ara个人新文章或Coatue新公开观点。",
+      "why": "AI基础设施投资与企业使用增长仍是正反馈，但项目延期、利用率、客户构成和token/美元口径决定真实回报。"
+    },
+    {
+      "id": "war-politics-cuba-chip-controls-20261228",
+      "title": "战争与政治：美军打击哈瓦那军事设施，芯片出口法案进入生效路径",
+      "category": "宏观点评",
+      "tags": [
+        "宏观点评",
+        "战争与政治",
+        "美国",
+        "古巴",
+        "出口管制",
+        "中美"
+      ],
+      "publishedAt": "2026-12-28",
+      "source": "Reuters / AP",
+      "url": "https://www.reuters.com/world/us/trump-says-us-struck-military-targets-cuba-destroyed-weapons-2026-12-28/",
+      "summary": "特朗普称美国部队12月28日袭击哈瓦那军事设施和港口军用船厂，古巴称非法侵略并准备外交反制；同日美国先进芯片出口法案按总统表态将不经签署生效。两者均为已发生打击/已公布生效路径，不把后续升级当既成事实。",
+      "evidence": "Reuters报道美方目标与古方回应，后续是否有报复、撤离或扩大行动仍待观察；芯片法案涉及追踪芯片、防止走私并收紧盟友设备出口，具体实施规则和盟友执行需继续核验。",
+      "why": "能源、航运与地缘风险抬高折现率和硬件物流尾部；芯片合规范围扩大则直接影响AI服务器、设备与中国供应链。"
+    },
+    {
+      "id": "china-macro-bond-warning-20261228",
+      "title": "中国宏观：央行警示债市非理性交易，适度宽松方向未转为直接放水",
+      "category": "宏观点评",
+      "tags": [
+        "宏观点评",
+        "中国政策",
+        "央行",
+        "债市",
+        "资金传导"
+      ],
+      "publishedAt": "2026-12-28",
+      "source": "中国人民银行 / SCMP",
+      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122518032163180/index.html",
+      "summary": "央行四季度例会延续适度宽松，但强调从宏观审慎角度观察债市、密切关注主要投资者非理性交易；市场报道指10年国债收益率此前跌破1.5%。本期未见新增降准、降息幅度、额度或实际投放。",
+      "evidence": "政策公告发布于12月25日、会议于12月19日召开；方向、宣布和实际工具必须分开。债市流动性后盾不等于股市直接增量资金。",
+      "why": "长端利率下行有利科技融资，但监管对拥挤交易的提醒意味着风险偏好与期限溢价仍需观察。"
+    },
+    {
+      "id": "overseas-macro-20261228",
+      "title": "海外宏观：2Y/10Y约4.85%/5.03%，美元和油价受地缘风险牵引",
+      "category": "宏观点评",
+      "tags": [
+        "宏观点评",
+        "美债",
+        "美元",
+        "原油",
+        "资金成本"
+      ],
+      "publishedAt": "2026-12-28",
+      "source": "美国财政部 / Reuters",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+      "summary": "12月28日最近完整收盘口径：2年美债4.849%，10年5.026%，10年较前值约降0.2bp；美元指数约106.40、涨0.26%；WTI近月约81.09美元、涨0.2%，Brent近月约90.67美元、跌0.1%。",
+      "evidence": "美债为官方曲线/收盘附近报价，美元与油价采用Reuters/ICE公开报价；近月合约与报价时点已标注，不将周末或盘中混入。",
+      "why": "10年美债仍约5%，古巴与芯片管制风险使能源、航运和科技供应链的风险溢价维持高位。"
+    },
+    {
+      "id": "us-market-20261228",
+      "title": "美股12月28日：大盘下跌、SOX涨0.84%，成交约为20日均量79%",
+      "category": "市场资金面",
+      "tags": [
+        "市场资金面",
+        "美股",
+        "SOX",
+        "成交量",
+        "科技股"
+      ],
+      "publishedAt": "2026-12-28",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/",
+      "summary": "标普500跌0.16%至7,418.97，纳指跌0.38%至25,090.63，道指跌0.11%至50,481.92；SOX约涨0.84%至9,825.07。全市场成交14.76B股，低于20日完整交易日均量18.75B；Nasdaq跌涨比约1.70:1。",
+      "evidence": "SOX与10年收益率采用公开市场数据补充；成交量为全美交易所，不能与个股净流入混淆。芯片指数反弹但大盘广度转弱，属于分化而非全面风险偏好修复。",
+      "why": "政策与地缘冲击压低大盘，SOX的相对强势更像此前回撤后的技术修复；需观察管制执行和半导体成交是否持续。"
+    },
+    {
+      "id": "asia-market-20261228",
+      "title": "亚洲12月28日：港股、韩股跌幅较大，A股与日股小跌，台股走弱",
+      "category": "市场资金面",
+      "tags": [
+        "市场资金面",
+        "A股",
+        "港股",
+        "日本",
+        "韩国",
+        "台湾",
+        "芯片"
+      ],
+      "publishedAt": "2026-12-28",
+      "source": "公开市场收盘数据 / Reuters",
+      "url": "https://www.wsj.com/finance/stocks/asian-equities-slip-amid-renewed-concerns-over-u-s-chip-export-curbs-97fa03a0",
+      "summary": "12月28日上证综指约跌0.11%至3,553.67，恒指跌1.38%至22,383.55，日经225跌0.49%至59,947.27，KOSPI跌2.05%至5,139.09，台湾加权跌0.45%至37,870.34。",
+      "evidence": "市场均为当地最近完整交易日；未取得一致可核验的逐市场外资净买卖、ETF申赎和融资数据，未使用供应商“主力净流入”替代。出口管制担忧是公开报道中的共同背景。",
+      "why": "亚洲科技链对芯片管制更敏感，韩股与港股跌幅大于A股和日股；后续应观察中方反制是否落地而非只看表态。"
+    },
+    {
+      "id": "acecamp-ai-phone-20261228",
+      "title": "AceCamp纪要：AI手机从端侧智能体转向云端，豆包手机智能体因合规与生态冲突下线",
+      "category": "调研纪要",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "AI手机",
+        "智能体"
+      ],
+      "publishedAt": "2026-12-28",
+      "source": "AceCamp收藏纪要（登录可见）",
+      "url": "https://www.acecamptech.com/article/detail/70570913",
+      "summary": "专家称端侧AI对DRAM需求高，安卓基础配置可能需12GB，厂商宣传从端侧转向云端；豆包手机以屏幕识别和模拟点击绕过私有接口，12月14日下线主要涉及合规、隐私和互联网生态利益。",
+      "evidence": "单一专家访谈，未获字节、努比亚或互联网平台确认；MCP/A2A直接接口更理想但推进依赖生态合作。",
+      "why": "AI手机价值不只在模型能力，还取决于内存成本、系统权限、应用接口和责任边界。",
+      "research": {
+        "meetingDate": "2026-12-27",
+        "savedAt": "2026-12-28T14:36:09+08:00",
+        "updatedAt": "2026-12-28T14:36:20+08:00",
+        "sample": "单一产业专家访谈；渠道口径",
+        "topics": [
+          {
+            "heading": "产品与成本",
+            "bullets": [
+              "端侧模型推高DRAM需求",
+              "云端功能与设备智能体并行"
+            ]
+          },
+          {
+            "heading": "合规与生态",
+            "bullets": [
+              "模拟点击绕开私有接口引发风控",
+              "MCP/A2A需平台合作"
+            ]
+          },
+          {
+            "heading": "待验证",
+            "bullets": [
+              "豆包下线原因未获公司公告交叉确认",
+              "AI手机出货与付费意愿尚缺公开数据"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "acecamp-humanoid-hand-20261228",
+      "title": "AceCamp纪要：灵巧手报价翻倍但寿命短，数据与产能是2027年放量瓶颈",
+      "category": "调研纪要",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "灵巧手",
+        "具身智能",
+        "机器人"
+      ],
+      "publishedAt": "2026-12-28",
+      "source": "AceCamp收藏纪要（登录可见）",
+      "url": "https://www.acecamptech.com/article/detail/70570916",
+      "summary": "专家称二代灵巧手售价约10万元、较一代翻倍；抓握寿命约40—60万次，满负荷约600—700小时，行业客户包含科研、人形机器人与海外物理AI厂商。该口径同时声称OpenAI等采购用于物理AI训练，但未获公司或采购方确认。",
+      "evidence": "单一专家访谈，寿命、价格、客户名单和出货第一均属受访者观点；真机数据对控制泛化重要，但跨形态迁移与可靠性仍限制规模化。",
+      "why": "具身智能订单故事必须同时验证寿命、售后、数据闭环和客户真实采购，不能只用单价与出货倍增外推市场规模。",
+      "research": {
+        "meetingDate": "2026-12-28",
+        "savedAt": "2026-12-28T14:36:05+08:00",
+        "updatedAt": "2026-12-28T14:36:14+08:00",
+        "sample": "单一产业专家访谈；渠道口径",
+        "topics": [
+          {
+            "heading": "产品与寿命",
+            "bullets": [
+              "二代报价与一代差异大",
+              "高负荷寿命短是共性风险"
+            ]
+          },
+          {
+            "heading": "客户与数据",
+            "bullets": [
+              "科研/本体厂/海外物理AI均被提及",
+              "真机数据是训练与控制关键"
+            ]
+          },
+          {
+            "heading": "反证",
+            "bullets": [
+              "客户采购和出货量无原始合同",
+              "寿命与售后成本决定TCO"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "acecamp-semiconductor-inspection-20261228",
+      "title": "AceCamp纪要：HBM/CoWoS先进封装推升超声检测需求，CPO仍在测试阶段",
+      "category": "调研纪要",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "先进封装",
+        "HBM",
+        "CoWoS",
+        "检测设备"
+      ],
+      "publishedAt": "2026-12-28",
+      "source": "AceCamp收藏纪要（登录可见）",
+      "url": "https://www.acecamptech.com/article/detail/70570944",
+      "summary": "专家将超声检测分为晶圆级、面板级和成品后道，称HBM与2.5D/3D封装因高价值和非金属填充材料更依赖高频超声检测；头部封装客户已有订单，但CPO相关目前仍在测试、尚未形成正式订单。",
+      "evidence": "设备需求、客户列表和订单状态来自单一访谈，未与设备公司公告、客户采购或产能数据交叉；检测节拍、机台配比和单价不能直接外推收入。",
+      "why": "先进封装检测是AI硬件链的潜在增量环节，但订单、验收、UPH与客户集中度决定兑现速度。",
+      "research": {
+        "meetingDate": "2026-12-28",
+        "savedAt": "2026-12-28T16:47:47+08:00",
+        "updatedAt": "2026-12-28T16:47:57+08:00",
+        "sample": "单一产业专家访谈；渠道口径",
+        "topics": [
+          {
+            "heading": "需求驱动",
+            "bullets": [
+              "HBM层数与高价值提升检测频次",
+              "非金属材料使超声检测更关键"
+            ]
+          },
+          {
+            "heading": "客户与场景",
+            "bullets": [
+              "封装厂/存储Fab等已有头部订单口径",
+              "CPO仍处测试阶段"
+            ]
+          },
+          {
+            "heading": "待验证",
+            "bullets": [
+              "需核验机台配比、单价、UPH与验收",
+              "订单不能替代量产收入"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "acecamp-north-america-model-arr-20261228",
+      "title": "AceCamp纪要：北美模型厂商ARR目标依赖企业新用例，专家渠道数据不等于公司指引",
+      "category": "调研纪要",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "Anthropic",
+        "OpenAI",
+        "企业AI",
+        "ARR"
+      ],
+      "publishedAt": "2026-12-28",
+      "source": "AceCamp收藏纪要（登录可见）",
+      "url": "https://www.acecamptech.com/article/detail/70570928",
+      "summary": "专家访谈称Anthropic在亚太监管行业扩张、OpenAI以企业基础层与法律/医疗垂直模型竞争，并把2027年ARR增长归因于新企业用例与客户获取；内容含大量收入、客户和产品细节，但未提供公司原始文件。",
+      "evidence": "单一专家/渠道观点，不能当Anthropic、OpenAI或客户披露；需回到公司公告、财报、客户案例和API使用数据核验。",
+      "why": "模型商业化关键在企业留存、用例ROI和销售效率，不在未经核验的ARR目标本身。",
+      "research": {
+        "meetingDate": "2026-12-28",
+        "savedAt": "2026-12-28T14:32:52+08:00",
+        "updatedAt": "2026-12-28T14:33:04+08:00",
+        "sample": "单一产业专家访谈；渠道口径",
+        "topics": [
+          {
+            "heading": "商业化",
+            "bullets": [
+              "增长依赖企业新用例与客户获取",
+              "亚太监管行业被视为重点"
+            ]
+          },
+          {
+            "heading": "竞争",
+            "bullets": [
+              "OpenAI偏基础设施/垂直模型",
+              "Anthropic偏企业操作系统/代理"
+            ]
+          },
+          {
+            "heading": "反证",
+            "bullets": [
+              "ARR、客户和市场份额未获公司确认",
+              "需观察留存、毛利和真实使用量"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "acecamp-cowos-optical-20261228",
+      "title": "AceCamp纪要：CPO量产、SEAT/MPC方案与先进封装良率仍是主要变量",
+      "category": "调研纪要",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "CPO",
+        "光模块",
+        "SEAT",
+        "MPC"
+      ],
+      "publishedAt": "2026-12-28",
+      "source": "AceCamp收藏纪要（登录可见）",
+      "url": "https://www.acecamptech.com/article/detail/70570931",
+      "summary": "专家称CPO交换机相关产线出现MPC/FAU物料不能证明已进入NVIDIA量产，DFAU良率爬坡仍是瓶颈；SEAT与MPC/FAU绑定销售可能提高价值量，但客户议价和方案替代会影响份额。",
+      "evidence": "单一行业访谈，明确提醒产线打样/送样不等于客户量产；NVIDIA、工业富联及供应商均未在本纪要中确认具体份额与节点。",
+      "why": "CPO链的真实兑现要看DFAU良率、客户验证、量产时间和绑定销售，而不是物料出现在产线就外推收入。",
+      "research": {
+        "meetingDate": "2026-12-28",
+        "savedAt": "2026-12-28T14:32:25+08:00",
+        "updatedAt": "2026-12-28T14:32:33+08:00",
+        "sample": "单一产业专家访谈；渠道口径",
+        "topics": [
+          {
+            "heading": "量产与良率",
+            "bullets": [
+              "DFAU良率是放量前置条件",
+              "产线出现物料可能只是送样"
+            ]
+          },
+          {
+            "heading": "商业模式",
+            "bullets": [
+              "SEAT与MPC/FAU绑定可提高价值量",
+              "客户可能要求拆单或替代方案"
+            ]
+          },
+          {
+            "heading": "待验证",
+            "bullets": [
+              "需公司IR、客户认证与量产订单",
+              "NVIDIA具体份额传闻不收录为事实"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sourceChecks": [
+    {
+      "name": "OpenAI官方与核心团队",
+      "status": "已检查／有更新与反例",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "note": "核验Astra官方发布、API文档、Help Center及12月28日Codex问题报告；订阅/API路由只写为社区可复现症状，未冒充已确认事实。"
+    },
+    {
+      "name": "Tibo @thsottiaux",
+      "status": "已检查／原帖读取受限",
+      "url": "https://x.com/thsottiaux",
+      "note": "检查近24小时与7天公开原帖/回复；未获得稳定可核验的新原帖全文，额度与模型事实回到官方文档。"
+    },
+    {
+      "name": "Anthropic官方与核心团队",
+      "status": "已检查／无新增可核验发布",
+      "url": "https://www.anthropic.com/news",
+      "note": "官网、Claude产品页、Claude Duet与Changelog检查；最新仍为Opus/Sonnet 5.6，补记结构化输出与高风险研究限制。"
+    },
+    {
+      "name": "DeepSeek",
+      "status": "已检查／无新增官方模型",
+      "url": "https://api-docs.deepseek.com/updates/",
+      "note": "官网、API更新、GitHub/Hugging Face检查；无窗口内旗舰/小版本发布。"
+    },
+    {
+      "name": "MiniMax",
+      "status": "已检查／无新增官方模型",
+      "url": "https://www.minimax.io/news",
+      "note": "官网、API/模型页、GitHub/Hugging Face检查；M4继续跟踪，无新发布。"
+    },
+    {
+      "name": "Qwen",
+      "status": "已检查／无新增官方模型",
+      "url": "https://qwen.ai/",
+      "note": "官网、GitHub、Hugging Face和阿里云模型页检查；无窗口内新发布。"
+    },
+    {
+      "name": "Kimi／Moonshot",
+      "status": "已检查／API开放方式更新",
+      "url": "https://platform.moonshot.cn/docs/pricing",
+      "note": "12月28日公开变更显示K3.2 Flash转为官方Kimi API自助调用；价格、缓存与固定采样已记录，仍需持续核验地区/限额。"
+    },
+    {
+      "name": "GLM／Z.ai",
+      "status": "已检查／无新增官方模型",
+      "url": "https://huggingface.co/zai-org",
+      "note": "官网、模型卡、GitHub/Hugging Face与API页检查；GLM‑5.4此前开放权重未重复。"
+    },
+    {
+      "name": "StepFun",
+      "status": "已检查／无新增官方模型",
+      "url": "https://www.stepfun.com/",
+      "note": "官网、模型页、GitHub/Hugging Face与API方式检查；无新发布。"
+    },
+    {
+      "name": "腾讯混元",
+      "status": "已检查／持续72小时复核",
+      "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+      "note": "继续检查Hy4.1开发者部署反馈；此前首答、双GPU、DFly2.1问题未重复扩写。"
+    },
+    {
+      "name": "其他中国模型公司",
+      "status": "已检查／无重大可核验新增",
+      "url": "https://huggingface.co/models?sort=lastModified",
+      "note": "补查百度、字节、小米MiMo及公开模型索引；未发现需另建专题的新旗舰。"
+    },
+    {
+      "name": "独立测评机构",
+      "status": "已检查／有更新",
+      "url": "https://artificialanalysis.ai/",
+      "note": "检查Artificial Analysis、Epoch、METR、OpenRouter和公开GitHub复测；Kimi官方API状态及Astra路由反例有更新，未发现Epoch/METR新报告。"
+    },
+    {
+      "name": "Gavin Baker",
+      "status": "已检查／无新增原始材料",
+      "url": "https://x.com/GavinSBaker",
+      "note": "本人、Atreides、主办方和公开视频检查；未发现可核验新长帖/访谈。"
+    },
+    {
+      "name": "Brad Gerstner／Altimeter",
+      "status": "已检查／无新增可核验长文",
+      "url": "https://x.com/altcap",
+      "note": "本人、Altimeter、BG2与公开活动检查；无窗口内新原始材料。"
+    },
+    {
+      "name": "Sarah Guo／Elad Gil",
+      "status": "已检查／无新增节目",
+      "url": "https://www.nopriors.com/",
+      "note": "No Priors最新仍为12月22日Jensen Huang对谈；未把旧节目重发当新访谈。"
+    },
+    {
+      "name": "Sundar Pichai／Andy Jassy",
+      "status": "已检查／无新增原始长访谈",
+      "url": "https://www.youtube.com/",
+      "note": "本人/公司、主持方、YouTube与播客检查；未发现12月28日新长访谈。"
+    },
+    {
+      "name": "The Information",
+      "status": "已检查／仅免费标题导语",
+      "url": "https://www.theinformation.com/features/ai-agenda",
+      "note": "公开标题/导语检查；付费正文未读取，未据此生成新增事实。"
+    },
+    {
+      "name": "FUNDA AI",
+      "status": "已检查／无24小时新文",
+      "url": "https://fundaai.substack.com/",
+      "note": "最新公开文章仍为12月21日Meta视频/周报；投资人观点保留归属。"
+    },
+    {
+      "name": "Elon Musk本人X",
+      "status": "已检查／原帖读取受限",
+      "url": "https://x.com/elonmusk",
+      "note": "科技/宏观相关原帖检查；未获得稳定可核验新增全文。"
+    },
+    {
+      "name": "SpaceX官方",
+      "status": "已检查／无新增季度业绩",
+      "url": "https://www.spacex.com/updates/",
+      "note": "官网、官方X和公开公告检查；无新分部营收、资本开支、利润、现金流或指引。"
+    },
+    {
+      "name": "Ara Kharazian",
+      "status": "已检查／无24小时新文",
+      "url": "https://ramp.com/authors/ara-kharazian",
+      "note": "作者页、Econ Lab、公开X/LinkedIn及公开视频检查；无12月28日新研究。"
+    },
+    {
+      "name": "Ramp AI／Economics Lab",
+      "status": "已检查／沿用12月数据",
+      "url": "https://ramp.com/data/",
+      "note": "AI Index和采用率页面检查；区分企业样本、token份额与全市场口径。"
+    },
+    {
+      "name": "Coatue",
+      "status": "已检查／无新增公开观点",
+      "url": "https://www.coatue.com/c/takes",
+      "note": "Takes、Public Markets Update与官方互链社媒检查；无新材料。"
+    },
+    {
+      "name": "Apollo",
+      "status": "已检查／无12月28日新独立卡",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark",
+      "note": "继续检查AI算力和AI采用公开材料；本期不重复旧12月27日算力卡。"
+    },
+    {
+      "name": "美国主要科技公司IR",
+      "status": "已检查／无周末新财报",
+      "url": "https://www.sec.gov/edgar/search/",
+      "note": "Apple、Microsoft、Alphabet、Amazon、Meta、NVIDIA、Tesla、IBM、Oracle、Netflix、TI、Lam、AMD、Intel、Broadcom、Micron、Sandisk与AXT逐项查IR/SEC/财报日历；未把未来日历当业绩。"
+    },
+    {
+      "name": "产品页与重大活动分项",
+      "status": "已检查／无新增需补录",
+      "url": "https://www.nvidia.com/en-us/events/",
+      "note": "Claude Duet、NVIDIA GTC分项、开发者文档与重大活动公告补查；无窗口内新可核验分项。"
+    },
+    {
+      "name": "中国宏观政策",
+      "status": "已检查／有债市监管口径",
+      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122518032163180/index.html",
+      "note": "央行、金融监管总局、证监会、财政部、商务部公开页检查；收录央行债市非理性交易警示，未见新增降准降息或实际投放。"
+    },
+    {
+      "name": "战争与政治",
+      "status": "已检查／有重大美国变化",
+      "url": "https://www.reuters.com/world/us/trump-says-us-struck-military-targets-cuba-destroyed-weapons-2026-12-28/",
+      "note": "检查美伊、俄乌、中美、美国选举及古巴；收录美军空袭与芯片法案生效路径，后续升级仍标待观察。"
+    },
+    {
+      "name": "市场行情与资金面",
+      "status": "已检查／已核验12月28日收盘",
+      "url": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/",
+      "note": "美股含SOX、成交量和涨跌家数；亚洲逐市场收盘核验。外资净买卖、ETF及融资数据缺口如实保留。"
+    },
+    {
+      "name": "Wind／市场图表",
+      "status": "未完成／当前会话无可调用Wind工具",
+      "url": "https://www.wind.com.cn/",
+      "note": "用户已安装Wind，但本会话无可调用工具；历史四组序列未齐，省略trend，仅保留真实快照、当日涨跌和科技异动。"
+    },
+    {
+      "name": "AceCamp／Cubox",
+      "status": "已完成／18篇全文只读",
+      "url": "https://www.acecamptech.com/",
+      "note": "普通与归档分页至nextCursor=null；12月28日普通返回18篇、归档0篇，18篇逐条全文只读，按ID/URL去重，未扫描其他私人收藏且未改状态。"
+    },
+    {
+      "name": "last30days",
+      "status": "未执行／本地工具缺失",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "note": "Python 3.12.16可用；SKILL.md、yt-dlp和本地CLI仍缺失，未声称运行。继续公开GitHub/YouTube等检索，不使用Cookie或付费后端。"
+    }
+  ],
+  "marketDashboard": {
+    "tradeDate": "2026-12-28",
+    "snapshot": [
+      {
+        "label": "纳斯达克综合",
+        "displayValue": "25,090.63",
+        "change": -0.38,
+        "displayChange": "-0.38%",
+        "note": "12月28日16:00 ET常规收盘"
+      },
+      {
+        "label": "标普500",
+        "displayValue": "7,418.97",
+        "change": -0.16,
+        "displayChange": "-0.16%",
+        "note": "12月28日16:00 ET常规收盘"
+      },
+      {
+        "label": "道琼斯",
+        "displayValue": "50,481.92",
+        "change": -0.11,
+        "displayChange": "-0.11%",
+        "note": "12月28日16:00 ET常规收盘"
+      },
+      {
+        "label": "SOX",
+        "displayValue": "9,825.07",
+        "change": 0.84,
+        "displayChange": "+0.84%",
+        "note": "12月28日常规收盘"
+      },
+      {
+        "label": "美国10年期国债收益率",
+        "displayValue": "5.026%",
+        "change": -0.2,
+        "displayChange": "-0.2bp",
+        "note": "12月28日收盘附近；报价源显示约5.026%"
+      }
+    ],
+    "snapshotNote": "北京时间12月29日早间所能核验的最近完整交易日为2026-12-28常规收盘。大盘下跌而SOX反弹，成交低于20日完整均量；不把个股成交量或指数反弹写成净流入。",
+    "performance": [
+      {
+        "name": "道指",
+        "changePct": -0.11
+      },
+      {
+        "name": "标普500",
+        "changePct": -0.16
+      },
+      {
+        "name": "纳指",
+        "changePct": -0.38
+      },
+      {
+        "name": "SOX",
+        "changePct": 0.84
+      },
+      {
+        "name": "上证综指",
+        "changePct": -0.11
+      },
+      {
+        "name": "恒生指数",
+        "changePct": -1.38
+      },
+      {
+        "name": "日经225",
+        "changePct": -0.49
+      },
+      {
+        "name": "KOSPI",
+        "changePct": -2.05
+      },
+      {
+        "name": "台股加权",
+        "changePct": -0.45
+      }
+    ],
+    "movers": [
+      {
+        "symbol": "CRML",
+        "name": "Critical Metals",
+        "session": "regular",
+        "asOf": "2026-12-28 16:00 ET",
+        "changePct": 19.4,
+        "relativeVolume20d": null,
+        "volumeNote": "未取得可核验个股20日量比",
+        "catalyst": "稀土反制预期下的资源股异动；不等同AI基本面兑现",
+        "url": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/"
+      },
+      {
+        "symbol": "USAR",
+        "name": "USA Rare Earth",
+        "session": "regular",
+        "asOf": "2026-12-28 16:00 ET",
+        "changePct": 13.1,
+        "relativeVolume20d": null,
+        "volumeNote": "未取得可核验个股20日量比",
+        "catalyst": "稀土供应链政策预期",
+        "url": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/"
+      },
+      {
+        "symbol": "NVDA",
+        "name": "NVIDIA",
+        "session": "regular",
+        "asOf": "2026-12-28 16:00 ET",
+        "changePct": 0.7,
+        "relativeVolume20d": null,
+        "volumeNote": "未取得可核验个股20日量比",
+        "catalyst": "SOX反弹但先进芯片法案执行风险仍在",
+        "url": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/"
+      }
+    ],
+    "selectionNote": "按绝对涨跌幅筛选出两只稀土供应链异动，另保留NVIDIA作为AI硬件代表；个股20日量比缺口如实保留，不写放量，不把资源股上涨等同科技资金回流。",
+    "sources": [
+      {
+        "name": "Reuters美股收盘与战争/政策",
+        "url": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/"
+      },
+      {
+        "name": "SOX与美股收盘补充",
+        "url": "https://kabutowire.com/en/news/us-close-2026-12-28"
+      },
+      {
+        "name": "美国财政部收益率曲线",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
+      },
+      {
+        "name": "亚洲市场收盘",
+        "url": "https://downstox.com/markets"
+      }
+    ]
+  },
+  "updatedAt": "2026-12-29T08:32:00+08:00"
+}
