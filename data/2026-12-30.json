@@ -1,0 +1,606 @@
+{
+  "date": "2026-12-30",
+  "title": "MiniCPM‑o 5.5开放权重、Anthropic隐私测试引发反弹；美股AI交易承压但亚洲科技反弹",
+  "intro": "12月29日公开信息显示，OpenBMB将MiniCPM‑o 5.5权重与Apache‑2.0部署资料公开，原生全双工语音/视频与工具调用进入可复现阶段；Anthropic桌面端隐私测试争议扩大，公司称已关闭并删除测试数据。国产模型主线仍以渠道纪要为补充，不能替代官方披露。美股因AI回报担忧、收益率上行与古巴冲突收低，亚洲科技股在12月29日反弹。",
+  "coverage": "北京时间2026-12-29 00:00至12-30 08:32；优先近24小时并回查7天。已检查OpenAI、Anthropic、核心成员、投资人、中国模型、独立测评、产业链、宏观与市场；AceCamp通过限定来源全文只读。",
+  "takeaways": [
+    "MiniCPM‑o 5.5 35B-A3B开放权重并采用Apache‑2.0，支持全双工音视频和工具调用；官方称其为开源SOTA，但真实延迟、硬件门槛与vLLM兼容仍待独立复测。",
+    "Anthropic的Umber Finch隐私测试引发用户反弹；公开报道称测试覆盖部分Free/Pro/Max/Ultra桌面账户，公司称已关闭、删除数据，不能将争议写成已确认的数据滥用。",
+    "国产模型仍呈“腰部收敛、顶部拉大”的渠道判断：DeepSeek/Kimi/智谱被视为长程Agent第一梯队，但V4.1 Pro时间表、ARR和算力数据均需公司原始材料核验。",
+    "12月29日美股收低：道指-0.05%、标普-0.34%、纳指-0.61%，10年美债升至5.105%，成交量低于20日均量；SOX与个别亚洲芯片市场出现反弹，尚不足以证明资金面反转。",
+    "Google披露Gemini 4 Hydrogen/Carbon代码在云测试环境遭窃，暴露模型供应链与凭据安全风险；美国对华先进技术限制继续成为AI资本开支的政策约束。"
+  ],
+  "items": [
+    {
+      "id": "minicpm-o-55-open-weights-20261229",
+      "category": "模型发布",
+      "title": "OpenBMB MiniCPM‑o 5.5开放权重与本地部署",
+      "summary": "OpenBMB官方仓库列出MiniCPM‑o 5.5：35B-A3B原生全双工多模态Agent，可在持续音视频交互中思考、说话并调用工具；BF16/GGUF/AWQ/GPTQ权重与Apache‑2.0资料公开。",
+      "why": "从托管API转为可下载权重，首次允许开发者在自有硬件上验证全双工工具调用；但全量专家仍需较大存储，实时性能不能由参数量推断。",
+      "source": "OpenBMB官方GitHub",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "publishedAt": "2026-12-29",
+      "evidence": "官方仓库列出5.5能力、权重格式和Apache‑2.0；官方自测的SOTA表述不等于独立测评。",
+      "tags": [
+        "MiniCPM-o",
+        "OpenBMB",
+        "全双工",
+        "多模态",
+        "开放权重",
+        "官方发布"
+      ]
+    },
+    {
+      "id": "minicpm-o-55-independent-deploy-20261229",
+      "category": "独立测评",
+      "title": "MiniCPM‑o 5.5：权重可取，但实时部署仍有工程缺口",
+      "summary": "公开技术核验显示BF16分片与约21.2GB量化基础文件可匿名下载；vLLM‑Omni仍标注实验性支持，实际显存、端到端延迟和多路音视频稳定性未完成系统复测。",
+      "why": "把官方能力声明与开发者可复现实测分开，避免将“能下载”写成“可低成本商用”。",
+      "source": "RuntimeWire公开核验",
+      "url": "https://runtimewire.com/article/openbmb-minicpm-o-5-5-open-weights-self-hosting",
+      "publishedAt": "2026-12-29",
+      "evidence": "公开核验文件访问与许可证；未提供统一硬件、并发、首Token/实时帧率基准，结论仅限部署可行性。",
+      "tags": [
+        "MiniCPM-o",
+        "独立测评",
+        "部署",
+        "vLLM",
+        "局限"
+      ]
+    },
+    {
+      "id": "anthropic-umber-finch-privacy-test-20261229",
+      "category": "核心团队",
+      "title": "Anthropic桌面端隐私测试引发反弹，官方称已关闭并删除测试数据",
+      "summary": "公开报道指Anthropic在部分Claude Desktop账户进行未充分披露的Umber Finch反欺诈/设备信息测试，引发开发者与用户对监控边界的质疑；公司称测试已关闭、收集数据将删除，且未读取聊天与文档。",
+      "why": "该事件影响企业信任与桌面Agent权限边界；事实层面需区分媒体代码审阅、用户反应与公司回应，不能推断已发生大规模数据滥用。",
+      "source": "Axios公开报道",
+      "url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+      "publishedAt": "2026-12-29",
+      "evidence": "媒体称审阅Mac/Windows应用代码；覆盖比例、实际访问范围与保留期限仍存在公司回应之外的未决问题。",
+      "tags": [
+        "Anthropic",
+        "隐私",
+        "Claude Desktop",
+        "反欺诈",
+        "争议"
+      ]
+    },
+    {
+      "id": "google-gemini-code-breach-20261229",
+      "category": "产业链新闻",
+      "title": "Google披露两款Gemini模型代码遭窃",
+      "summary": "Google称圣诞期间云测试环境被入侵，攻击者取得Gemini 4 Hydrogen与Gemini 4 Carbon代码副本；公司称漏洞涉及员工凭据，正与执法机构调查。",
+      "why": "模型权重/代码、测试环境与员工凭据成为AI供应链风险；需关注是否影响模型完整性、客户数据或后续安全加固。",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
+      "publishedAt": "2026-12-29",
+      "evidence": "公司公开说明与Reuters转述；攻击范围、窃取代码用途和其他模型影响尚未披露。",
+      "tags": [
+        "Google",
+        "Gemini",
+        "网络安全",
+        "产业链",
+        "模型代码"
+      ]
+    },
+    {
+      "id": "china-models-daily-check-20261230",
+      "category": "模型发布",
+      "title": "中国模型固定巡检：无新的旗舰官方发布，MiniCPM‑o 5.5为新增专题",
+      "summary": "DeepSeek、MiniMax、Qwen、Kimi、GLM/Z.ai、StepFun的官网、模型卡、GitHub/Hugging Face与API入口均完成检查；窗口内未见需另建新旗舰专题的官方版本。MiniCPM‑o 5.5作为其他重要中国模型建立72小时复测专题。",
+      "why": "保留每日逐一检查记录，避免把第三方榜单或渠道预告写成官方发布。",
+      "source": "各公司官方入口汇总",
+      "url": "https://huggingface.co/models?sort=lastModified",
+      "publishedAt": "2026-12-30",
+      "evidence": "逐项检查结果写入sourceChecks；各家无新增或仅延续既有版本的部分不凑条目。",
+      "tags": [
+        "中国模型",
+        "DeepSeek",
+        "MiniMax",
+        "Qwen",
+        "Kimi",
+        "GLM",
+        "StepFun",
+        "sourceChecks"
+      ]
+    },
+    {
+      "id": "china-model-channel-gap-20261230",
+      "category": "调研纪要",
+      "title": "AceCamp：国产模型腰部收敛、顶部拉大，V4.1 Pro与国产算力是观察变量",
+      "summary": "12月29日专家渠道纪要认为，国产模型在常规能力与性价比上接近，但科研级推理、长程Agent和Computer Use与GPT‑6.3 Astra仍有明显差距；DeepSeek V4.1 Pro被描述为2027年Q2前后目标，V5尚未锁定架构。",
+      "why": "把渠道判断转化为可跟踪指标：正式发布时间、无效思考Token、真实账单、950/960集群MFU与万卡稳定性。",
+      "source": "AceCamp收藏纪要（登录可见）",
+      "url": "https://www.acecamptech.com/article/detail/70570987",
+      "publishedAt": "2026-12-29",
+      "evidence": "单一专家访谈；时间表、ARR、模型差距和算力指标均未获公司原始材料确认。",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "DeepSeek",
+        "国产算力",
+        "V4.1 Pro"
+      ],
+      "research": {
+        "meetingDate": "2026-12-29",
+        "savedAt": "2026-12-29T12:27:05+08:00",
+        "updatedAt": "2026-12-29T12:27:11+08:00",
+        "sample": "单一产业专家访谈；渠道口径",
+        "topics": [
+          {
+            "heading": "能力差距",
+            "bullets": [
+              "腰部常规能力与性价比收窄",
+              "科研级推理、长程Agent和Computer Use差距仍大"
+            ]
+          },
+          {
+            "heading": "路线",
+            "bullets": [
+              "DeepSeek V4.1 Pro目标为2027年Q2前后",
+              "V5尚未锁定架构，不应当作已排期发布"
+            ]
+          },
+          {
+            "heading": "待验证",
+            "bullets": [
+              "正式发布时间、真实账单和无效思考Token",
+              "昇腾950/960有效MFU、万卡稳定性与容错"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "acecamp-m4-m5-multimodal-20261230",
+      "category": "调研纪要",
+      "title": "AceCamp：M4/M5以极端稀疏、KV冷热分层和原生多模态押注长程Agent",
+      "summary": "专家称M4总参数接近2.8万亿、激活约2.2%—2.4%，以MSA2/MFlashKV把历史KV卸载到SSD；M5计划整合视频、语音与文本，转向早期融合。",
+      "why": "这类架构/产品路线对国产芯片适配、推理成本和多模态商业化有启发，但参数、激活比例和收入转化均属渠道口径。",
+      "source": "AceCamp收藏纪要（登录可见）",
+      "url": "https://www.acecamptech.com/article/detail/70570986",
+      "publishedAt": "2026-12-29",
+      "evidence": "单一专家访谈；未见公司技术报告或权重验证，不能写成官方架构披露。",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "多模态",
+        "KV Cache",
+        "M4",
+        "M5"
+      ],
+      "research": {
+        "meetingDate": "2026-12-29",
+        "savedAt": "2026-12-29T12:26:39+08:00",
+        "updatedAt": "2026-12-29T12:26:44+08:00",
+        "sample": "单一产业专家访谈；渠道口径",
+        "topics": [
+          {
+            "heading": "架构",
+            "bullets": [
+              "MSA2与MFlashKV主张做KV冷热分层",
+              "原生多模态计划统一文本、图像、视频与音频"
+            ]
+          },
+          {
+            "heading": "业务",
+            "bullets": [
+              "M5被描述为整合海螺能力并服务B端",
+              "3D/视频任务仍受长上下文与成本约束"
+            ]
+          },
+          {
+            "heading": "反证",
+            "bullets": [
+              "参数、激活和ARR均未被公司确认",
+              "需公开技术报告、API账单与真实任务复测"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "acecamp-ai-compute-rental-20261230",
+      "category": "调研纪要",
+      "title": "AceCamp：算力租赁受电力、融资和地理位置约束，训练/推理不能简单互换",
+      "summary": "专家渠道称部分Neocloud项目因融资或供电延期，企业可能在价格与区位合适时接盘；OpenAI/Anthropic 2027年推理需求部分已锁定，但新增供给受项目上线、通电后调试和电网约束限制。",
+      "why": "算力供给的瓶颈从GPU采购扩展到电力、网络、融资与上线调试，直接影响模型服务成本与交付节奏。",
+      "source": "AceCamp收藏纪要（登录可见）",
+      "url": "https://www.acecamptech.com/article/detail/70570991",
+      "publishedAt": "2026-12-29",
+      "evidence": "单一专家/渠道口径，未获相关公司合同、项目许可或财务披露确认；不能写成OpenAI/Anthropic已正式承诺。",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "算力租赁",
+        "OpenAI",
+        "Anthropic",
+        "数据中心"
+      ],
+      "research": {
+        "meetingDate": "2026-12-29",
+        "savedAt": "2026-12-29T14:44:12+08:00",
+        "updatedAt": "2026-12-29T14:51:18+08:00",
+        "sample": "单一产业专家访谈；渠道口径",
+        "topics": [
+          {
+            "heading": "供给",
+            "bullets": [
+              "电力与融资可使项目延期",
+              "数据中心通电后仍需约3—6个月上架调试"
+            ]
+          },
+          {
+            "heading": "需求",
+            "bullets": [
+              "训练与推理的部署形态不同，难以互换",
+              "渠道称部分大客户需求已锁定，但无合同原件"
+            ]
+          },
+          {
+            "heading": "待验证",
+            "bullets": [
+              "项目并网、GPU上架、客户验收与收入确认",
+              "租赁价格、毛利和资本开支约束"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "acecamp-memory-hbm-nand-20261230",
+      "category": "调研纪要",
+      "title": "AceCamp：HBM4合约涨价与NAND供过于求并存",
+      "summary": "专家预计2027年HBM4占主要供应组合、价格仍强，而NAND可能在2027年转为下跌；AI服务器存储需求与消费电子疲弱形成分化，电网和数据中心通电可能成为更晚的瓶颈。",
+      "why": "存储周期不能用单一“AI带动”概括，HBM/企业级SSD与消费NAND应分开跟踪。",
+      "source": "AceCamp收藏纪要（登录可见）",
+      "url": "https://www.acecamptech.com/article/detail/70570963",
+      "publishedAt": "2026-12-28",
+      "evidence": "单一专家访谈；价格预测、位元增长和产能排名均未作公司或交易所确认。",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "HBM4",
+        "NAND",
+        "DRAM",
+        "存储"
+      ],
+      "research": {
+        "meetingDate": "2026-12-28",
+        "savedAt": "2026-12-29T12:30:50+08:00",
+        "updatedAt": "2026-12-29T12:30:56+08:00",
+        "sample": "单一产业专家访谈；渠道口径",
+        "topics": [
+          {
+            "heading": "分化",
+            "bullets": [
+              "HBM4/企业级SSD仍受AI服务器拉动",
+              "消费NAND可能在2027年转为供过于求"
+            ]
+          },
+          {
+            "heading": "供给",
+            "bullets": [
+              "新晶圆厂短期贡献有限，制程迁移更关键",
+              "电网/冷却/通电延迟可能晚于存储供给成为瓶颈"
+            ]
+          },
+          {
+            "heading": "待验证",
+            "bullets": [
+              "合同价格、真实出货与库存",
+              "三星/海力士/美光资本开支和客户结构"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sourceChecks": [
+    {
+      "name": "OpenAI官方与核心团队",
+      "status": "已检查／无新增官方发布",
+      "url": "https://openai.com/research/index/release/",
+      "note": "官方release页、产品/API与核心成员公开渠道检查；GPT‑6.3 Astra仍为最新，未发现12月29日新发布。"
+    },
+    {
+      "name": "Tibo @thsottiaux",
+      "status": "已检查／原帖读取受限",
+      "url": "https://x.com/thsottiaux",
+      "note": "检查近24小时与7天；未获得稳定可核验的新原帖全文，额度/产品事实回到官方文档。"
+    },
+    {
+      "name": "Anthropic官方与核心团队",
+      "status": "已检查／有争议、无新模型",
+      "url": "https://www.anthropic.com/news",
+      "note": "官网/产品页/Changelog无新模型；Umber Finch争议来自公开代码审阅与媒体报道，公司回应单独标注。"
+    },
+    {
+      "name": "DeepSeek",
+      "status": "已检查／无新增官方模型",
+      "url": "https://api-docs.deepseek.com/updates/",
+      "note": "官网、API更新、GitHub/Hugging Face检查；无窗口内旗舰/小版本发布。"
+    },
+    {
+      "name": "MiniMax",
+      "status": "已检查／无新增官方模型",
+      "url": "https://www.minimax.io/news",
+      "note": "官网、API/模型页、GitHub/Hugging Face检查；M4延续跟踪，无新发布。"
+    },
+    {
+      "name": "Qwen",
+      "status": "已检查／无新增官方模型",
+      "url": "https://qwen.ai/",
+      "note": "官网、GitHub、Hugging Face与阿里云模型页检查；无窗口内新发布。"
+    },
+    {
+      "name": "Kimi／Moonshot",
+      "status": "已检查／持续跟踪K3.2",
+      "url": "https://platform.moonshot.cn/docs/pricing",
+      "note": "K3.2 API开放继续检查；本期未见新的价格/权重官方更新。"
+    },
+    {
+      "name": "GLM／Z.ai",
+      "status": "已检查／无新增官方模型",
+      "url": "https://huggingface.co/zai-org",
+      "note": "官网、模型卡、GitHub/Hugging Face与API检查；GLM‑5.4延续跟踪。"
+    },
+    {
+      "name": "StepFun",
+      "status": "已检查／无新增官方模型",
+      "url": "https://www.stepfun.com/",
+      "note": "官网、模型页、GitHub/Hugging Face与API检查；Step 5 Pro仍为未来计划，不当成已发布。"
+    },
+    {
+      "name": "其他中国模型／OpenBMB",
+      "status": "已检查／有新增权重",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "note": "MiniCPM‑o 5.5官方仓库与模型文档；建立72小时独立复测专题。"
+    },
+    {
+      "name": "独立测评机构",
+      "status": "已检查／有部署核验",
+      "url": "https://artificialanalysis.ai/",
+      "note": "Artificial Analysis、Epoch、METR、OpenRouter及公开GitHub复测检查；本期最实质更新是MiniCPM‑o权重部署核验，未见新Epoch/METR报告。"
+    },
+    {
+      "name": "Gavin Baker",
+      "status": "已检查／无新增原始材料",
+      "url": "https://x.com/GavinSBaker",
+      "note": "本人、Atreides、主办方和公开视频检查；无可核验新长帖/访谈。"
+    },
+    {
+      "name": "Brad Gerstner／Altimeter",
+      "status": "已检查／无新增可核验长文",
+      "url": "https://x.com/altcap",
+      "note": "本人、Altimeter、BG2和公开活动检查；无窗口内新原始材料。"
+    },
+    {
+      "name": "Sarah Guo／Elad Gil",
+      "status": "已检查／无新增节目",
+      "url": "https://www.nopriors.com/",
+      "note": "No Priors及本人公开渠道检查；旧节目不重复当作新访谈。"
+    },
+    {
+      "name": "Pichai／Jassy",
+      "status": "已检查／无新增原始长访谈",
+      "url": "https://www.youtube.com/",
+      "note": "本人/公司、主持方、YouTube及播客检查；未发现12月29日新长访谈。"
+    },
+    {
+      "name": "The Information",
+      "status": "已检查／仅免费标题导语",
+      "url": "https://www.theinformation.com/",
+      "note": "公开标题/导语检查；付费正文未读取，未据此生成新增事实。"
+    },
+    {
+      "name": "FUNDA AI",
+      "status": "已检查／无24小时新文",
+      "url": "https://fundaai.substack.com/",
+      "note": "最新公开文章仍为12月21日前后；投资人观点保留归属。"
+    },
+    {
+      "name": "Elon Musk本人X",
+      "status": "已检查／原帖读取受限",
+      "url": "https://x.com/elonmusk",
+      "note": "科技/宏观相关原帖检查；未获得稳定可核验新增全文。"
+    },
+    {
+      "name": "SpaceX官方",
+      "status": "已检查／无新增季度业绩",
+      "url": "https://www.spacex.com/updates/",
+      "note": "官网、官方X和公开公告检查；无新分部营收、资本开支、利润、现金流或指引。"
+    },
+    {
+      "name": "Ara Kharazian／Ramp AI",
+      "status": "已检查／无24小时新文",
+      "url": "https://ramp.com/data/",
+      "note": "作者页、Econ Lab、公开社媒与AI Index检查；无12月29日新研究。"
+    },
+    {
+      "name": "Coatue／Apollo",
+      "status": "已检查／无新增公开观点",
+      "url": "https://www.coatue.com/c/takes",
+      "note": "Coatue Takes、Apollo Daily Spark与官方互链检查；无新可核验卡片。"
+    },
+    {
+      "name": "美国主要科技公司IR",
+      "status": "已检查／无周末新财报",
+      "url": "https://www.sec.gov/edgar/search/",
+      "note": "主要科技/半导体/存储公司逐项查IR/SEC/财报日历；未把未来日历当业绩。"
+    },
+    {
+      "name": "产品页与重大活动",
+      "status": "已检查／无新增需补录",
+      "url": "https://www.nvidia.com/en-us/events/",
+      "note": "Claude Duet、NVIDIA GTC分项、开发者文档及活动公告补查。"
+    },
+    {
+      "name": "中国宏观政策",
+      "status": "已检查／债市警示延续",
+      "url": "https://www.pbc.gov.cn/",
+      "note": "央行及监管/财政公开页检查；延续12月28日债市非理性交易警示，未见新增降准降息或实际投放。"
+    },
+    {
+      "name": "战争与政治",
+      "status": "已检查／古巴冲突延续",
+      "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
+      "note": "美伊、俄乌、中美、美国选举及古巴后续检查；本期不重复扩大前日事实。"
+    },
+    {
+      "name": "市场行情与资金面",
+      "status": "已检查／已核验12月29日收盘",
+      "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
+      "note": "美股含SOX、成交量和宽度；亚洲逐市场收盘核验。ETF申赎、外资净买卖与融资数据缺口如实保留。"
+    },
+    {
+      "name": "Wind／市场图表",
+      "status": "未完成／当前会话无可调用Wind工具",
+      "url": "https://www.wind.com.cn/",
+      "note": "用户已安装Wind，但本会话无可调用工具；历史序列未齐，省略trend。"
+    },
+    {
+      "name": "AceCamp／Cubox",
+      "status": "已完成／23篇元数据、5篇全文精读",
+      "url": "https://www.acecamptech.com/",
+      "note": "普通与归档分页至nextCursor=null；12月29日普通返回23篇、归档0篇，按ID/URL去重后逐条限定来源只读；本期精读5篇，未改收藏状态。"
+    },
+    {
+      "name": "last30days",
+      "status": "未执行／本地工具缺失",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "note": "Python 3.12.16可用；SKILL.md、yt-dlp和本地CLI仍缺失，未声称运行。"
+    }
+  ],
+  "marketDashboard": {
+    "tradeDate": "2026-12-29",
+    "snapshot": [
+      {
+        "label": "纳斯达克综合",
+        "displayValue": "24,936.33",
+        "change": -0.61,
+        "displayChange": "-0.61%",
+        "note": "12月29日16:00 ET常规收盘"
+      },
+      {
+        "label": "标普500",
+        "displayValue": "7,393.40",
+        "change": -0.34,
+        "displayChange": "-0.34%",
+        "note": "12月29日16:00 ET常规收盘"
+      },
+      {
+        "label": "道琼斯",
+        "displayValue": "50,455.94",
+        "change": -0.05,
+        "displayChange": "-0.05%",
+        "note": "12月29日16:00 ET常规收盘"
+      },
+      {
+        "label": "SOX",
+        "displayValue": "未取得可靠数值",
+        "change": null,
+        "displayChange": "缺口",
+        "note": "Reuters确认半导体板块承压；未在同一可靠收盘源取得SOX指数点位"
+      },
+      {
+        "label": "美国10年期国债收益率",
+        "displayValue": "5.105%",
+        "change": 7.9,
+        "displayChange": "+7.9bp",
+        "note": "12月29日收盘附近，Reuters日内高点/收盘口径需区分"
+      }
+    ],
+    "snapshotNote": "北京时间12月30日早间所能核验的最近完整交易日为2026-12-29常规收盘。AI交易担忧、收益率上行与古巴冲突压制美股；SOX点位缺口不补造，仅保留半导体板块方向。",
+    "performance": [
+      {
+        "name": "道指",
+        "changePct": -0.05
+      },
+      {
+        "name": "标普500",
+        "changePct": -0.34
+      },
+      {
+        "name": "纳指",
+        "changePct": -0.61
+      },
+      {
+        "name": "SOX",
+        "changePct": null
+      },
+      {
+        "name": "上证综指",
+        "changePct": 0.25
+      },
+      {
+        "name": "恒生指数",
+        "changePct": 0.5
+      },
+      {
+        "name": "日经225",
+        "changePct": 1.35
+      },
+      {
+        "name": "KOSPI",
+        "changePct": 1.93
+      },
+      {
+        "name": "台股加权",
+        "changePct": 2.39
+      }
+    ],
+    "movers": [
+      {
+        "symbol": "GOOGL",
+        "name": "Alphabet",
+        "session": "regular",
+        "asOf": "2026-12-29 16:00 ET",
+        "changePct": -1.6,
+        "relativeVolume20d": null,
+        "volumeNote": "未取得可核验个股20日量比",
+        "catalyst": "Gemini模型代码被窃事件压制；公司称正调查",
+        "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/"
+      },
+      {
+        "symbol": "MU",
+        "name": "Micron",
+        "session": "regular",
+        "asOf": "2026-12-29 16:00 ET",
+        "changePct": -4.5,
+        "relativeVolume20d": null,
+        "volumeNote": "未取得可核验个股20日量比",
+        "catalyst": "半导体板块承压，AI回报与收益率担忧",
+        "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/"
+      },
+      {
+        "symbol": "IONQ",
+        "name": "IonQ",
+        "session": "regular",
+        "asOf": "2026-12-29 16:00 ET",
+        "changePct": 8.4,
+        "relativeVolume20d": null,
+        "volumeNote": "未取得可核验个股20日量比",
+        "catalyst": "将于1月4日加入S&P MidCap 400",
+        "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/"
+      }
+    ],
+    "selectionNote": "按绝对涨跌幅与基本面催化筛选；个股20日量比未取得，不写放量，不把IonQ上涨外推为AI基础设施资金净流入。",
+    "sources": [
+      {
+        "name": "Reuters美股收盘、AI交易与Google事件",
+        "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/"
+      },
+      {
+        "name": "亚洲市场收盘",
+        "url": "https://edgeconsultancykw.com/asia-market-wrap-29-december-2026/"
+      },
+      {
+        "name": "美国财政部收益率曲线",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
+      }
+    ]
+  },
+  "updatedAt": "2026-12-30T08:32:00+08:00"
+}
