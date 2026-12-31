@@ -1,0 +1,543 @@
+{
+  "date": "2026-12-31",
+  "title": "Qwen‑Image‑3.5官方发布进入72小时复测；AI广告/Agent商业化线索增多，年末美股震荡",
+  "intro": "12月30日Qwen官方发布Qwen‑Image‑3.5，主打多轮编辑、十图参考、透明通道与多语文字渲染，已进入72小时独立复测窗口。Qwen4 Max、AI搜索/广告、北美模型商业化及ASIC路线的AceCamp纪要提供渠道线索，但均非公司披露。12月30日美股三大指数与SOX下跌、成交清淡；亚洲中国/港股反弹而日韩芯片分化。",
+  "coverage": "北京时间2026-12-30 00:00至12-31 08:25；优先近24小时并回查7天。已检查OpenAI、Anthropic、核心成员、投资人、中国模型、独立测评、产业链、宏观与市场；AceCamp通过限定来源只读并按原链接去重。",
+  "takeaways": [
+    "Qwen‑Image‑3.5由Qwen官方于12月30日发布，支持文本/图像生成、最多10张参考图、多轮编辑与原生RGBA透明；官方能力声明不等于独立质量、延迟或成本结论。",
+    "中国模型固定巡检未见DeepSeek、MiniMax、Kimi、GLM/Z.ai、StepFun新的旗舰官方版本；Qwen‑Image‑3.5建立72小时复测专题，重点观察文字准确率、长编辑一致性、API价格与可用区域。",
+    "AceCamp渠道反馈称Qwen4 Max在长任务、速度与Coding-to-Video上仍有体验分化；该纪要为单一专家/渠道样本，不能写成Qwen官方承认的缺陷。",
+    "12月30日美股收低：标普500 7,331.44（-0.84%）、纳指24,729.82（-0.83%）、道指49,962.51（-0.98%）、SOX约9,491（-1.49%）；成交量偏淡，尚不足以证明AI交易趋势反转。",
+    "10年美债约5.06%、2年约4.83%，美元指数约106.95，WTI近月约77.43美元；折现率和融资成本仍高，压制高久期AI资产估值弹性。"
+  ],
+  "items": [
+    {
+      "id": "qwen-image-35-official-20261230",
+      "category": "模型发布",
+      "title": "Qwen‑Image‑3.5发布：从生成扩展到百次编辑",
+      "summary": "Qwen官方称Qwen‑Image‑3.5支持文本到图像、图像到图像及多轮编辑；可同时使用最多10张参考图，原生支持RGBA透明通道，并强化多语文字渲染与长编辑一致性。",
+      "why": "这是Qwen图像模型在编辑工作流和可控资产生成上的新版本，72小时内应把官方演示与真实任务复测分开。",
+      "source": "Qwen官方博客",
+      "url": "https://qwenlm.github.io/blog/qwen-image-3.5/",
+      "publishedAt": "2026-12-30",
+      "evidence": "官方发布与示例；未包含独立基准、统一硬件延迟、失败率或成本比较。",
+      "tags": [
+        "Qwen",
+        "Qwen-Image-3.5",
+        "模型发布",
+        "官方发布",
+        "72小时复测"
+      ]
+    },
+    {
+      "id": "qwen-image-35-api-deploy-20261230",
+      "category": "模型发布",
+      "title": "Qwen‑Image‑3.5进入阿里云模型服务，区域与部署口径需核对",
+      "summary": "阿里云公开模型文档列出Qwen‑Image‑3.5的图像生成/编辑能力、10张参考图与RGBA输出，并标注中国区域部署入口；调用可用性、价格、限流和跨区开放需以控制台实时状态为准。",
+      "why": "把模型‘发布’与API可用、开放区域、价格和实际配额拆开，避免把文档能力写成全球可用。",
+      "source": "Alibaba Cloud官方文档",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-image-3-5",
+      "publishedAt": "2026-12-30",
+      "evidence": "官方文档；价格与配额随区域/账户变化，尚未形成独立成本测算。",
+      "tags": [
+        "Qwen",
+        "API",
+        "阿里云",
+        "开放方式",
+        "区域限制"
+      ]
+    },
+    {
+      "id": "china-models-daily-check-20261231",
+      "category": "模型发布",
+      "title": "中国模型固定巡检：Qwen‑Image‑3.5进入72小时专题，其余无新旗舰确认",
+      "summary": "已逐一检查DeepSeek、MiniMax、Qwen、Kimi、GLM/Z.ai、StepFun及模型卡、GitHub/Hugging Face、API价格与开放入口。窗口内仅Qwen‑Image‑3.5达到新专题标准，其余未发现可核验的新旗舰或小版本公告。",
+      "why": "保留每日检查而不将榜单、渠道预告或旧版本重复写成新闻。",
+      "source": "各公司官方入口汇总",
+      "url": "https://huggingface.co/models?sort=lastModified",
+      "publishedAt": "2026-12-31",
+      "evidence": "逐项检查结果详列sourceChecks；Qwen专题在发布后72小时继续补充独立测评与失败案例。",
+      "tags": [
+        "中国模型",
+        "DeepSeek",
+        "MiniMax",
+        "Qwen",
+        "Kimi",
+        "GLM",
+        "StepFun",
+        "sourceChecks"
+      ]
+    },
+    {
+      "id": "acecamp-qwen4-max-feedback-20261230",
+      "category": "调研纪要",
+      "title": "AceCamp：Qwen4 Max长任务体验分化，速度与Coding‑to‑Video仍是变量",
+      "summary": "单一专家/渠道纪要称Qwen4 Max因默认推理档位与速度变化出现使用反馈分化，长任务成功率和Coding‑to‑Video体验仍不稳定，并提出后续版本需改善推理效率与可验证环境适配。",
+      "why": "可作为开发者体验线索，需用统一任务、推理档位、时延与账单复测；不能当作Qwen官方缺陷披露。",
+      "source": "AceCamp收藏纪要（登录可见）",
+      "url": "https://www.acecamptech.com/article/detail/70571044",
+      "publishedAt": "2026-12-30",
+      "evidence": "单一行业专家/渠道样本；未核验具体成功率、版本、硬件与成本。",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "Qwen4 Max",
+        "开发者体验"
+      ],
+      "research": {
+        "meetingDate": "2026-12-30",
+        "savedAt": "2026-12-30T16:18:39.771+08:00",
+        "updatedAt": "2026-12-30T16:18:40.343+08:00",
+        "sample": "单一行业专家/渠道",
+        "topics": [
+          {
+            "heading": "使用反馈",
+            "bullets": [
+              "长任务、推理档位与速度的反馈分化",
+              "Coding‑to‑Video被认为仍较粗糙"
+            ]
+          },
+          {
+            "heading": "待验证",
+            "bullets": [
+              "按固定任务复测成功率、首Token/总时延、token成本",
+              "区分模型版本、推理档位与部署区域"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "acecamp-ai-search-rsi-20261229",
+      "category": "调研纪要",
+      "title": "AceCamp：递归自改进与AI搜索广告变现仍是渠道假设",
+      "summary": "单一专家/渠道纪要把Google、Anthropic、OpenAI的递归自改进、模型竞争与AI搜索广告收入联系起来，并讨论API与搜索产品的变现路径；其中金额、排名和公司行为均未获原始披露交叉确认。",
+      "why": "保留投资/渠道线索的归属，后续只跟踪公司公告、产品指标和可复现使用体验。",
+      "source": "AceCamp收藏纪要（登录可见）",
+      "url": "https://www.acecamptech.com/article/detail/70570992",
+      "publishedAt": "2026-12-29",
+      "evidence": "单一专家/渠道样本；未将其中数字写成事实。",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "AI搜索",
+        "广告变现",
+        "渠道观点"
+      ],
+      "research": {
+        "meetingDate": "2026-12-29",
+        "savedAt": "2026-12-30T09:27:30.011+08:00",
+        "updatedAt": "2026-12-30T16:19:59.380+08:00",
+        "sample": "单一行业专家/渠道",
+        "topics": [
+          {
+            "heading": "渠道判断",
+            "bullets": [
+              "递归自改进被视为模型竞争变量",
+              "AI搜索广告与API收入路径可能并行"
+            ]
+          },
+          {
+            "heading": "反证与缺口",
+            "bullets": [
+              "金额、排名、收入尚无公司原始材料确认",
+              "需观察公开产品指标、广告负载和API账单"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "acecamp-north-america-model-monetization-20261229",
+      "category": "调研纪要",
+      "title": "AceCamp：北美模型商业化更看广告与Agent，但量化目标未核验",
+      "summary": "单一专家/渠道纪要认为北美大模型公司在IPO前会强化产品多元化，广告与Agent可能成为增收方向；ARR、版本性能和产品时间表等数字缺乏公司原始材料，全部保留为渠道观点。",
+      "why": "提示商业化从API订阅延伸到广告、Agent和设备，但不把渠道目标当成管理层指引。",
+      "source": "AceCamp收藏纪要（登录可见）",
+      "url": "https://www.acecamptech.com/article/detail/70571018",
+      "publishedAt": "2026-12-29",
+      "evidence": "单一专家/渠道样本；版本名、ARR和性能数字未独立核验。",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "AI商业化",
+        "Agent",
+        "广告"
+      ],
+      "research": {
+        "meetingDate": "2026-12-29",
+        "savedAt": "2026-12-30T16:15:21.234+08:00",
+        "updatedAt": "2026-12-30T16:15:28.979+08:00",
+        "sample": "单一行业专家/渠道",
+        "topics": [
+          {
+            "heading": "商业化",
+            "bullets": [
+              "广告与Agent被视为潜在增收方向",
+              "IPO前产品多元化是渠道推演"
+            ]
+          },
+          {
+            "heading": "限制",
+            "bullets": [
+              "ARR、性能、时间表均未获公司披露",
+              "不用于替代财报或管理层指引"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "acecamp-asic-tpu-roadmap-20261230",
+      "category": "调研纪要",
+      "title": "AceCamp：ASIC/TPU路线与订单分工线索，仍待供应链交叉验证",
+      "summary": "单一专家/渠道纪要讨论TPU代际路线、Broadcom/MediaTek/Marvell等设计分工以及OpenAI/Anthropic订单线索；出货量、份额和客户关系均未由公司或监管材料确认。",
+      "why": "对AI芯片资本开支有方向性参考，但不能把渠道预估写成订单或出货事实。",
+      "source": "AceCamp收藏纪要（登录可见）",
+      "url": "https://www.acecamptech.com/article/detail/70571043",
+      "publishedAt": "2026-12-30",
+      "evidence": "单一专家/渠道样本；缺少合同、财报、客户公告和可核验时间表。",
+      "tags": [
+        "调研纪要",
+        "AceCamp",
+        "ASIC",
+        "TPU",
+        "Broadcom",
+        "Marvell"
+      ],
+      "research": {
+        "meetingDate": "2026-12-30",
+        "savedAt": "2026-12-30T16:19:39.800+08:00",
+        "updatedAt": "2026-12-30T16:19:46.849+08:00",
+        "sample": "单一行业专家/渠道",
+        "topics": [
+          {
+            "heading": "路线线索",
+            "bullets": [
+              "讨论TPU后续代际与定制ASIC分工",
+              "涉及Broadcom、MediaTek、Marvell等供应链角色"
+            ]
+          },
+          {
+            "heading": "验证要求",
+            "bullets": [
+              "用公司财报、客户公告、监管文件核对订单与出货",
+              "区分设计赢单、量产、交付与收入确认"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "anthropic-conjectures-program-20261217",
+      "category": "核心团队",
+      "title": "Anthropic Claude Conjectures项目继续推进：候选生物学发现仍待实验验证",
+      "summary": "Anthropic公开项目页称Claude协助提出数万条生物学候选猜想，并建立筛选目录和最高1亿美元资助计划；这些仍是待实验验证的猜想，不应写成已证实发现。",
+      "why": "体现模型从回答转向科研假设生成，但价值判断取决于实验复现率与后续转化。",
+      "source": "Anthropic官方Claude Conjectures",
+      "url": "https://www.anthropic.com/research/claude-conjectures",
+      "publishedAt": "2026-12-17",
+      "evidence": "官方项目说明；非12月30日新模型发布，列为回查7天的持续项目。",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "科研",
+        "生物学",
+        "官方项目"
+      ]
+    },
+    {
+      "id": "macro-overseas-20261230",
+      "category": "宏观点评",
+      "title": "海外宏观短评：长端利率仍在5%上方，美元偏强、油价回落",
+      "summary": "12月30日收盘/报价：2年美债约4.83%（日变动-2bp），10年约5.06%（-1bp）；美元指数约106.95（+0.13%）；WTI近月约77.43美元（-1.9%），Brent约85.44美元（-4.4%）。美国中期选举与地缘冲突本日未见可核验新政策落地。长端高位抬升折现率和融资成本，油价回落部分缓冲数据中心能源成本，但风险偏好仍受压。",
+      "why": "利率、美元与油价共同决定AI长久期资产的估值和资本开支门槛。",
+      "source": "公开市场汇总",
+      "url": "https://globicus.com/daily-markets-2026-12-30/",
+      "publishedAt": "2026-12-30",
+      "evidence": "不同公开数据源可能存在小幅收盘口径差异，按方向与近似值呈现。",
+      "tags": [
+        "宏观点评",
+        "美债",
+        "美元",
+        "原油",
+        "折现率"
+      ]
+    },
+    {
+      "id": "macro-china-20261231",
+      "category": "宏观点评",
+      "title": "中国宏观短评：本窗口未见新的央行/金融监管增量工具落地",
+      "summary": "截至12月31日早间，公开官方入口未检出新的央行、金融监管、证监会或财政部大额流动性工具公告；此前措施仍需区分宣布、实施、额度与实际投放，不能写成无条件放水或股市直接增量资金。",
+      "why": "把政策缺口如实记录，避免用旧政策冒充当日新闻。",
+      "source": "中国人民银行/证监会/财政部公开入口",
+      "url": "https://www.pbc.gov.cn/",
+      "publishedAt": "2026-12-31",
+      "evidence": "sourceChecks记录逐项检查与未发现新增公告；未将市场传闻收录。",
+      "tags": [
+        "宏观点评",
+        "中国政策",
+        "央行",
+        "金融监管"
+      ]
+    },
+    {
+      "id": "us-market-funds-20261230",
+      "category": "市场资金面",
+      "title": "美国市场资金面：年末清淡下跌，SOX跌幅领先",
+      "summary": "12月30日完整交易日：标普500 7,331.44（-0.84%）、纳指24,729.82（-0.83%）、道指49,962.51（-0.98%），SOX约9,491（-1.49%）。公开收盘报道指成交量偏低，S&P涨跌家数约203/290；未找到可核验ETF申赎或融资净额，故不填。",
+      "why": "AI/半导体相对承压但交易清淡，暂不能判断是增量卖盘还是年末再平衡。",
+      "source": "AP/公开市场数据",
+      "url": "https://apnews.com/article/452fc0f1432ad4cb4c2f33d1ca5b34a4",
+      "publishedAt": "2026-12-30",
+      "evidence": "指数为完整收盘；SOX来自公开市场汇总，部分数据源对点位有小差异。",
+      "tags": [
+        "市场资金面",
+        "美股",
+        "SOX",
+        "成交量",
+        "科技股"
+      ]
+    },
+    {
+      "id": "asia-market-funds-20261230",
+      "category": "市场资金面",
+      "title": "亚洲市场资金面：港股与A股反弹，日韩芯片分化",
+      "summary": "最近完整交易日12月30日：恒生约22,724（+1.0%），上证3,583（+0.6%）、深证10,324附近持平；日经约61,060（+0.5%）；KOSPI约5,177（-1.2%）；台湾加权当日公开口径未统一，降级为缺口。日本、韩国1月1日休市。",
+      "why": "中国/港股反弹与韩国半导体回落并存，资金面呈区域分化，不能用单一亚洲指数概括。",
+      "source": "RTHK/公开市场汇总",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1839035-20261230.htm",
+      "publishedAt": "2026-12-30",
+      "evidence": "不同市场时区与收盘口径已分开；台湾日数据缺口明确保留。",
+      "tags": [
+        "市场资金面",
+        "亚洲股市",
+        "A股",
+        "港股",
+        "日本",
+        "韩国",
+        "台湾"
+      ]
+    }
+  ],
+  "sourceChecks": [
+    {
+      "name": "OpenAI/ChatGPT/Codex",
+      "status": "已检查官网、Release Notes、帮助/定价与公开人物渠道；12/30-31未见可核验新发布；X原帖部分受限。"
+    },
+    {
+      "name": "Anthropic/Claude",
+      "status": "已检查新闻、产品、研究与公开渠道；Claude Conjectures为持续项目回查，未见12/30新模型；公开X部分受限。"
+    },
+    {
+      "name": "Tibo @thsottiaux",
+      "status": "已单列检查近24小时与7天公开索引；未发现可核验的新额度/套餐事实，原帖访问受限时不以摘要替代。"
+    },
+    {
+      "name": "Gavin Baker",
+      "status": "检查本人/主办方公开入口与7天回查；未找到Boston Investment Conference新原始音视频/文字稿，未收录旧转述。"
+    },
+    {
+      "name": "Brad Gerstner/Altimeter、Sarah Guo、Elad Gil",
+      "status": "已检查公开网页与可读社媒索引；未发现可核验新长文/访谈，部分X/LinkedIn受限。"
+    },
+    {
+      "name": "Sundar Pichai/Andy Jassy",
+      "status": "跨平台回查7天；未找到可核验的新长访谈原始字幕/文字稿，已避免重复旧访谈。"
+    },
+    {
+      "name": "DeepSeek",
+      "status": "官网、GitHub、Hugging Face、API入口已检查；未见12/30-31新的官方模型/小版本。"
+    },
+    {
+      "name": "MiniMax",
+      "status": "官网、开放平台、模型卡/GitHub入口已检查；未见新官方版本或价格变更。"
+    },
+    {
+      "name": "Qwen",
+      "status": "官方博客、模型文档、Model Studio与GitHub已检查；12/30确认Qwen‑Image‑3.5发布，已建72小时专题。"
+    },
+    {
+      "name": "Kimi",
+      "status": "官网、开放平台、模型卡与GitHub入口已检查；未见新官方发布。"
+    },
+    {
+      "name": "GLM/Z.ai",
+      "status": "官网、API、GitHub/Hugging Face已检查；未见新官方版本。"
+    },
+    {
+      "name": "StepFun",
+      "status": "官网、开放平台与模型入口已检查；未见新官方版本。"
+    },
+    {
+      "name": "Artificial Analysis/Epoch/METR",
+      "status": "回查模型发布72小时独立测评入口；尚未发现Qwen‑Image‑3.5完整可复现实测，继续跟踪。"
+    },
+    {
+      "name": "独立开发者/真实任务",
+      "status": "已检索公开任务体验；Qwen‑Image‑3.5尚处发布首日，缺统一硬件、延迟、成本与失败案例。"
+    },
+    {
+      "name": "The Information",
+      "status": "只读公开标题/导语；登录墙内容未读取，未将线索当已确认事实。"
+    },
+    {
+      "name": "FUNDA AI/Substack/X",
+      "status": "检查公开文章日期与可读段落；未发现可核验新科技/宏观条目，X登录墙部分受限。"
+    },
+    {
+      "name": "Elon Musk X/SpaceX",
+      "status": "本人X与SpaceX官方入口分别检查；未收录与科技/宏观无关日常帖，原帖受限缺口已保留。"
+    },
+    {
+      "name": "Ara Kharazian",
+      "status": "Ramp作者页、Econ Lab、公开X/LinkedIn入口检查；未见近24小时可核验新研究或访谈。"
+    },
+    {
+      "name": "Ramp AI Index/Data",
+      "status": "官方数据页与公司社媒检查；未见新指标发布，客户样本不外推全市场。"
+    },
+    {
+      "name": "Coatue",
+      "status": "Takes/Public Markets Update及公开社媒检查；未见近24小时新投资观点。"
+    },
+    {
+      "name": "Apollo",
+      "status": "Daily Spark、研究/播客入口检查；未见近24小时新投资观点。"
+    },
+    {
+      "name": "美国科技公司IR/SEC",
+      "status": "Apple、Microsoft、Alphabet、Amazon、Meta、NVIDIA、Tesla、IBM、Oracle、Netflix、TI、Lam、AMD、Intel、Broadcom、Micron等入口逐一检查；12/30-31未发现需收录的新财报发布。"
+    },
+    {
+      "name": "GTC/Claude Duet/SpaceX业绩",
+      "status": "相关产品页、活动与IR入口回查；未见新可核验分项公告或季度业绩。"
+    },
+    {
+      "name": "美伊/俄乌/中美/美国选举",
+      "status": "公开新闻与官方入口检查；12/30-31未见可核验重大政策落地，未凑战争政治条目。"
+    },
+    {
+      "name": "Cubox/AceCamp",
+      "status": "连接已验证；普通/归档分页均查至nextCursor=null，返回23条限定AceCamp元数据，按URL去重；全文读取4篇，选入4篇研究条目，未改收藏状态。"
+    },
+    {
+      "name": "last30days",
+      "status": "未执行：本地固定源码/SKILL.md与yt-dlp入口在本次环境不可用；继续公开网页搜索，不能写成无更新。"
+    },
+    {
+      "name": "Wind／市场图表",
+      "status": "当前会话未暴露可调用Wind工具；未伪造历史趋势序列，marketDashboard省略trend，仅保留真实收盘速览与异动。"
+    }
+  ],
+  "marketDashboard": {
+    "tradeDate": "2026-12-30",
+    "snapshot": [
+      {
+        "label": "纳斯达克综合",
+        "displayValue": "24,729.82",
+        "change": -0.83,
+        "displayChange": "-0.83%",
+        "note": "12/30美国完整收盘"
+      },
+      {
+        "label": "标普500",
+        "displayValue": "7,331.44",
+        "change": -0.84,
+        "displayChange": "-0.84%",
+        "note": "12/30美国完整收盘"
+      },
+      {
+        "label": "道琼斯",
+        "displayValue": "49,962.51",
+        "change": -0.98,
+        "displayChange": "-0.98%",
+        "note": "12/30美国完整收盘"
+      },
+      {
+        "label": "SOX",
+        "displayValue": "约9,491",
+        "change": -1.49,
+        "displayChange": "-1.49%",
+        "note": "公开收盘汇总，点位存在小幅口径差异"
+      },
+      {
+        "label": "10年美债收益率",
+        "displayValue": "5.06%",
+        "change": -1,
+        "displayChange": "-1bp",
+        "note": "12/30收盘"
+      }
+    ],
+    "snapshotNote": "当地最近完整交易日为2026-12-30；年末成交清淡。2年美债、美元、原油与市场细节见宏观点评/市场资金面条目。",
+    "performance": [
+      {
+        "name": "标普500",
+        "changePct": -0.84
+      },
+      {
+        "name": "纳指",
+        "changePct": -0.83
+      },
+      {
+        "name": "道指",
+        "changePct": -0.98
+      },
+      {
+        "name": "SOX",
+        "changePct": -1.49
+      }
+    ],
+    "movers": [
+      {
+        "symbol": "NVDA",
+        "name": "NVIDIA",
+        "session": "regular",
+        "asOf": "2026-12-30 16:00 ET",
+        "changePct": -1.5,
+        "relativeVolume20d": null,
+        "volumeNote": "20日量比未取得，不写放量",
+        "catalyst": "半导体板块走弱；未确认新的公司公告催化",
+        "url": "https://finance.yahoo.com/quote/NVDA/"
+      },
+      {
+        "symbol": "KIOXIA",
+        "name": "Kioxia",
+        "session": "regular",
+        "asOf": "2026-12-30 15:00 JST",
+        "changePct": 4.1,
+        "relativeVolume20d": null,
+        "volumeNote": "20日量比未取得",
+        "catalyst": "亚洲存储板块反弹，未归因于单一公告",
+        "url": "https://www.google.com/finance/quote/285A:TYO"
+      },
+      {
+        "symbol": "SKHYNIX",
+        "name": "SK hynix",
+        "session": "regular",
+        "asOf": "2026-12-30 15:30 KST",
+        "changePct": -2.9,
+        "relativeVolume20d": null,
+        "volumeNote": "20日量比未取得",
+        "catalyst": "韩国半导体板块回落",
+        "url": "https://www.google.com/finance/quote/000660:KRX"
+      }
+    ],
+    "selectionNote": "动态精选按公开涨跌与催化筛选；成交量20日量比未取得的标的明确标缺口，成交量不等于净流入。",
+    "sources": [
+      {
+        "name": "AP",
+        "url": "https://apnews.com/article/452fc0f1432ad4cb4c2f33d1ca5b34a4"
+      },
+      {
+        "name": "公开市场汇总",
+        "url": "https://globicus.com/daily-markets-2026-12-30/"
+      },
+      {
+        "name": "RTHK",
+        "url": "https://news.rthk.hk/rthk/en/component/k2/1839035-20261230.htm"
+      }
+    ]
+  },
+  "updatedAt": "2026-12-31T08:25:00+08:00"
+}
