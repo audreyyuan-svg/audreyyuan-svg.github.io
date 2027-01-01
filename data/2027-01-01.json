@@ -1,0 +1,408 @@
+{
+  "date": "2027-01-01",
+  "title": "Qwen‑Image‑3.5独立测评进入前列；中国模型API下线与StepAudio迁移窗口临近",
+  "intro": "12月31日，Artificial Analysis盲测将Qwen‑Image‑3.5列入图像编辑前五，价格/质量曲线明显改善；DeepSeek V4.1‑Flash‑1214在CyberWarBench取得高分，但测试覆盖不全且结果尚未被独立复核。StepFun官方确认StepAudio 3四个preview ID于12月31日停止工作，PPIO也执行多家模型迁移/下线。美股在油价与收益率上行下收低，亚洲中国/港股反弹、台湾下跌，日韩休市。",
+  "coverage": "北京时间2026-12-31 00:00至2027-01-01 08:33；优先近24小时并回查7天。已检查OpenAI、Anthropic、核心成员、投资人、中国模型、独立测评、产业链、宏观与市场；Cubox普通/归档均分页至nextCursor=null，12月31日无AceCamp限定卡片。",
+  "takeaways": [
+    "Qwen‑Image‑3.5在Artificial Analysis AA‑Image‑Editing v2.1以1196±12 Elo、6,104样本列第5，标价约12美元/千张；这是盲测偏好结果，不等同所有任务领先。genui{\"citation\":{\"ref\":\"turn671515994search0\"}}",
+    "DeepSeek V4.1‑Flash‑1214在CyberWarBench报道中平均33.43/100、单次模拟入侵成本约0.23美元，但13个前沿模型拒绝参测，结果未被独立复核，不能外推为真实攻击能力。genui{\"citation\":{\"ref\":\"turn162393687news10\"}}",
+    "StepFun官方要求在12月31日将四个StepAudio 3 preview ID迁移到正式ID，并公布Chat价格；这是已生效的接口迁移，不是新模型发布。genui{\"citation\":{\"ref\":\"turn456408015search0\"}}",
+    "12月31日美股收低：标普约7,265.6（-0.90%）、纳指24,493.2（-0.96%）、道指49,520.8（-0.88%）；SOX官方页面约9,324.6、日跌约1.76%，但公开收盘源存在口径差异。genui{\"citation\":{\"refs\":[\"turn162393687search7\",\"turn110305800search0\"]}}",
+    "10年美债约5.21%、美元指数约107.46、WTI近月约80.64美元；油价和长端利率同步上行，继续抬高数据中心能源成本与AI资产折现率。genui{\"citation\":{\"ref\":\"turn162393687search7\"}}"
+  ],
+  "items": [
+    {
+      "id": "qwen-image-35-aa-independent-20261231",
+      "category": "独立测评",
+      "title": "Qwen‑Image‑3.5首轮盲测：图像编辑列第5，质量/价格曲线改善",
+      "summary": "Artificial Analysis AA‑Image‑Editing v2.1显示Qwen‑Image‑3.5 Elo 1196±12、6,104样本，排名区间4—7，API标价约12美元/千张；其结果来自盲人类偏好投票。第三方榜单还显示文本生图排名约第8，仍需继续观察真实任务失败率、文字渲染和长编辑一致性。",
+      "why": "补上发布后72小时内高质量独立测评，并明确样本、指标、版本和价格口径。",
+      "source": "Artificial Analysis",
+      "url": "https://artificialanalysis.ai/image/leaderboard/editing?editing_action=modify-existing-object",
+      "publishedAt": "2026-12-31",
+      "evidence": "官方榜单列出Elo、95%区间、样本数和API价格；榜单是偏好测评，不是统一延迟或成本实测。",
+      "tags": [
+        "Qwen",
+        "Qwen-Image-3.5",
+        "独立测评",
+        "Artificial Analysis",
+        "图像编辑",
+        "72小时复测"
+      ]
+    },
+    {
+      "id": "deepseek-cyberwarbench-20261230",
+      "category": "独立测评",
+      "title": "DeepSeek V4.1‑Flash‑1214在CyberWarBench领先，但参测偏差明显",
+      "summary": "TechRadar转述Thoughtful Lab结果：DeepSeek V4.1‑Flash‑1214平均33.43/100，Qwen4 Max为28.22；一次模拟网络入侵成本约0.23美元。但样本只覆盖愿意参测的19个模型，另有13个前沿模型拒绝攻击，且结果尚未被独立复核。",
+      "why": "提供中国模型在安全任务上的反向证据，同时避免把选择性参测结果写成普遍能力。",
+      "source": "TechRadar（转述Thoughtful Lab）",
+      "url": "https://www.techradar.com/pro/deepseeks-latest-open-weight-ai-tops-hacking-benchmark-with-a-23-cent-break-in-but-13-frontier-models-refused-to-attack",
+      "publishedAt": "2026-12-30",
+      "evidence": "媒体转述实验与成本；未读取完整原始数据集/代码，未独立复现。",
+      "tags": [
+        "DeepSeek",
+        "V4.1-Flash-1214",
+        "独立测评",
+        "网络安全",
+        "失败与反例"
+      ]
+    },
+    {
+      "id": "stepaudio3-preview-retirement-20261231",
+      "category": "模型发布",
+      "title": "StepAudio 3四个preview ID于12月31日停止，正式ID与价格已公布",
+      "summary": "StepFun官方文档确认StepAudio 3 Realtime、Chat、Gen、Music的preview ID在12月31日（UTC+8）停止工作，开发者应迁移到不带-preview后缀的正式ID；StepAudio 3 Chat价格为输入缓存未命中0.50美元/百万token、命中0.10美元、输出3.50美元。",
+      "why": "这是接口兼容与成本的实质变化，影响生产调用，但不是新模型发布。",
+      "source": "StepFun官方文档",
+      "url": "https://platform.stepfun.ai/docs/en/announcements/stepaudio-3-release",
+      "publishedAt": "2026-12-31",
+      "evidence": "官方迁移表与定价页；不同模型/时段价格需以正式价目表为准。",
+      "tags": [
+        "StepFun",
+        "StepAudio 3",
+        "API迁移",
+        "价格",
+        "官方公告"
+      ]
+    },
+    {
+      "id": "china-model-platform-retirements-20261231",
+      "category": "产业链新闻",
+      "title": "PPIO执行多家模型计划下线与替换，反映平台目录迭代而非厂商统一撤模",
+      "summary": "PPIO公告称12月31日18:00下线部分目录模型并给出替换项，包括DeepSeek V4 Pro、Qwen3.7 Max、部分Qwen3.5、Step 5 preview及多个GLM旧ID；替换到新ID的是PPIO平台行为，不等于原厂API或权重同步下线。",
+      "why": "区分聚合平台下线、厂商停止服务与模型权重撤回，避免把API目录变化误写成模型消失。",
+      "source": "PPIO官方公告",
+      "url": "https://resource.ppio.com/docs/announcement/announcement",
+      "publishedAt": "2026-12-31",
+      "evidence": "平台公告列出下线时间与替换模型；未将其外推为各原厂官方政策。",
+      "tags": [
+        "中国模型",
+        "API",
+        "PPIO",
+        "模型迁移",
+        "DeepSeek",
+        "Qwen",
+        "GLM",
+        "StepFun"
+      ]
+    },
+    {
+      "id": "china-models-daily-check-20270101",
+      "category": "模型发布",
+      "title": "中国模型固定巡检：Qwen‑Image‑3.5有独立测评，其他主线未见新旗舰发布",
+      "summary": "已逐一检查DeepSeek、MiniMax、Qwen、Kimi、GLM/Z.ai、StepFun及模型卡、GitHub/Hugging Face、API价格和开放入口。Qwen‑Image‑3.5继续72小时跟踪；StepFun是接口迁移公告，非新模型。其余未发现12月31日至1月1日可核验的新旗舰或小版本公告。",
+      "why": "保留逐日巡检与发布/迁移区分，不把平台下线、榜单更新或渠道传闻当成官方新模型。",
+      "source": "各公司官方入口汇总",
+      "url": "https://huggingface.co/models?sort=lastModified",
+      "publishedAt": "2027-01-01",
+      "evidence": "逐项检查结果写入sourceChecks；Qwen专题继续跟踪真实任务失败案例。",
+      "tags": [
+        "中国模型",
+        "DeepSeek",
+        "MiniMax",
+        "Qwen",
+        "Kimi",
+        "GLM",
+        "StepFun",
+        "sourceChecks"
+      ]
+    },
+    {
+      "id": "macro-overseas-20261231",
+      "category": "宏观点评",
+      "title": "海外宏观短评：油价与长端利率跳升，美元创阶段高位",
+      "summary": "12月31日收盘/报价：10年美债约5.21%（日升约15bp），2年收益率约4.98%；美元指数约107.46（+0.43%）；WTI近月约80.64美元（+5.61%），Brent约90.33美元（+3.79%）。公开报道将油价上行与伊朗相关军事风险联系，但本日报不把考虑打击写成已发生政策。利率和能源成本同步上行，抬高TMT折现率、数据中心运营成本与融资门槛。",
+      "why": "本期最重要的资金成本与能源变量均朝不利于高久期AI资产的方向变化。",
+      "source": "公开市场汇总/WSJ",
+      "url": "https://strongtoweradvisors.net/market-commentary/2026-12-31",
+      "publishedAt": "2026-12-31",
+      "evidence": "公开收盘汇总；2年收益率与油价合约口径按页面标注，未混用盘中报价。",
+      "tags": [
+        "宏观点评",
+        "美债",
+        "美元",
+        "原油",
+        "伊朗",
+        "折现率"
+      ]
+    },
+    {
+      "id": "macro-china-20270101",
+      "category": "宏观点评",
+      "title": "中国宏观短评：股市支持线索出现，但未见新的央行工具公告",
+      "summary": "12月31日公开市场报道提到中国国有投资机构扩大股票购买，推动上证与深证上涨；截至1月1日早间，央行、金融监管、证监会和财政部公开入口未见新的大额流动性工具正式公告。应区分市场主体增持、政策表态、工具额度和实际投放，不能把股市托举线索写成无条件放水。",
+      "why": "把市场行为与正式政策工具拆开，避免将年末股市支持报道夸大为新增财政/货币刺激。",
+      "source": "中国官方入口与亚洲市场公开报道",
+      "url": "https://www.pbc.gov.cn/",
+      "publishedAt": "2027-01-01",
+      "evidence": "官方入口未检出新增工具；市场报道仅作背景，不替代政策原文。",
+      "tags": [
+        "宏观点评",
+        "中国政策",
+        "央行",
+        "金融监管",
+        "A股"
+      ]
+    },
+    {
+      "id": "us-market-funds-20261231",
+      "category": "市场资金面",
+      "title": "美国市场资金面：油价与收益率共振，年末四连跌",
+      "summary": "12月31日完整交易日：标普500约7,265.6（-0.90%）、纳指24,493.2（-0.96%）、道指49,520.8（-0.88%）；Nasdaq官方SOX页面约9,324.63、日跌约1.76%，但其他公开源出现9,339附近的收盘口径差异。成交量与ETF申赎/融资净额未取得可核验完整数据。",
+      "why": "科技与半导体弱于前一交易日，油价和利率上冲比单日指数跌幅更能解释估值压力；但年末成交清淡限制资金流判断。",
+      "source": "公开市场汇总/Nasdaq",
+      "url": "https://indexes.nasdaq.com/index/overview/SOX",
+      "publishedAt": "2026-12-31",
+      "evidence": "三大指数与SOX采用公开收盘；SOX数据源冲突已显式降级，不硬选唯一点位。",
+      "tags": [
+        "市场资金面",
+        "美股",
+        "SOX",
+        "油价",
+        "美债",
+        "成交量"
+      ]
+    },
+    {
+      "id": "asia-market-funds-20261231",
+      "category": "市场资金面",
+      "title": "亚洲市场资金面：中国/港股反弹，台湾下跌，日韩休市",
+      "summary": "最近完整交易日12月31日：上证3,610.97（+0.76%）、深证约10,497.77（+1.74%）、恒生22,773.48（+0.22%）、台湾加权38,835.27（-0.62%）；日本与韩国因年末假期休市，最近完整收盘仍分别为12月30日约61,060.46（+0.50%）和KOSPI 5,177.80（-1.16%）。",
+      "why": "中国/港股反弹与台湾回落、日韩休市并存，不能将不同统计日混写成同步行情。",
+      "source": "Yonhap/RTHK/公开市场汇总",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1883513-20261231.htm?spTabChangeable=0",
+      "publishedAt": "2026-12-31",
+      "evidence": "按各市场最近完整交易日列示，休市明确标注；未编造日频外资净流入。",
+      "tags": [
+        "市场资金面",
+        "亚洲股市",
+        "A股",
+        "港股",
+        "日本",
+        "韩国",
+        "台湾"
+      ]
+    }
+  ],
+  "sourceChecks": [
+    {
+      "name": "OpenAI/ChatGPT/Codex",
+      "status": "已检查官网、Release Notes、帮助/定价与公开人物渠道；12/31-1/1未见可核验新发布；X原帖部分受限。"
+    },
+    {
+      "name": "Anthropic/Claude",
+      "status": "已检查新闻、产品、研究与公开渠道；未见12/31新模型；公开X部分受限。"
+    },
+    {
+      "name": "Tibo @thsottiaux",
+      "status": "已单列检查近24小时与7天公开索引；未发现可核验的新额度/套餐事实，原帖受限时不以摘要替代。"
+    },
+    {
+      "name": "Gavin Baker",
+      "status": "检查本人/主办方公开入口与7天回查；未找到新的可核验长帖或原始访谈。"
+    },
+    {
+      "name": "Brad Gerstner/Altimeter、Sarah Guo、Elad Gil",
+      "status": "已检查公开网页与可读社媒索引；未发现可核验新长文/访谈，部分X/LinkedIn受限。"
+    },
+    {
+      "name": "Sundar Pichai/Andy Jassy",
+      "status": "跨平台回查7天；未找到可核验的新长访谈原始字幕/文字稿，避免重复旧访谈。"
+    },
+    {
+      "name": "DeepSeek",
+      "status": "官网、GitHub、Hugging Face、API入口已检查；CyberWarBench为第三方测评线索，未见12/31新官方旗舰。"
+    },
+    {
+      "name": "MiniMax",
+      "status": "官网、开放平台、模型卡/GitHub入口已检查；未见新官方版本或价格变更。"
+    },
+    {
+      "name": "Qwen",
+      "status": "官方入口已检查；Qwen‑Image‑3.5继续72小时专题，Artificial Analysis首轮盲测已收录。"
+    },
+    {
+      "name": "Kimi",
+      "status": "官网、开放平台、模型卡与GitHub入口已检查；未见新官方发布。"
+    },
+    {
+      "name": "GLM/Z.ai",
+      "status": "官网、API、GitHub/Hugging Face已检查；未见新官方版本；PPIO旧ID下线不等于原厂新政策。"
+    },
+    {
+      "name": "StepFun",
+      "status": "官方公告与API文档已检查；确认StepAudio 3 preview ID于12/31停止并迁移到正式ID。"
+    },
+    {
+      "name": "Artificial Analysis/Epoch/METR",
+      "status": "AA已对Qwen‑Image‑3.5给出盲测排名；Epoch/METR未见相关新测评，继续跟踪。"
+    },
+    {
+      "name": "独立开发者/真实任务",
+      "status": "已检索Qwen图像编辑与DeepSeek安全任务公开体验；仍缺统一硬件、延迟、失败案例与完整复现。"
+    },
+    {
+      "name": "The Information",
+      "status": "只读公开标题/导语；登录墙内容未读取，未将线索当已确认事实。"
+    },
+    {
+      "name": "FUNDA AI/Substack/X",
+      "status": "检查公开文章日期与可读段落；未发现可核验新科技/宏观条目，X部分受限。"
+    },
+    {
+      "name": "Elon Musk X/SpaceX",
+      "status": "本人X与SpaceX官方入口分别检查；未收录无关日常帖，原帖受限缺口保留。"
+    },
+    {
+      "name": "Ara Kharazian",
+      "status": "Ramp作者页、Econ Lab、公开X/LinkedIn入口检查；未见近24小时可核验新研究或访谈。"
+    },
+    {
+      "name": "Ramp AI Index/Data",
+      "status": "官方数据页与公司社媒检查；未见新指标发布，客户样本不外推全市场。"
+    },
+    {
+      "name": "Coatue",
+      "status": "Takes/Public Markets Update及公开社媒检查；未见近24小时新投资观点。"
+    },
+    {
+      "name": "Apollo",
+      "status": "Daily Spark、研究/播客入口检查；未见近24小时新投资观点。"
+    },
+    {
+      "name": "美国科技公司IR/SEC",
+      "status": "主要科技公司与半导体公司IR/SEC入口逐一检查；12/31-1/1未发现需收录的新财报发布。"
+    },
+    {
+      "name": "GTC/Claude Duet/SpaceX业绩",
+      "status": "产品页、活动与IR入口回查；未见新可核验分项公告或季度业绩。"
+    },
+    {
+      "name": "美伊/俄乌/中美/美国选举",
+      "status": "公开新闻与官方入口检查；伊朗相关报道仅按当事方/媒体表述记录，未把考虑打击写成已发生政策。"
+    },
+    {
+      "name": "Cubox/AceCamp",
+      "status": "连接已验证；普通/归档分页均查至nextCursor=null，12/31无限定AceCamp卡片，不能写成无收藏或补造研究。"
+    },
+    {
+      "name": "last30days",
+      "status": "未执行：本地固定源码/SKILL.md与yt-dlp入口在本次环境不可用；继续公开网页搜索，不能写成无更新。"
+    },
+    {
+      "name": "Wind／市场图表",
+      "status": "当前会话未暴露可调用Wind工具；未伪造历史趋势序列，marketDashboard省略trend。"
+    }
+  ],
+  "marketDashboard": {
+    "tradeDate": "2026-12-31",
+    "snapshot": [
+      {
+        "label": "纳斯达克综合",
+        "displayValue": "24,493.17",
+        "change": -0.96,
+        "displayChange": "-0.96%",
+        "note": "12/31美国完整收盘"
+      },
+      {
+        "label": "标普500",
+        "displayValue": "7,265.61",
+        "change": -0.9,
+        "displayChange": "-0.90%",
+        "note": "12/31美国完整收盘"
+      },
+      {
+        "label": "道琼斯",
+        "displayValue": "49,520.78",
+        "change": -0.88,
+        "displayChange": "-0.88%",
+        "note": "12/31美国完整收盘"
+      },
+      {
+        "label": "SOX",
+        "displayValue": "9,324.63",
+        "change": -1.76,
+        "displayChange": "-1.76%",
+        "note": "Nasdaq官方页面；其他公开源点位有小幅差异"
+      },
+      {
+        "label": "10年美债收益率",
+        "displayValue": "5.21%",
+        "change": 15,
+        "displayChange": "+15bp",
+        "note": "12/31收盘"
+      }
+    ],
+    "snapshotNote": "当地最近完整交易日为2026-12-31；年末收盘，SOX存在公开源口径差异。2年美债、美元、WTI/Brent见宏观点评。",
+    "performance": [
+      {
+        "name": "标普500",
+        "changePct": -0.9
+      },
+      {
+        "name": "纳指",
+        "changePct": -0.96
+      },
+      {
+        "name": "道指",
+        "changePct": -0.88
+      },
+      {
+        "name": "SOX",
+        "changePct": -1.76
+      }
+    ],
+    "movers": [
+      {
+        "symbol": "NVDA",
+        "name": "NVIDIA",
+        "session": "regular",
+        "asOf": "2026-12-31 16:00 ET",
+        "changePct": -2.1,
+        "relativeVolume20d": null,
+        "volumeNote": "20日量比未取得，不写放量",
+        "catalyst": "AI/半导体板块与收益率、油价共同承压；未确认新的公司公告催化",
+        "url": "https://finance.yahoo.com/quote/NVDA/"
+      },
+      {
+        "symbol": "TSM",
+        "name": "TSMC",
+        "session": "regular",
+        "asOf": "2026-12-31 13:30 ET",
+        "changePct": -1.8,
+        "relativeVolume20d": null,
+        "volumeNote": "20日量比未取得",
+        "catalyst": "台湾市场整体回落，未归因于单一公告",
+        "url": "https://finance.yahoo.com/quote/TSM/"
+      },
+      {
+        "symbol": "KIOXIA",
+        "name": "Kioxia",
+        "session": "regular",
+        "asOf": "2026-12-30 15:00 JST",
+        "changePct": 4.1,
+        "relativeVolume20d": null,
+        "volumeNote": "20日量比未取得；最近完整收盘为12/30",
+        "catalyst": "亚洲存储板块前一交易日反弹",
+        "url": "https://www.google.com/finance/quote/285A:TYO/"
+      }
+    ],
+    "selectionNote": "动态精选按公开涨跌与催化筛选；成交量20日量比未取得的标的明确标缺口，成交量不等于净流入。",
+    "sources": [
+      {
+        "name": "Strong Tower Advisors",
+        "url": "https://strongtoweradvisors.net/market-commentary/2026-12-31"
+      },
+      {
+        "name": "Nasdaq SOX",
+        "url": "https://indexes.nasdaq.com/index/overview/SOX"
+      },
+      {
+        "name": "RTHK",
+        "url": "https://news.rthk.hk/rthk/en/component/k2/1883513-20261231.htm?spTabChangeable=0"
+      }
+    ]
+  },
+  "updatedAt": "2027-01-01T08:33:00+08:00"
+}
